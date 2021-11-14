@@ -1,0 +1,47 @@
+<<toc>>
+
+= h1 =
+
+== h2 ==
+
+== h3 ==
+
+**Bold**
+
+//Italic//
+
+{{{Code}}}
+
+* no syntaxhighliting:
+
+{{{
+#!sql
+SELECT c.isactive,c.name,c.countrycode,u.countrycode,u.countryname
+  FROM c_country c
+  FULL JOIN unece.iso_countrycode u ON c.countrycode=u.countrycode
+WHERE c.countrycode IS NULL 
+   OR u.countrycode IS NULL
+   OR c.name<>u.countryname
+ORDER BY 2
+}}}
+
+----
+
+HR
+
+----
+
+Wikis can display PNG, JPEG, or GIF images.
+* no .svg
+
+== Datenmodell ==
+
+Das Datenmodell ([[images/adempiere-ort.PNG | PNG-Ansicht ]] , [[http://globalqss.com/idempiere/2.1_20141110/schemaspy/CountryEtc/tables/c_region.html | idempiere-schemaspy ]]) ist einfach:
+* ein Land beseht aus mehreren Regionen, diese Relation ist optional (Länder ohne Regionen)
+* in einer Region gibt es mehere Orte (City)
+* ein Ort hat die Attribute
+** {{{postal}}} (PLZ)
+** {{{areacode}}} (tel.Vorwahl)
+** {{{locode}}} [[http://www.unece.org/cefact/locode/service/main.htm]]
+** {{{coordinates}}}
+* auf Orte, Regionen, Länder verweisen Adressen
