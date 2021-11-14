@@ -7,3 +7,5 @@ To create an inline link, create a set of parentheses immediately after the brac
 To create a reference link, use two sets of square brackets. [[Home|Home-ref]] will link to the internal reference internal-ref.
 
 ## [[repos|repos.md]]
+
+## [[Creole]]
