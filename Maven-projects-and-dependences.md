@@ -1,6 +1,6 @@
 ## projects
 
-The SwingSet3 aka swingx-Project consists of 11 modules and a demo subproject, which is not maven. All subdirs are prefix by ``swingx-``.
+The SwingSet3 aka swingx-Project consists of 11 modules and a demos subproject, which is not maven. All subdirs are prefix by ``swingx-``, e.g. ``swingx-core``, ``swingx-demos``.
  
 ```xml
   <parent>
@@ -16,7 +16,6 @@ The SwingSet3 aka swingx-Project consists of 11 modules and a demo subproject, w
 ...
   <modules>
     <module>swingx-mavensupport</module>
-    <module>swingx-testsupport</module>
     <module>swingx-common</module>
     <module>swingx-autocomplete</module>
     <module>swingx-action</module>
@@ -24,8 +23,10 @@ The SwingSet3 aka swingx-Project consists of 11 modules and a demo subproject, w
     <module>swingx-graphics</module>
     <module>swingx-plaf</module>
     <module>swingx-core</module>
-    <module>swingx-all</module>
+    <!-- not in target lib: -->
     <module>swingx-beaninfo</module>
+    <module>swingx-testsupport</module>
+    <module>swingx-all</module>
   </modules>
 ```
 
@@ -51,4 +52,25 @@ The SwingSet3 aka swingx-Project consists of 11 modules and a demo subproject, w
 
 ## dependences (internal)
 
-TODO
+Project name without prefix
+
+- ``common`` : Code common to all SwingX modules. Package  ``org.jdesktop.beans`` contains classes to extend the functionality defined in the ``java.beans``. Package ``org.jdesktop.swingx.util`` contains utility API required by Swing Application Framework (JDNC's Swing Extensions).
+
+- ``core``
+     * ``action`` : Action Framework.
+     * ``autocomplete`` : functionality for text components and combo boxes.
+         * common
+     * ``plaf`` : Look and Feel Support.
+         * ``common``
+         * ``painters``
+     * ``graphics`` : Utilities for working with Java2D.
+         * ``common``
+     * ``painters``
+         * ``common``
+         * ``mavensupport``
+     * ``mavensupport``
+ 
+Nicht in target lib:
+- ``beaninfo``
+- ``all`` : to aggregate all modules into a single jar artifact.
+- ``testsupport`` : classes to support testing. Classes contained in this module are for internal use only.
