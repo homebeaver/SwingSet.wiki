@@ -28,7 +28,7 @@
 : post about closing „As of 9/25/15 Kenai.com site will be closing in 18-24 months.“
 
 2016
-: Oracle announced that "the Java.net and Kenai.com [forges](https://en.wikipedia.org/wiki/Forge_(software%29) will be going dark on April 28, 2017."
+: Oracle announced that "the Java.net and Kenai.com [forges](https://en.wikipedia.org/wiki/Forge_(software)) will be going dark on April 28, 2017."
 
 2017
 : java.net website shut down
