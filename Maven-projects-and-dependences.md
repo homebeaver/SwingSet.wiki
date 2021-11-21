@@ -70,7 +70,7 @@ Project name without prefix
          * ``mavensupport``
      * ``mavensupport``
  
-Nicht in target lib:
+Not in target lib:
 - ``beaninfo``
 - ``all`` : to aggregate all modules into a single jar artifact.
 - ``testsupport`` : classes to support testing. Classes contained in this module are for internal use only.
