@@ -59,7 +59,7 @@ Project name without prefix
 - ``core``
      * ``action`` : Action Framework.
      * ``autocomplete`` : functionality for text components and combo boxes.
-         * common
+         * ``common``
      * ``plaf`` : Look and Feel Support.
          * ``common``
          * ``painters``
@@ -74,3 +74,16 @@ Not in target lib:
 - ``beaninfo``
 - ``all`` : to aggregate all modules into a single jar artifact.
 - ``testsupport`` : classes to support testing. Classes contained in this module are for internal use only.
+
+## demos
+
+``swingx-demos`` subproject is not maven nature. It consists of two modules aka subdirs: ``swingx-demos-swingxset`` and ``swingx-demos-content``.
+
+``demos`` depends on jars:
+- beansbinding : ``org.jdesktop.**``
+- bsaf : ``org.jdesktop.application.**`` // BSAF== Better Swing Application Framework
+- forms : ``com.jgoodies.forms.**`` // helps layout + implement Panel
+- jnlp : Java Network Launching Protocol / Java Web Start
+- timingframework 1.0 // es gibt v7.2.0 mit src
+- trident : ``org.pushingpixels.trident.**``
+
