@@ -1,0 +1,1 @@
+siehe https://javabeginners.de/Frameworks/SwingX/JXCollapsiblePane-Beispiel.php
