@@ -5,3 +5,5 @@ Welcome to the SwingSet wiki!
 ## [[Projects and dependences|Maven-projects-and-dependences]]
 
 ## [[Demos]]
+
+## [[JXLoginPane (de)|de/JXLoginPane]]
