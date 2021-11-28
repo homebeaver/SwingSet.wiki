@@ -6,8 +6,8 @@ Welcome to the SwingSet wiki!
 
 ## [[Demos]]
 
-## [[de/JXCollapsiblePane]]
+## [[de\/JXCollapsiblePane]]
 
-## [[JXLoginPane (de)|de.JXLoginPane]]
+## [[JXLoginPane (de)|de\/JXLoginPane]]
 
 de/JXLoginPane -> de JXLoginPane
