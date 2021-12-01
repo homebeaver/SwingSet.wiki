@@ -32,4 +32,4 @@ protected void addBasicDefaults(LookAndFeelAddons addon, DefaultsList defaults) 
 
 ### bugs
 
-- L&F change resets initial settings!
+- L&F change resets initial settings! #16
