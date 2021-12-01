@@ -20,3 +20,16 @@ protected void addBasicDefaults(LookAndFeelAddons addon, DefaultsList defaults) 
 ...
 	defaults.add("JXLoginPane.bannerFont", new FontUIResource("Arial Bold", Font.PLAIN, 36));
 ```
+
+## ab 1.6.8-SNAPSHOT
+
+```java
+    private JXPanel banner;
+    private ImagePainter imgPainter; 
+
+    private String bannerText;
+```
+
+### bugs
+
+- L&F change resets initial settings!
