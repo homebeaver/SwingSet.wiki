@@ -25,11 +25,12 @@ protected void addBasicDefaults(LookAndFeelAddons addon, DefaultsList defaults) 
 
 ```java
     private JXPanel banner;
-    private ImagePainter imgPainter; 
+    private ImagePainter imgPainter;
+    private TextPainter txtPainter;
 
     private String bannerText;
 ```
 
 ### bugs
 
-- L&F change resets initial settings! [#16](../issues/16)
+- L&F change resets initial settings! [#16](../issues/16) - solved
