@@ -61,11 +61,10 @@ Exception in thread "AWT-EventQueue-0" java.lang.IllegalStateException: Applicat
 
 ``JXMultiSplitPane`` Container verwendet das ``MultiSplitLayout``. Zum Verständnis hier die Doku:
 
-_``JXMultiSplitPane`` is a container that can be split into multiple resizeable areas. The layout is configured using MultiSplitLayout layout manager.
+*``JXMultiSplitPane`` is a container that can be split into multiple resizeable areas. The layout is configured using MultiSplitLayout layout manager.*
 
-The ``MultiSplitLayout`` layout manager recursively arranges its components in row and column groups called "Splits". 
-Elements of the layout are separated by gaps called "Dividers". The overall layout is defined with a simple tree model whose nodes are instances of ``MultiSplitLayout.Split``, ``MultiSplitLayout.Divider``, and ``MultiSplitLayout.Leaf``. 
-Named Leaf nodes represent the space allocated to a component that was added with a constraint that matches the Leaf's name. Extra space is distributedamong row/column siblings according to their 0.0 to 1.0 weight. If no weights are specified then the last sibling always gets all of the extra space, or space reduction._ 
+*The ``MultiSplitLayout`` layout manager recursively arranges its components in row and column groups called "Splits".* 
+*The overall layout is defined with a simple tree model. Named Leaf nodes of the tree represent the space allocated to a component that was added with a constraint that matches the Leaf's name. Extra space is distributed among row/column siblings according to their 0.0 to 1.0 weight. If no weights are specified then the last sibling always gets all of the extra space, or space reduction.*
 
 Im Demo wird ein Fenster/Pane als Spalte/COLUMN betrachtet und vertikal Zeilen geteilt. Die obere Zeile/ROW nimmt 80% des Fensters ein. Die untere Komponente/LEAF bekommt den Namen bottom. Später fügen wir in diese Komponente einen ``JButton``:
 
@@ -78,10 +77,17 @@ Im Demo wird ein Fenster/Pane als Spalte/COLUMN betrachtet und vertikal Zeilen g
       msp.add( new JButton( "Bottom" ), "bottom" );
 ```
 
+First Header | Second Header
+------------ | -------------
+Content cell 1 | Content cell 2
+
 Die obere Zeile wird horizontal geteilt, Verhältnis: 25% : 75%. Die rechte Spalte nennen wir "editor".
 Abschliessend wird die linke Spalte im gleichen Verhätnis geteilt.
-Das Ergebnisfester sieht so aus:
 
-[[image/MultiSplitPaneDemo.PNG]]
+------------ | -------------
+Das Ergebnisfester sieht so aus: | [[image/MultiSplitPaneDemo.PNG]]
+
+
+
  
 
