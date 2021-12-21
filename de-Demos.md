@@ -15,5 +15,5 @@ Beide Projekte sind nicht maven, obwohl es eine POM gibt. Daher überlege ich, d
 
 - repo [SwingSet3-demos](https://github.com/homebeaver/SwingSet3-demos) beinhaltet ``swingxset`` und ``content`` und liefert eine demo-jar
 - die jeweilige Version des repo benötigt die jars, die im entsprechenden SwingSet3 repo erstellt wurden
-- ausserdem andere libs, wie in ... demos#dependences beschrieben
-- SwingSet3-demos könnten dann den build per maven machen, dazu wäre ein weiteren subproject nötwendig, das die beiden artifacte zusammenfügt, wie ``swingx-all``
+- ausserdem andere libs, wie in ... [[dependences|Maven-projects-and-dependences#demos]] beschrieben
+- SwingSet3-demos könnte dann den build per maven machen, dazu wäre ein weiteres subproject notwendig, das die beiden artifacte zusammenfügt, wie in ``swingx-all``
