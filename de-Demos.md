@@ -79,6 +79,6 @@ Im Demo wird ein Fenster/Pane als Spalte/COLUMN betrachtet und vertikal in Zeile
 
  weitere Schritte: | Das Ergebnisfester sieht so aus:
 ------------ | -------------
-Die obere Zeile wird horizontal geteilt, Verhältnis: 25% : 75%. Die rechte Spalte nennen wir "editor". Abschliessend wird die linke Spalte im gleichen Verhätnis (50% : 50%) geteilt. | [[image/MultiSplitPaneDemo.PNG]]
+Die obere Zeile wird horizontal geteilt, Verhältnis: 25% : 75%. Die rechte Spalte nennen wir "editor". Abschliessend wird die linke Spalte im gleichen Verhätnis (50% : 50%) geteilt und benannt. | [[image/MultiSplitPaneDemo.PNG]]
 
 Ursprünglich war ``MultiSplitPaneDemo`` Subklasse von ``JPanel``. Mit [commit](https://github.com/homebeaver/SwingSet3/commit/a87cf0ed4f551b1e0274d59243912d8155834346) ist die Oberklasse ``DefaultDemoPanel``. Mit [commit 09051ae](https://github.com/homebeaver/SwingSet3/commit/09051aefae1571e14947d370a94db360136d1dfd) kann das Demo in eclipse direkt als Applikation aufgerufen werden (BUG: main für diese Klasse gelöst).
