@@ -20,7 +20,7 @@ Beide Projekte sind nicht maven, obwohl es eine POM gibt. Daher überlege ich, d
 
 ## Aufbau einer Demo Klasse
 
-am Beispiel von ``AutoCompleteDemo.java``. Eine Demo Klasse sollte von ``DefaultDemoPanel`` abgeleitet sein. Dies ist nicht immer der Fall. Manche Demos leiten von ``JXPanel`` bzw. ``JPanel`` ab, siehe [[#MultiSplitPaneDemo]]. Die Kategorie wird als property festgelegt:
+am Beispiel von ``AutoCompleteDemo.java``. Eine Demo Klasse sollte von ``DefaultDemoPanel`` abgeleitet sein. Dies ist nicht immer der Fall. Manche Demos leiten von ``JXPanel`` bzw. ``JPanel`` ab, siehe [hier](#MultiSplitPaneDemo). Die Kategorie wird als property festgelegt:
 
 ```java
 package org.jdesktop.swingx.demos.autocomplete;
@@ -81,9 +81,4 @@ Im Demo wird ein Fenster/Pane als Spalte/COLUMN betrachtet und vertikal Zeilen g
 ------------ | -------------
 Die obere Zeile wird horizontal geteilt, Verhältnis: 25% : 75%. Die rechte Spalte nennen wir "editor". Abschliessend wird die linke Spalte im gleichen Verhätnis geteilt. | [[image/MultiSplitPaneDemo.PNG]]
 
-
-
-
-
- 
-
+Ursprünglich war ``MultiSplitPaneDemo`` Subklasse von ``JPanel``. Mit [commit](https://github.com/homebeaver/SwingSet3/commit/a87cf0ed4f551b1e0274d59243912d8155834346) ist die Oberklasse ``DefaultDemoPanel``. 
