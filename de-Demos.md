@@ -1,7 +1,6 @@
 ## Demos
 
-``swingx-demos`` dient nur Veranschaulichung der SwingSet-3 Features. Demo ist eine Anwendung, die ursprünglich als Webstart auf dem SwingLabs Server laufen sollte. Die Features (content) werden in Kategorien zusammengefasst. Data, Containers, Controls, ... Beispiel: in Decorators gibt es das Painter Demo:
-
+``swingx-demos`` dient zur Veranschaulichung der SwingSet-3 Features. Demo ist eine Anwendung, die ursprünglich als [Webstart](https://de.wikipedia.org/wiki/Java_Web_Start) auf einem SwingLabs Server laufen sollte. Die Features (content) werden in Kategorien zusammengefasst. **Data**, **Containers**, **Controls**, ... Beispiel: in **Decorators** gibt es das Painter Demo:
 
 [[image/PainterDemo.PNG]]
 
@@ -9,11 +8,12 @@
 
 besteht aus zwei Unterprojekten
 
-- ``swingx-demos-swingxset`` : liefert die Steurerung der Applikation
-- ``swingx-demos-content`` : die eigentlichen Beispieldemos
+- ``swingx-demos-swingxset`` : liefert die Steurerung der demo Applikation
+- ``swingx-demos-content`` : die eigentlichen Beispiele
 
-Beide Prokete sind nicht maven, obwohl es eine POM gibt. Daher überlege ich, diese Projekte aus SwingSet3-repo auszuglidern. Etwa so:
+Beide Projekte sind nicht maven, obwohl es eine POM gibt. Daher überlege ich, diese Projekte aus [SwingSet3](https://github.com/homebeaver/SwingSet3)-repo auszuglidern. Etwa so:
 
-- repo SwingSet3-demos beinhaltet ``swingxset`` und ``content`` und liefert eine demo-jar
+- repo [SwingSet3-demos](https://github.com/homebeaver/SwingSet3-demos) beinhaltet ``swingxset`` und ``content`` und liefert eine demo-jar
 - die jeweilige Version des repo benötigt die jars, die im entsprechenden SwingSet3 repo erstellt wurden
 - ausserdem andere libs, wie in ... demos#dependences beschrieben
+- SwingSet3-demos könnten dann den build per maven machen, dazu wäre ein weiteren subproject nötwendig, das die beiden artifacte zusammenfügt, wie ``swingx-all``
