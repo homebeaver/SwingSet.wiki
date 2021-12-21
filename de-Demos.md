@@ -77,15 +77,11 @@ Im Demo wird ein Fenster/Pane als Spalte/COLUMN betrachtet und vertikal Zeilen g
       msp.add( new JButton( "Bottom" ), "bottom" );
 ```
 
-First Header | Second Header
+  | Das Ergebnisfester sieht so aus:
 ------------ | -------------
-Content cell 1 | Content cell 2
+Die obere Zeile wird horizontal geteilt, Verhältnis: 25% : 75%. Die rechte Spalte nennen wir "editor". Abschliessend wird die linke Spalte im gleichen Verhätnis geteilt. | [[image/MultiSplitPaneDemo.PNG]]
 
-Die obere Zeile wird horizontal geteilt, Verhältnis: 25% : 75%. Die rechte Spalte nennen wir "editor".
-Abschliessend wird die linke Spalte im gleichen Verhätnis geteilt.
 
------------- | -------------
-Das Ergebnisfester sieht so aus: | [[image/MultiSplitPaneDemo.PNG]]
 
 
 
