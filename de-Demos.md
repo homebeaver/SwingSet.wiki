@@ -44,7 +44,7 @@ public class AutoCompleteDemo extends DefaultDemoPanel {
 
 ### BUG: main
 
-Fast alle main Methoden funktionieren in eclipse IDE nicht [#17](../issues/16):
+Fast alle main Methoden funktionieren in eclipse IDE nicht [#17](../issues/17):
 
 ```
 Exception in thread "AWT-EventQueue-0" java.lang.IllegalStateException: Application is not launched.
