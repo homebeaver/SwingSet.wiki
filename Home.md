@@ -4,7 +4,9 @@ Welcome to the SwingSet wiki!
 
 ## [[Projects and dependences|Maven-projects-and-dependences]]
 
-## [[Demos]]
+## [[Tests]]
+
+## [[Demos (de)|de-Demos]]
 
 ## [[JXCollapsiblePane (de)|de-JXCollapsiblePane]]
 ## [[JXLoginPane (de)|de-JXLoginPane]]
