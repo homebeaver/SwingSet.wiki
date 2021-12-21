@@ -11,16 +11,16 @@ besteht aus zwei Unterprojekten
 - ``swingx-demos-swingxset`` : liefert die Steurerung der demo Applikation
 - ``swingx-demos-content`` : die eigentlichen Beispiele
 
-Beide Projekte sind nicht maven, obwohl es eine POM gibt. Daher überlege ich, diese Projekte aus [SwingSet3](https://github.com/homebeaver/SwingSet3)-repo auszuglidern. Etwa so:
+Beide Projekte sind nicht maven, obwohl es eine POM gibt. Daher überlege ich, diese Projekte aus [SwingSet3](https://github.com/homebeaver/SwingSet3)-repo auszugliedern. Etwa so:
 
 - repo [SwingSet3-demos](https://github.com/homebeaver/SwingSet3-demos) beinhaltet ``swingxset`` und ``content`` und liefert eine demo-jar
 - die jeweilige Version des repo benötigt die jars, die im entsprechenden SwingSet3 repo erstellt wurden
-- ausserdem andere libs, wie in ... [[dependences|Maven-projects-and-dependences#demos]] beschrieben
+- ausserdem andere libs, wie in [[dependences|Maven-projects-and-dependences#demos]] beschrieben
 - SwingSet3-demos könnte dann den build per maven machen, dazu wäre ein weiteres subproject notwendig, das die beiden artifacte zusammenfügt, wie in ``swingx-all``
 
 ## Aufbau einer Demo Klasse
 
-am Beispiel von ``AutoCompleteDemo.java``. Eine Demo Klasse sollte von ``DefaultDemoPanel`` abgeleitet sein. Dies ist nicht immer der Fall. Manche Demos leiten von ``JXPanel`` bzw. ``JPanel`` ab. Die Kategorie wird als property festgelegt:
+am Beispiel von ``AutoCompleteDemo.java``. Eine Demo Klasse sollte von ``DefaultDemoPanel`` abgeleitet sein. Dies ist nicht immer der Fall. Manche Demos leiten von ``JXPanel`` bzw. ``JPanel`` ab, siehe [[#MultiSplitPaneDemo]]. Die Kategorie wird als property festgelegt:
 
 ```java
 package org.jdesktop.swingx.demos.autocomplete;
@@ -59,4 +59,29 @@ Exception in thread "AWT-EventQueue-0" java.lang.IllegalStateException: Applicat
 
 ## MultiSplitPaneDemo
 
-...
+``JXMultiSplitPane`` Container verwendet das ``MultiSplitLayout``. Zum Verständnis hier die Doku:
+
+_``JXMultiSplitPane`` is a container that can be split into multiple resizeable areas. The layout is configured using MultiSplitLayout layout manager.
+
+The ``MultiSplitLayout`` layout manager recursively arranges its components in row and column groups called "Splits". 
+Elements of the layout are separated by gaps called "Dividers". The overall layout is defined with a simple tree model whose nodes are instances of ``MultiSplitLayout.Split``, ``MultiSplitLayout.Divider``, and ``MultiSplitLayout.Leaf``. 
+Named Leaf nodes represent the space allocated to a component that was added with a constraint that matches the Leaf's name. Extra space is distributedamong row/column siblings according to their 0.0 to 1.0 weight. If no weights are specified then the last sibling always gets all of the extra space, or space reduction._ 
+
+Im Demo wird ein Fenster/Pane als Spalte/COLUMN betrachtet und vertikal Zeilen geteilt. Die obere Zeile/ROW nimmt 80% des Fensters ein. Die untere Komponente/LEAF bekommt den Namen bottom. Später fügen wir in diese Komponente einen ``JButton``:
+
+```java
+(COLUMN 
+	(ROW weight=0.8 ... ) 
+	(LEAF name=bottom weight=0.2)
+)
+
+      msp.add( new JButton( "Bottom" ), "bottom" );
+```
+
+Die obere Zeile wird horizontal geteilt, Verhältnis: 25% : 75%. Die rechte Spalte nennen wir "editor".
+Abschliessend wird die linke Spalte im gleichen Verhätnis geteilt.
+Das Ergebnisfester sieht so aus:
+
+[[image/MultiSplitPaneDemo.PNG]]
+ 
+
