@@ -66,7 +66,7 @@ Dieses einfache Demoprogramm zeigt die Nutzung von JXMultiSplitPane. Der ``JXMul
 *The ``MultiSplitLayout`` layout manager recursively arranges its components in row and column groups called "Splits".* 
 *The overall layout is defined with a simple tree model. Named Leaf nodes of the tree represent the space allocated to a component that was added with a constraint that matches the Leaf's name. Extra space is distributed among row/column siblings according to their 0.0 to 1.0 weight. If no weights are specified then the last sibling always gets all of the extra space, or space reduction.*
 
-Im Demo wird ein Fenster/Pane als Spalte/COLUMN betrachtet und vertikal Zeilen geteilt. Die obere Zeile/ROW nimmt 80% des Fensters ein. Die untere Komponente/LEAF bekommt den Namen bottom. Später fügen wir in diese Komponente einen ``JButton``:
+Im Demo wird ein Fenster/Pane als Spalte/COLUMN betrachtet und vertikal in Zeilen geteilt. Die obere Zeile/ROW nimmt 80% des Fensters ein. Die untere Komponente/LEAF bekommt den Namen "bottom". Später fügen wir in diese Komponente einen ``JButton``:
 
 ```java
 (COLUMN 
@@ -79,6 +79,6 @@ Im Demo wird ein Fenster/Pane als Spalte/COLUMN betrachtet und vertikal Zeilen g
 
  weitere Schritte: | Das Ergebnisfester sieht so aus:
 ------------ | -------------
-Die obere Zeile wird horizontal geteilt, Verhältnis: 25% : 75%. Die rechte Spalte nennen wir "editor". Abschliessend wird die linke Spalte im gleichen Verhätnis geteilt. | [[image/MultiSplitPaneDemo.PNG]]
+Die obere Zeile wird horizontal geteilt, Verhältnis: 25% : 75%. Die rechte Spalte nennen wir "editor". Abschliessend wird die linke Spalte im gleichen Verhätnis (50% : 50%) geteilt. | [[image/MultiSplitPaneDemo.PNG]]
 
 Ursprünglich war ``MultiSplitPaneDemo`` Subklasse von ``JPanel``. Mit [commit](https://github.com/homebeaver/SwingSet3/commit/a87cf0ed4f551b1e0274d59243912d8155834346) ist die Oberklasse ``DefaultDemoPanel``. Mit [commit 09051ae](https://github.com/homebeaver/SwingSet3/commit/09051aefae1571e14947d370a94db360136d1dfd) kann das Demo in eclipse direkt als Applikation aufgerufen werden (BUG: main für diese Klasse gelöst).
