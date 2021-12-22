@@ -19,7 +19,7 @@
 : Oracle announced that it will migrate java.net portal to Kenai.com codebase; kenai.com becomes not public
 
 2012
-: Last release BSAF 1.9.1
+: Last release [[BSAF|de-bsaf]] 1.9.1
 
 2013
 : ending of SwingLabs with last commit on Oct 9
