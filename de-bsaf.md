@@ -5,7 +5,7 @@ BSAF steht für Better [Swing Application Framework](https://en.wikipedia.org/wi
 - ``bsaf-1.9.1.jar`` hat den Zeitstempel vom 02.07.2011. Built-By: [etf](https://github.com/IllyaYalovyy).
 - man findet auch ``bsaf-1.9.2.jar``, erstellt von Illya Yalovyy, mit Zeitstempel vom 04.07.2011. In den sourcen sind keine Unterschiede.
 
-```xml
+```pom
   <url>http://kenai.com/projects/bsaf</url>
 ...
     <developer>
