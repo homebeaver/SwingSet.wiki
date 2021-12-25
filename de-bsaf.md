@@ -5,6 +5,9 @@ BSAF steht für Better [Swing Application Framework](https://en.wikipedia.org/wi
 - ``bsaf-1.9.1.jar`` hat den Zeitstempel vom 02.07.2011. Built-By: [etf](https://github.com/IllyaYalovyy).
 - man findet auch ``bsaf-1.9.2.jar``, erstellt von Illya Yalovyy, mit Zeitstempel vom 04.07.2011. In den sourcen sind keine Unterschiede.
 
+```xml
+  <url>http://kenai.com/projects/bsaf</url>
+...
     <developer>
       <id>etf</id>
       <name>Illya Yalovyy</name>
@@ -13,5 +16,6 @@ BSAF steht für Better [Swing Application Framework](https://en.wikipedia.org/wi
       </roles>
       <email>yalovoy@gmail.com</email>
     </developer>
+```
 
 Da BSAF jnlp (webstart) benötigt, lässt es sich nur mit Java <=V.8 vollständig neu compilieren.
