@@ -7,7 +7,7 @@
 : SwingLabs starting its [first commit](https://www.openhub.net/p/swinglabs/commits/1593814) in Februar
 
 2006
-: begin of development of an open-source implementation called ["appframework"](https://en.wikipedia.org/wiki/Swing_Application_Framework)
+: SwingSet2 released (for [J2SE 5.0](https://en.wikipedia.org/wiki/Java_version_history#J2SE_5.0)), begin of development of an open-source implementation called ["appframework"](https://en.wikipedia.org/wiki/Swing_Application_Framework)
 
 2009
 : [Sun acquisition by Oracle](https://en.wikipedia.org/wiki/Sun_acquisition_by_Oracle), SwingLabs becomes Kenai project
@@ -19,7 +19,7 @@
 : Oracle announced that it will migrate java.net portal to Kenai.com codebase; kenai.com becomes not public
 
 2012
-: Last release [[BSAF|de-bsaf]] 1.9.1
+: Last release of [[BSAF|de-bsaf]] 1.9.1
 
 2013
 : ending of SwingLabs with last commit on Oct 9
