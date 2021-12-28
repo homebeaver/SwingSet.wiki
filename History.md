@@ -4,10 +4,10 @@
 : [java.net website](https://en.wikipedia.org/wiki/Java.net) was announced by Sun during JavaOne
 
 2005
-: SwingLabs starting its [first commit](https://www.openhub.net/p/swinglabs/commits/1593814) in Februar
+: SwingLabs starting its [first commit](https://www.openhub.net/p/swinglabs/commits/1593814) in Februar, in Summer [SwingSet2 demo](https://github.com/homebeaver/SwingSet2-demos/releases/tag/1.0.0) released (for [J2SE 5.0](https://en.wikipedia.org/wiki/Java_version_history#J2SE_5.0))
 
 2006
-: SwingSet2 released (for [J2SE 5.0](https://en.wikipedia.org/wiki/Java_version_history#J2SE_5.0)), begin of development of an open-source implementation called ["appframework"](https://en.wikipedia.org/wiki/Swing_Application_Framework)
+: begin of development of an open-source implementation called ["appframework"](https://en.wikipedia.org/wiki/Swing_Application_Framework)
 
 2009
 : [Sun acquisition by Oracle](https://en.wikipedia.org/wiki/Sun_acquisition_by_Oracle), SwingLabs becomes Kenai project

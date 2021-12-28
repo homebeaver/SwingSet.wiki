@@ -11,3 +11,5 @@ Phasen:
 - Ampel rot-gelb : (⚪🟡🔴)
 - Ampel grün : (🟢⚪⚪)
 - Ampel gelb : (⚪🟡⚪)
+
+siehe auch: https://github.com/vdurmont/emoji-java
