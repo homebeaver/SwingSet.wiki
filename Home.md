@@ -4,7 +4,7 @@ Welcome to the SwingSet wiki!
 
 ## [[Projects and dependences|Maven-projects-and-dependences]]
 
-## [[Tests]]
+## [[Tests (de)]|de-Tests]
 
 ## [[Demos (de)|de-Demos]]
 
