@@ -18,9 +18,7 @@ dazu siehe Kommentar der Klasse ``Visual`` :
 
 ```java
 package org.jdesktop.test.categories;
-
 import ...
-
 /**
  * A category to use on tests that require visual display. 
  * This does not mean that the tests require to be seen, 
@@ -35,6 +33,6 @@ public @interface Visual { }
 
 Kommentar der Klasse ``Issue`` :
 
-A category to use on tests that require demonstrate an issue. These tests are expected to failuntil the code in question is fixed. 
+A category to use on tests that require demonstrate an issue. These tests are expected to fail until the code in question is fixed. 
 
-Issue is used in preference to ``org.junit.Ignore``, so that automated builds canoccasionally run these tests to determine if a fix addresses a known issue. This is often thecase when two seemingly unrelated bugs have the same source issue. Solving the second bugresolves both, so we need to know when that happens.
+Issue is used in preference to ``org.junit.Ignore``, so that automated builds can occasionally run these tests to determine if a fix addresses a known issue. This is often the case when two seemingly unrelated bugs have the same source issue. Solving the second bug resolves both, so we need to know when that happens.
