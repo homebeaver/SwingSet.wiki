@@ -2,13 +2,10 @@
 
 ## A
 
-ACH
-: das [Automated Clearing House](https://en.wikipedia.org/wiki/Automated_Clearing_House) ist ein elektronisches Überweisungsnetz, das in den Vereinigten Staaten verwendet wird, ähnlich dem [SWIFT](#s) in Europa
-
 ## B
 
 BSAF 
-: [Better Swing Application Framework](https://en.wikipedia.org/wiki/Swing_Application_Framework), [[de-bsaf|BSAF-ref]]
+: [Better Swing Application Framework](https://en.wikipedia.org/wiki/Swing_Application_Framework), [[BSAF-ref|de-bsaf]]
 
 ## C
 
@@ -54,7 +51,7 @@ L&F
 ## S
 
 SwingLabs
-: [[History|History of SwingLabs]]
+: [[History of SwingLabs|History]]
 
 SwingSet2
 : github repo: [SwingSet2-demos](https://github.com/homebeaver/SwingSet2-demos)
@@ -65,7 +62,7 @@ SwingSet3
 ## T
 
 Tests 
-: [[de-Tests|Tests (de)]]
+: [[Tests (de)|de-Tests]]
 
 ## U
 
