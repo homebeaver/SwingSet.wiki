@@ -1,11 +1,80 @@
-sidebar
+# Glossar
 
-# h1
+## A
 
+ACH
+: das [Automated Clearing House](https://en.wikipedia.org/wiki/Automated_Clearing_House) ist ein elektronisches Überweisungsnetz, das in den Vereinigten Staaten verwendet wird, ähnlich dem [SWIFT](#s) in Europa
 
+## B
 
-Markdown has two types of links: inline and reference. For both types of links, the text you want to display to the user is placed in square brackets. For example, if you want your link to display the text “GitHub”, you write [GitHub].
+BSAF 
+: [Better Swing Application Framework](https://en.wikipedia.org/wiki/Swing_Application_Framework), [[de-bsaf|BSAF-ref]]
 
-To create an inline link, create a set of parentheses immediately after the brackets and write your URL within the parentheses. (e.g., [GitHub](https://github.com/)). Relative paths are allowed in inline links.
+## C
 
-To create a reference link, use two sets of square brackets. [[Home|Home-ref]] will link to the internal reference internal-ref.
+## D
+
+## E
+
+EDT
+: [Event Dispatch Thread](https://en.wikipedia.org/wiki/Event_dispatching_thread)
+
+## F
+
+## G
+
+## H
+
+## I
+
+## J
+
+## K
+
+## L
+
+LazyValue
+: TODO siehe MetalButtonPainterIssues
+
+L&F
+: als [Look&Feel](https://de.wikipedia.org/wiki/Look_and_Feel) wird das Aussehen und Verhalten der Benutzeroberfäche bezeichnet.
+
+## M
+
+## N
+
+## O
+
+## P
+
+## Q
+
+## R
+
+## S
+
+SwingLabs
+: [[History|History of SwingLabs]]
+
+SwingSet2
+: github repo: [SwingSet2-demos](https://github.com/homebeaver/SwingSet2-demos)
+
+SwingSet3
+: github repo: [SwingSet3](https://github.com/homebeaver/SwingSet3), [[Demos|SwingSet2-demos]] 
+
+## T
+
+Tests 
+: [[de-Tests|Tests (de)]]
+
+## U
+
+## V
+
+## W
+
+## X
+
+## Y
+
+## Z
