@@ -11,6 +11,9 @@ BSAF
 
 ## D
 
+dependences
+: [[dependences in SwingSet3|Maven-projects-and-dependences]]
+
 ## E
 
 EDT
@@ -57,7 +60,7 @@ SwingSet2
 : github repo: [SwingSet2-demos](https://github.com/homebeaver/SwingSet2-demos)
 
 SwingSet3
-: github repo: [SwingSet3](https://github.com/homebeaver/SwingSet3), [[Demos|SwingSet2-demos]] 
+: github repo: [SwingSet3](https://github.com/homebeaver/SwingSet3), [[SwingSet2-demos|Demos]] 
 
 ## T
 
