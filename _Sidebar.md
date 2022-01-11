@@ -4,15 +4,15 @@
 
 ## B
 
-BSAF 
-: [Better Swing Application Framework](https://en.wikipedia.org/wiki/Swing_Application_Framework), [[BSAF-ref|de-bsaf]]
+[[BSAF|de-bsaf]]
+: [Better Swing Application Framework](https://en.wikipedia.org/wiki/Swing_Application_Framework)
 
 ## C
 
 ## D
 
 dependences
-: [[dependences in SwingSet3|Maven-projects-and-dependences]]
+: [[projects in SwingSet3|Maven-projects-and-dependences]]
 
 ## E
 
@@ -30,6 +30,9 @@ EDT
 ## J
 
 ## K
+
+Kenai
+: [[History of SwingLabs|History]]
 
 ## L
 
