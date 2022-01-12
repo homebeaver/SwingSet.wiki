@@ -1,8 +1,11 @@
 ## BSAF
 
-BSAF steht für [Better Swing Application Framework](https://en.wikipedia.org/wiki/Swing_Application_Framework). Es ist aus dem appframework Projekt in 2009 entstanden und mit Kenai bzw. [[SwingLabs 2013|History]] untergegangen. Laut wikipedia wurde die letzte Version der BSAF lib (1.9.1) 2012 veröffentlicht. 
+BSAF steht für [Better Swing Application Framework](https://en.wikipedia.org/wiki/Swing_Application_Framework). Es ist aus dem appframework Projekt in 2009 entstanden und mit Kenai bzw. [[SwingLabs 2013|History]] untergegangen. Laut wikipedia wurde die letzte Version der BSAF lib (1.9.1) 2012 veröffentlicht.
 
-- ``bsaf-1.9.1.jar`` hat den Zeitstempel vom 02.07.2011. Built-By: [etf](https://github.com/IllyaYalovyy).
+JDNC 
+: Java Desktop Network Component - das Projekt wurde durch Swing Application Framework ersetzt
+
+- ``bsaf-1.9.1.jar`` hat den Zeitstempel vom 02.07.2011. Built-By: [Illya etf](https://github.com/IllyaYalovyy).
 - man findet auch ``bsaf-1.9.2.jar``, erstellt von Illya Yalovyy, mit Zeitstempel vom 04.07.2011. In den sourcen sind keine Unterschiede.
 
 ```xml

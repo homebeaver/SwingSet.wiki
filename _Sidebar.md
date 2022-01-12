@@ -29,6 +29,9 @@ EDT
 
 ## J
 
+JDNC
+: Java Desktop Network Component, s. [[BSAF|de-bsaf]]
+
 ## K
 
 Kenai
