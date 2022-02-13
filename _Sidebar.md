@@ -51,6 +51,9 @@ L&F
 
 ## O
 
+OSSRH
+: Open Source Software Repository Hosting, zentrales öffentliches Repository für Artefakte: Nexus von Sonytype, Maven Central
+
 ## P
 
 ## Q
