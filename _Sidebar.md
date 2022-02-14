@@ -56,6 +56,9 @@ OSSRH
 
 ## P
 
+public key server
+: siehe https://central.sonatype.org/publish/requirements/gpg/#distributing-your-public-key
+
 ## Q
 
 ## R
