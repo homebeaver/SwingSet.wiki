@@ -9,6 +9,9 @@
 2006
 : begin of development of an open-source implementation called ["appframework"](https://en.wikipedia.org/wiki/Swing_Application_Framework)
 
+2008
+: ``XTreeDemo`` created, TreeDemoIconValues Created on 14.12.2009
+
 2009
 : [Sun acquisition by Oracle](https://en.wikipedia.org/wiki/Sun_acquisition_by_Oracle), SwingLabs becomes Kenai project
 
