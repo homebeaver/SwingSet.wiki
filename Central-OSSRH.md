@@ -18,17 +18,24 @@ Einen Leitfaden für die Veröffentlichung auf nexus central gibt es unter [cent
 
 *Congratulations! Welcome to the Central Repository! ``io.github.homebeaver`` has been prepared ...*
 
-#### Erstellen einer Signatur zum Signieren der Artefacte
+#### Erstellen einer Signatur zum Signieren der Artefakte
 
 Öffentliche Artifakte müssen sicherstellen, dass sie vom ursprünglichen Ersteller stammen. Daher werden nur signierte Artefakte akzeptiort. Zu diesem Thema siehe [gpg4win](https://www.gpg4win.org/) oder andere Software.
 
 - der öffentliche Schlüssel muss auf einem der drei key server veröffentlicht werden:
-     * keyserver.ubuntu.com
-     * keys.openpgp.org
-     * pgp.mit.edu
+     * ``keyserver.ubuntu.com``
+     * ``keys.openpgp.org``
+     * ``pgp.mit.edu``
      
-- Näheres zu GPG auf [central requirements/gpg](https://central.sonatype.org/publish/requirements/gpg/)
+- Näheres zu [PGP](https://de.wikipedia.org/wiki/OpenPGP) auf [central requirements/gpg](https://central.sonatype.org/publish/requirements/gpg/)
 
 #### Upload der Artefakte
 
 Jetzt können die Projekt jars auf den Nexus Repository Manager übertragen werden. Am einfachsten geschieht das per [Maven-Plug](https://maven.apache.org/plugins/maven-deploy-plugin/) im Rahmen eines [Maven-Lebenszyklus](https://de.wikipedia.org/wiki/Apache_Maven#Maven-Lebenszyklen_(Lifecycle)). Auch für andere Schritte (Signieren, Compilieren, Testen, Java-doc) gibt es maven-Plug-ins.
+
+Leider ist es damit noch nicht ganz getan. Abschliessend muss das Projekt auf nexus *released* werden. Dies startet eine umfangreiche formale Prüfung der Artefakte. Unter anderen wird geprüft
+
+- ob java-doc existiert
+- ob Sicherheitslücken existieren, Beispiel [JUnit4 v4.7-4.13](https://www.opencve.io/cve/CVE-2020-15250)
+
+Schliesslich sind die Artefakte öffentlich, Beispiel [SwingSet3 SwingX 1.6.8](https://search.maven.org/search?q=homebeaver)
