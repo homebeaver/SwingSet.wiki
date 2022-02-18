@@ -2,6 +2,8 @@ Welcome to the SwingSet wiki!
 
 ## [[brief History of SwingLabs|History]]
 
+## [[Central Repos|Central-OSSRH]]
+
 ## [[Projects and dependences|Maven-projects-and-dependences]]
 
 ## [[Tests (de)|de-Tests]]

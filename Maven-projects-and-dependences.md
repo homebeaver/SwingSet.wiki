@@ -3,19 +3,13 @@
 The SwingSet3 aka swingx-Project consists of 11 modules and a demos subproject, which is not maven. All subdirs are prefix by ``swingx-``, e.g. ``swingx-core``, ``swingx-demos``.
  
 ```xml
-  <parent>
-    <groupId>net.java</groupId>
-    <artifactId>jvnet-parent</artifactId>
-    <version>3</version>
-  </parent>
-  <modelVersion>4.0.0</modelVersion>
-  <groupId>org.swinglabs.swingx</groupId>
-  <artifactId>swingx-project</artifactId>
-  <packaging>pom</packaging>
-  <name>SwingX</name>
-...
+  <groupId>io.github.homebeaver</groupId>
+  <artifactId>swingset3</artifactId>
+  <version>1.6.8</version>
+  <packaging>pom</packaging> <!-- multi-module project -->
   <modules>
     <module>swingx-mavensupport</module>
+    <module>swingx-testsupport</module>
     <module>swingx-common</module>
     <module>swingx-autocomplete</module>
     <module>swingx-action</module>
@@ -23,10 +17,8 @@ The SwingSet3 aka swingx-Project consists of 11 modules and a demos subproject, 
     <module>swingx-graphics</module>
     <module>swingx-plaf</module>
     <module>swingx-core</module>
-    <!-- not in target lib: -->
-    <module>swingx-beaninfo</module>
-    <module>swingx-testsupport</module>
     <module>swingx-all</module>
+    <module>swingx-beaninfo</module>
   </modules>
 ```
 
