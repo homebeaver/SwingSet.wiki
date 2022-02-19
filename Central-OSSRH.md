@@ -23,8 +23,8 @@ Einen Leitfaden für die Veröffentlichung auf nexus central gibt es unter [cent
 Öffentliche Artifakte müssen sicherstellen, dass sie vom ursprünglichen Ersteller stammen. Daher werden nur signierte Artefakte akzeptiert. Zu diesem Thema siehe [gpg4win](https://www.gpg4win.org/) oder andere Software.
 
 - der öffentliche Schlüssel muss auf einem der drei key server veröffentlicht werden:
-     * ``[keyserver.ubuntu.com](https://keyserver.ubuntu.com/pks/lookup?search=homebeaver&fingerprint=on&op=index)``
-     * ``[keys.openpgp.org](https://keys.openpgp.org/search?q=460F209C92806DD3)``
+     * [keyserver.ubuntu.com](https://keyserver.ubuntu.com/pks/lookup?search=homebeaver&fingerprint=on&op=index)
+     * [keys.openpgp.org](https://keys.openpgp.org/search?q=460F209C92806DD3)
      * ``pgp.mit.edu``
      
 - Näheres zu [PGP](https://de.wikipedia.org/wiki/OpenPGP) unter [central requirements/gpg](https://central.sonatype.org/publish/requirements/gpg/)
