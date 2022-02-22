@@ -10,8 +10,8 @@ Welcome to the SwingSet wiki!
 ## ui-Elements
 ### [Buttons]
 ### [[JXCollapsiblePane (de)|de-JXCollapsiblePane]]
-### [[JXHyperlink (de)|de-JXHyperlink]]
 ### [[JXLoginPane (de)|de-JXLoginPane]]
+### [[JXTable (de)|de-JXTable]]
 
 ## [[Tests (de)|de-Tests]]
 

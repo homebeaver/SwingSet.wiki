@@ -21,7 +21,7 @@ Für `HyperlinkDemo` habe ich ein paar `HyperlinkDemo_de.properties` erstellt. S
 
 ## bugs
 
-BUG in `JXHyperlink.setURI`
+BUG in `JXHyperlink.setURI`, siehe https://github.com/homebeaver/SwingSet/issues/20
 ```java
 	plainBrowse.setURI(new URI("https://swingx.dev.java.net"));
 	// default browser action, text defaults to url`
