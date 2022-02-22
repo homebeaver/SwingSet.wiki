@@ -6,9 +6,9 @@ Welcome to the SwingSet wiki!
 
 ## [[Projects and dependences|Maven-projects-and-dependences]]
 
-## [Actions]
+## [[Actions]]
 ## ui-Elements
-### [Buttons]
+### [[Buttons]]
 ### [[JXCollapsiblePane (de)|de-JXCollapsiblePane]]
 ### [[JXLoginPane (de)|de-JXLoginPane]]
 ### [[JXTable (de)|de-JXTable]]
