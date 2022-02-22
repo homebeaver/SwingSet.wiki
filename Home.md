@@ -6,10 +6,14 @@ Welcome to the SwingSet wiki!
 
 ## [[Projects and dependences|Maven-projects-and-dependences]]
 
+## [Actions]
+## ui-Elements
+### [Buttons]
+### [[JXCollapsiblePane (de)|de-JXCollapsiblePane]]
+### [[JXHyperlink (de)|de-JXHyperlink]]
+### [[JXLoginPane (de)|de-JXLoginPane]]
+
 ## [[Tests (de)|de-Tests]]
 
 ## [[Demos (de)|de-Demos]]
 
-## [[JXCollapsiblePane (de)|de-JXCollapsiblePane]]
-## [[JXHyperlink (de)|de-JXHyperlink]]
-## [[JXLoginPane (de)|de-JXLoginPane]]
