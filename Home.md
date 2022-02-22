@@ -11,4 +11,5 @@ Welcome to the SwingSet wiki!
 ## [[Demos (de)|de-Demos]]
 
 ## [[JXCollapsiblePane (de)|de-JXCollapsiblePane]]
+## [[JXHyperlink (de)|de-JXHyperlink]]
 ## [[JXLoginPane (de)|de-JXLoginPane]]
