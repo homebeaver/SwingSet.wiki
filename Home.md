@@ -12,6 +12,7 @@ Welcome to the SwingSet wiki!
 ### [[JXCollapsiblePane (de)|de-JXCollapsiblePane]]
 ### [[JXLoginPane (de)|de-JXLoginPane]]
 ### [[JXTable (de)|de-JXTable]]
+### [[JXTaskPane (de)|de-JXTaskPane]]
 
 ## [[Tests (de)|de-Tests]]
 
