@@ -20,7 +20,7 @@ Beide Projekte sind nicht maven, obwohl es eine POM gibt. Daher überlege ich, d
 
 ## Aufbau einer Demo Klasse
 
-am Beispiel von ``AutoCompleteDemo.java``. Eine Demo Klasse sollte von ``DefaultDemoPanel`` abgeleitet sein. Dies ist nicht immer der Fall. Manche Demos leiten von ``JXPanel`` bzw. ``JPanel`` ab, siehe [hier](#MultiSplitPaneDemo). Die Kategorie wird als property festgelegt:
+am Beispiel des SwingSet3-demos ``AutoCompleteDemo.java``. Eine SwingSet3-Demo Klasse sollte von ``DefaultDemoPanel`` abgeleitet sein. Dies ist nicht immer der Fall. Manche Demos leiten von ``JXPanel`` bzw. ``JPanel`` ab, siehe [hier](#MultiSplitPaneDemo). Die Kategorie wird als property festgelegt:
 
 ```java
 package org.jdesktop.swingx.demos.autocomplete;

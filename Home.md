@@ -6,6 +6,8 @@ Welcome to the SwingSet wiki!
 
 ## [[Projects and dependences|Maven-projects-and-dependences]]
 
+## [[AutoComplete (de)|de-AutoComplete]]
+
 ## [[Actions]]
 ## ui-Elements
 ### [[Buttons]]
