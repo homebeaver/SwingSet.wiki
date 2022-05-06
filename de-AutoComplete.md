@@ -23,3 +23,22 @@ Das AutoComplete-Feature hat zwei Auspägungen
 
 * strict
 * non-strict
+
+`AutoCompleteDemo` zeigt beide Feature Auspägungen indem `AutoCompleteDecorator.decorate` benutzt wird:
+
+```java
+...
+    private JComboBox<String> strictComboBox, nonStrictComboBox;
+...    
+        strictComboBox = new JComboBox<String>();
+        nonStrictComboBox = new JComboBox<String>();
+...        
+        strictComboBox.setModel(new ListComboBoxModel<String>(names));
+        nonStrictComboBox.setModel(new ListComboBoxModel<String>(names));
+...        
+        AutoCompleteDecorator.decorate(strictComboBox);
+        
+        nonStrictComboBox.setEditable(true); // damit wir non-strict eingeschaltet
+        AutoCompleteDecorator.decorate(nonStrictComboBox);
+```
+        
