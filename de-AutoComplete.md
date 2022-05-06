@@ -24,6 +24,11 @@ Das AutoComplete-Feature hat zwei Auspägungen
 * strict
 * non-strict
 
+Das Beispiel zeigt eine `JComboBox` mit Vornamen. Der Nutzer tippt 'J','O','R' and 'G'... Nach jedem Buchstaben wird die mögliche Eingabe angezeigt:
+
+
+[[image/AutoComplete-example.gif]]
+
 `AutoCompleteDemo` zeigt beide Feature Auspägungen indem `AutoCompleteDecorator.decorate` benutzt wird:
 
 ```java
