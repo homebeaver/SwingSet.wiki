@@ -24,8 +24,7 @@ Das AutoComplete-Feature hat zwei Auspägungen
 * strict
 * non-strict
 
-Das Beispiel zeigt eine `JComboBox` mit Vornamen. Der Nutzer tippt 'J','O','R' and 'G'... Nach jedem Buchstaben wird die mögliche Eingabe angezeigt:
-
+Das Beispiel zeigt eine `JComboBox` mit Vornamen. Der Nutzer tippt 'J','O','R' and 'G'... Nach jedem Buchstaben wird die mögliche Eingabe angezeigt. Bei "strict" werden nur die Vorgaben akzeptiert:
 
 [[image/AutoComplete-example.gif]]
 
