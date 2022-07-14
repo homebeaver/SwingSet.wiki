@@ -1,9 +1,9 @@
 ## Color
 
-Es gibt über 16Mio Farben 256*256*256 im [sRGB Farbraum}(https://de.wikipedia.org/wiki/SRGB-Farbraum). 
+Es gibt über 16Mio Farben 256x256x256 im [sRGB Farbraum](https://de.wikipedia.org/wiki/SRGB-Farbraum). 
 Nur wenige sind einheitlich benannt :
-- https://en.wikipedia.org/wiki/Template:Color_chart_X11
-- https://www.w3.org/TR/css-color-3/#html4 und https://www.w3.org/TR/css-color-3/#svg-color
+- [X11 color chart](https://en.wikipedia.org/wiki/Template:Color_chart_X11)
+- [W3C Basic color keywords](https://www.w3.org/TR/css-color-3/#html4) und [W3C Extended color keywords](https://www.w3.org/TR/css-color-3/#svg-color)
 
 Es gibt zwischen X11 und W3C Unstimmigkleiten bei der Benennung
 siehe https://en.wikipedia.org/wiki/X11_color_names
