@@ -36,7 +36,7 @@ Tabelle mit 3 Zuständen
 
 Licht aus: | alpha = 66%: | Licht an:
 ------------ | ------------- | -------------
-[[image/PaintPickerDemoBLACK.PNG]] | [[image/PaintPickerDemoAlpha66.PNG]] | [image/PaintPickerDemoAlpha0.PNG]]
+[[image/PaintPickerDemoBLACK.PNG]] | [[image/PaintPickerDemoAlpha66.PNG]] | [[image/PaintPickerDemoAlpha0.PNG]]
 
 ### AnimatedDimmer
 
