@@ -85,6 +85,9 @@ SwingSet3
 Tests 
 : [[Tests (de)|de-Tests]]
 
+Trident 
+: [[Trident animation library (de)|de-trident]]
+
 ## U
 
 ## V
