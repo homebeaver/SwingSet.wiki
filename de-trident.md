@@ -5,15 +5,34 @@
 `package org.pushingpixels.trident` von Kirill Grouchnikov(https://www.pushing-pixels.org/about-kirill) dient zum Erstellen von Animationen in Java. 
 
 Stichworte:
-- timeline : eine Zeitskala für die Animation [0..1] mit Beginn bei 0 und Ende bei 1
-- timeline duration : Dauer der Animation in msec
-- timeline pulse / point : ein Ereignis während der Animation auf der Zeitskala
-- timeline play : 
-- timeline state :
-- timeline property : ein Objekt mit setter `public void setValue(float point)`
-- timeline listener :
+- **timeline** : Szenario mit Zeitskala für die Animation mit Beginn und Ende im Intervall [0..1] 
+- **timeline duration** : Dauer der Animation in msec
+- **timeline pulse** / **point** : ein Ereignis während der Animation auf der Zeitskala
+- **timeline play** : führt die Annimation aus von vom Beginn bis zum Ende
+- **timeline state** : status der timeline  
+- **timeline property** : ein Objekt xxx mit setter `public void setXxx(float point)`
+- **timeline listener** :
 
-Note that while the number of timeline pulses is directly proportional to the timeline duration, the actual number of pulses, as well as the intervals between each successive pair of pulses depends on the current load of the system and the virtual machine. As such, the application code must not make any assumptions about when the timeline pulses will happen, and how many pulses will happen throughout the duration of the timeline.
+Die Anzahl der Ereignisse/**pulse** ist propotional zu Dauer/**duration**. Sowohl die Anzahl wie auch der Abstand zwischen zwei Ereignisse hängt von der Systemauslastung ab und ist dadurch nicht verhersagbar.
+
+Beispiel: Animation über 500 Millisekunden liefert 13 **pulse**
+
+```
+pulseno 0: 0.0 -> 0.0
+pulseno 1: 0.0 -> 0.0
+pulseno 2: 0.0 -> 0.082
+pulseno 3: 0.082 -> 0.176
+pulseno 4: 0.176 -> 0.268
+pulseno 5: 0.268 -> 0.36
+pulseno 6: 0.36 -> 0.454
+pulseno 7: 0.454 -> 0.548
+pulseno 8: 0.548 -> 0.64199996
+pulseno 9: 0.64199996 -> 0.738
+pulseno 10: 0.738 -> 0.83199996
+pulseno 11: 0.83199996 -> 0.928
+pulseno 12: 0.928 -> 1.0
+```
+
 
 ## timeline property
 
@@ -22,23 +41,17 @@ Nehmen wir an wir wollen eine App zum Lichteinschalten erstellen. Zunächst ganz
 - Bildschirm ist dunkel
 - App wird gestartet : Bildschirm ist hell, man sieht den Desktop
 
-Das ist ohne Animatiion. Mit Animation geht das Lichteinschalten langsamer. Wie beim Dimmer.
+Das ist ohne Animatiion. Mit Animation geht das Einschalten langsamer. Wie beim Dimmer.
 
-- Die Animation dauert 1 Sekunde, timeline duration = 1000
-- Der Bildschirm/Desktop bekommt einen schwarzen pane davorgesetzt, `Color.BLACK` , nicht durchsichtig, `alpha=255`
-- `Color.alpha=0` bedeutet voll transparent, also das Licht ist an
-- Ein Dimmerprogramm, der per Reglerbutton für alpa bedient wird gibt es schon, z.B. `PaintPickerDemo`
-- wir wollen aber einen animierten Dimmer ohne Schieberegler
-
-Unser AnimatedDimmer property muss die `setValue`-Methode für timeline anbieten und darauf eine Dimmerfarbe erzeugen:
-
-    float alpha = 0f.
-    Color color = Color.BLACK; // Dimmerfarbe, inital == Licht aus
-    public void setValue(float newValue) {
-        this.alpha = newValue;
-        Color(255, 255, 255, (int)(alpha*255+0.5));
-    }
-
+- Der Raum, wo wir das "Licht einschalten" ist ein beliebiges Foto
+- Dh. unsere app blendet das Foto ein oder oder auch aus
+- wir impementieren die Annimation mittels [[JXPanel|de-JXPanel]], denn dort gibt es das [[Alpha Support Feature|de-JXPanel#alpha-support]]
+- Die Animation soll 2 Sekunden dauern, timeline duration = 2000
+- Initial is der Bildschirm/JXPanel voll transparent `xpanel.Alpha= 0f` (man kann ihn nicht sehen)
+- Dagegen bedeutet `xpanel.Alpha= 1f` der Inhalt von JXPanel (das Foto) ist voll Sichtbar
+- Ein Dimmerprogramm, der per Regler für alpa bedient wird, gibt es, z.B. `PaintPickerDemo`
+- wir wollen aber einen animierten Dimmer
+- so ein Programm existiert als `XPanelDemo` in [SwingSet3-Demos](https://github.com/homebeaver/SwingSet3)
 
 ### PaintPickerDemo
 
@@ -48,20 +61,51 @@ Licht aus: | alpha = 66%: | Licht an:
 ------------ | ------------- | -------------
 [[image/PaintPickerDemoBLACK.PNG]] | [[image/PaintPickerDemoAlpha66.PNG]] | [[image/PaintPickerDemoAlpha0.PNG]]
 
-### AnimatedDimmer
+### XPanelDemo
 
-Den Kern der Klasse `AnimatedDimmer`, deren Instanz die timeline property ist,  haben wir oben erstellt.
-Die Methode `setValue` können wir auch `setAlpha` nennen.
-Jetzt muss sie noch mit der timeline verknüpft werden:
+Als **timeline property** nutzen wir `xpanel.alpha` für das wir noch eine setter Methode `setAlphaProp` benötigen. Ganz nebenbei annimieren wir dabei noch einen Schieberegler.
 
-        AnimatedDimmer dimmerProperty = new AnimatedDimmer();
-        Timeline timeline = new Timeline(dimmerProperty);
-        timeline.setDuration ...
-        timeline.addPropertyToInterpolate("value", 0.0f, 1.0f);
-        System.out.println("default Duration = " + timeline.getDuration());
-        //timeline.play();
-        timeline.playReverse(); // von 1 nach 0
-        
-TODO
+```java
+    Timeline timeline;
+	 private JXPanel xpanel;
+    private JSlider alphaSlider;
+    ...
+    public void setAlphaProp(float newValue) {
+        xpanel.setAlpha(newValue);
+        alphaSlider.setValue((int)(newValue*255+0.5));
+    }
+    ...
+    timeline.addPropertyToInterpolate("alphaProp", 0.0f, 1.0f);
+```
 
-TODO
+#### Einblenden und Ausblenden
+
+Das Einblenden wird mit `timeline.play(); // fade in` implementiert. 
+Auch das Ausblenden lässt sich einfach implementieren. Die Ereignisse der Animation werden rückwärts generiert. 
+Wir müssen nur sicherstellen, dass anfangs Alpha auf 1 gesetzt wird:
+
+```java
+        	setAlphaProp(1f);
+        	timeline.playReverse(); // fade out
+```
+
+#### timeline state
+
+Beim **timeline play** bzw. **playReverse** werden mehrere **timeline state** durchlaufen
+
+```
+                   +------------------+
+                   v                  |                 
+IDLE --play---------> PLAYING_FORWARD --> DONE --notifying listeners--> IDLE
+     \-playReverse--> PLAYING_REVERSE -/                   |
+                   ^                  |
+                   +------------------+
+```
+
+PLAYING_FORWARD und PLAYING_REVERSE werden **aktive** states genannt. Es gibt noch inaktive Status,
+auf die ich hier nicht eingehe:
+
+- READY
+- SUSPENDED
+- CANCELLED
+
