@@ -1,8 +1,8 @@
-## de-trident
+<!--- ## de-trident --->
 
 ## Trident animation library
 
-`package org.pushingpixels.trident` von Kirill Grouchnikov(https://www.pushing-pixels.org/about-kirill) dient zum Erstellen von Animationen in Java. 
+`package org.pushingpixels.trident` von [Kirill Grouchnikov](https://www.pushing-pixels.org/about-kirill) dient zum Erstellen von Animationen in Java. 
 
 Stichworte:
 - **timeline** : Szenario mit Zeitskala für die Animation mit Beginn und Ende im Intervall [0..1] 
@@ -13,7 +13,7 @@ Stichworte:
 - **timeline property** : ein Objekt xxx mit setter `public void setXxx(float point)`
 - **timeline listener** :
 
-Die Anzahl der Ereignisse/**pulse** ist propotional zu Dauer/**duration**. Sowohl die Anzahl wie auch der Abstand zwischen zwei Ereignisse hängt von der Systemauslastung ab und ist dadurch nicht verhersagbar.
+Die Anzahl der Ereignisse/**pulse** ist propotional zu Dauer/**duration**. Sowohl die Anzahl wie auch der Abstand zwischen zwei Ereignisse hängt von der Systemauslastung ab und sind dadurch nicht verhersagbar.
 
 Beispiel: Animation über 500 Millisekunden liefert 13 **pulse**
 
@@ -39,20 +39,23 @@ pulseno 12: 0.928 -> 1.0
 Nehmen wir an wir wollen eine App zum Lichteinschalten erstellen. Zunächst ganz einfach:
 
 - Bildschirm ist dunkel
-- App wird gestartet : Bildschirm ist hell, man sieht den Desktop
+- App wird gestartet : Bildschirm ist hell, man sieht in den Raum
 
-Das ist ohne Animatiion. Mit Animation geht das Einschalten langsamer. Wie beim Dimmer.
+Das ist ohne Animatiion. Mit Animation geht das Einschalten langsamer. Wie beim Dimmer:
 
 - Der Raum, wo wir das "Licht einschalten" ist ein beliebiges Foto
-- Dh. unsere app blendet das Foto ein oder oder auch aus
+- Dh. unsere app blendet das Foto ein oder auch aus
 - wir impementieren die Annimation mittels [[JXPanel|de-JXPanel]], denn dort gibt es das [[Alpha Support Feature|de-JXPanel#alpha-support]]
-- Die Animation soll 2 Sekunden dauern, timeline duration = 2000
-- Initial is der Bildschirm/JXPanel voll transparent `xpanel.Alpha= 0f` (man kann ihn nicht sehen)
-- Dagegen bedeutet `xpanel.Alpha= 1f` der Inhalt von JXPanel (das Foto) ist voll Sichtbar
-- Ein Dimmerprogramm, der per Regler für alpa bedient wird, gibt es, z.B. `PaintPickerDemo`
+- Die Animation soll 2 Sekunden dauern, **timeline duration** = 2000
+- Initial is der Bildschirm/JXPanel voll transparent `xpanel.Alpha==0f` (man kann ihn nicht sehen)
+- Dagegen bedeutet `xpanel.Alpha==1f` der Inhalt von JXPanel (das Foto) ist voll sichtbar
+- Ein Dimmerprogramm, das per Regler für alpa bedient wird, gibt es, z.B. `PaintPickerDemo`
 - wir wollen aber einen animierten Dimmer
-- so ein Programm existiert als `XPanelDemo` in [SwingSet3-Demos](https://github.com/homebeaver/SwingSet3)
+- so ein Programm existiert als `XPanelDemo` in [SwingSet3-Demos](https://github.com/homebeaver/SwingSet3-demos/tree/master/src/main/java/org/jdesktop/swingx/demos/xpanel)
 
+[[image/JXPanelDemo.PNG]]
+
+<!---
 ### PaintPickerDemo
 
 Die drei Screenshots zeigen den alpha Schieberegler und die Vorschau mit dem Ergebnis
@@ -60,6 +63,7 @@ Die drei Screenshots zeigen den alpha Schieberegler und die Vorschau mit dem Erg
 Licht aus: | alpha = 66%: | Licht an:
 ------------ | ------------- | -------------
 [[image/PaintPickerDemoBLACK.PNG]] | [[image/PaintPickerDemoAlpha66.PNG]] | [[image/PaintPickerDemoAlpha0.PNG]]
+--->
 
 ### XPanelDemo
 
@@ -80,7 +84,8 @@ Als **timeline property** nutzen wir `xpanel.alpha` für das wir noch eine sette
 
 #### Einblenden und Ausblenden
 
-Das Einblenden wird mit `timeline.play(); // fade in` implementiert. 
+Das Einblenden wird mit `timeline.play(); // fade in` implementiert.
+ 
 Auch das Ausblenden lässt sich einfach implementieren. Die Ereignisse der Animation werden rückwärts generiert. 
 Wir müssen nur sicherstellen, dass anfangs Alpha auf 1 gesetzt wird:
 
@@ -97,7 +102,7 @@ Beim **timeline play** bzw. **playReverse** werden mehrere **timeline state** du
                    +------------------+
                    v                  |                 
 IDLE --play---------> PLAYING_FORWARD --> DONE --notifying listeners--> IDLE
-     \-playReverse--> PLAYING_REVERSE -/                   |
+     \-playReverse--> PLAYING_REVERSE -/ 
                    ^                  |
                    +------------------+
 ```
