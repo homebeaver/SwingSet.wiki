@@ -36,7 +36,7 @@ pulseno 11: 0.83199996 -> 0.928
 pulseno 12: 0.928 -> 1.0
 ```
 
-## Beispiel ohne Animation
+## Es werde Licht
 
 Nehmen wir an wir wollen eine App zum Lichteinschalten erstellen. Zunächst ganz einfach:
 
