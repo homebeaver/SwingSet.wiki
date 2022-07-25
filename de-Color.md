@@ -27,7 +27,7 @@ Ganz wenige Farbnamen gibt es in Klasse `Color`. Auch diese Benennung passt nich
 ```
 Color.BLACK      , // #000000 	0,0,0
 Color.WHITE      , // #FFFFFF 	255,255,255
-Color.GRAY       , // #808080 	128,128,128 - X11-Gray : #BEBEBE
+Color.GRAY       , // #808080 	128,128,128
 Color.LIGHT_GRAY , // #C0C0C0 	192,192,192 - auf W3C und anderen: silver
 Color.DARK_GRAY  , // #404040 	64,64,64 - keine Übereinstimmung mit anderen Namen
  ...
@@ -44,8 +44,12 @@ Color.GREEN      , // #00FF00 	0,255,0   - heisst in W3C und X11 lime
  ...
 ```
 
-Farbe:                  | Kontext awt:  | Kontext W3C | Kontext W3C
------------------------ | ------------- | ----------- | -----------
-[[image/awt-GREEN.png]] | Color.GREEN   | lime        | lime
-[[image/W3C-green.png]] |               | green       | green
+Farbe:                               | Kontext awt:  | Kontext X11 | Kontext W3C
+------------------------------------ | ------------- | ----------- | -----------
+[[image/W3C-green.png]]      #008000 |               | Green       | green
+[[image/awt-GREEN.png]]      #00FF00 | Color.GREEN   | Lime        | lime
+[[image/awt-DARK_GRAY.png]]  #00FF00 | Color.DARK_GRAY    |        | 
+[[image/W3C-darkgray.png]]   #A9A9A9 |                    | DarkGray     | darkgray
+[[image/awt-LIGHT_GRAY.png]] #C0C0C0 | Color.LIGHT_GRAY   | Silver        | silver
+[[image/W3C-lightgray.png]]  #D3D3D3 |                    | LightGray     | lightgray
 
