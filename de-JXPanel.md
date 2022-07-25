@@ -1,4 +1,4 @@
-## JXPanel
+<!--- ## JXPanel --->
 
 JXPanel ist von JPanel abgeleitet. 
 

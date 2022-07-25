@@ -9,7 +9,7 @@ Stichworte:
 - **timeline duration** : Dauer der Animation in msec
 - **timeline pulse** / **point** : ein Ereignis während der Animation auf der Zeitskala
 - **timeline play** : führt die Annimation aus von vom Beginn bis zum Ende
-- **[[#timeline-state]]** : status der timeline  
+- **[[timeline state|./#timeline-state]]** : status der timeline  
 - **timeline property** : ein Objekt xxx mit `public` setter `void setXxx(float point)`
 - **timeline listener** :
 
