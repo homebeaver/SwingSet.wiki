@@ -16,7 +16,7 @@ Welcome to the SwingSet wiki!
 
 ### [[JXTipOfTheDay (de)|de-JXTipOfTheDay]]
 ### [[JXCollapsiblePane (de)|de-JXCollapsiblePane]]
-### [[JXTaskPane (de)|de-TaskPane]]
+### [[JXTaskPane (de)|de-JXTaskPane]]
 ### [[JXMultiSplitPane (de)|de-JXMultiSplitPane]]
 ### [[JXPanel (de)|de-JXPanel]]
 ### [[JXTitledPanel (de)|de-JXTitledPanel]]
