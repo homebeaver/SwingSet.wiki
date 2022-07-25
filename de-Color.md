@@ -44,3 +44,4 @@ Color.GREEN      , // #00FF00 	0,255,0   - heisst in W3C und X11 lime
  ...
 ```
 
+java.awt.Color.GREEN `#00FF00` ist nicht W3C.GREEN `#008000`!
