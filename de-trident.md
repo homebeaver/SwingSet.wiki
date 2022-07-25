@@ -9,8 +9,8 @@ Stichworte:
 - **timeline duration** : Dauer der Animation in msec
 - **timeline pulse** / **point** : ein Ereignis während der Animation auf der Zeitskala
 - **timeline play** : führt die Annimation aus von vom Beginn bis zum Ende
-- **timeline state** : status der timeline  
-- **timeline property** : ein Objekt xxx mit setter `public void setXxx(float point)`
+- **[[timeline state|#timeline-state]]** : status der timeline  
+- **timeline property** : ein Objekt xxx mit `public` setter `void setXxx(float point)`
 - **timeline listener** :
 
 Die Anzahl der Ereignisse/**pulse** ist propotional zu Dauer/**duration**. Sowohl die Anzahl wie auch der Abstand zwischen zwei Ereignisse hängt von der Systemauslastung ab und sind dadurch nicht verhersagbar.
@@ -33,15 +33,18 @@ pulseno 11: 0.83199996 -> 0.928
 pulseno 12: 0.928 -> 1.0
 ```
 
-
-## timeline property
+## Beispiel ohne Animation
 
 Nehmen wir an wir wollen eine App zum Lichteinschalten erstellen. Zunächst ganz einfach:
 
 - Bildschirm ist dunkel
 - App wird gestartet : Bildschirm ist hell, man sieht in den Raum
 
-Das ist ohne Animatiion. Mit Animation geht das Einschalten langsamer. Wie beim Dimmer:
+Das ist ohne Animatiion. 
+
+## Animation `XPanelDemo`
+
+Mit Animation geht das Einschalten langsamer. Wie beim Dimmer:
 
 - Der Raum, wo wir das "Licht einschalten" ist ein beliebiges Foto
 - Dh. unsere app blendet das Foto ein oder auch aus
@@ -49,7 +52,7 @@ Das ist ohne Animatiion. Mit Animation geht das Einschalten langsamer. Wie beim 
 - Die Animation soll 2 Sekunden dauern, **timeline duration** = 2000
 - Initial is der Bildschirm/JXPanel voll transparent `xpanel.Alpha==0f` (man kann ihn nicht sehen)
 - Dagegen bedeutet `xpanel.Alpha==1f` der Inhalt von JXPanel (das Foto) ist voll sichtbar
-- Ein Dimmerprogramm, das per Regler für alpa bedient wird, gibt es, z.B. `PaintPickerDemo`
+- Ein Dimmerprogramm, das per Regler für alpa bedient wird, gibt es als Test `PaintPickerDemo`
 - wir wollen aber einen animierten Dimmer
 - so ein Programm existiert als `XPanelDemo` in [SwingSet3-Demos](https://github.com/homebeaver/SwingSet3-demos/tree/master/src/main/java/org/jdesktop/swingx/demos/xpanel)
 
@@ -65,33 +68,34 @@ Licht aus: | alpha = 66%: | Licht an:
 [[image/PaintPickerDemoBLACK.PNG]] | [[image/PaintPickerDemoAlpha66.PNG]] | [[image/PaintPickerDemoAlpha0.PNG]]
 --->
 
-### XPanelDemo
+### timeline property
 
 Als **timeline property** nutzen wir `xpanel.alpha` für das wir noch eine setter Methode `setAlphaProp` benötigen. Ganz nebenbei annimieren wir dabei noch einen Schieberegler.
 
 ```java
-    Timeline timeline;
-	 private JXPanel xpanel;
-    private JSlider alphaSlider;
-    ...
-    public void setAlphaProp(float newValue) {
-        xpanel.setAlpha(newValue);
-        alphaSlider.setValue((int)(newValue*255+0.5));
-    }
-    ...
-    timeline.addPropertyToInterpolate("alphaProp", 0.0f, 1.0f);
+Timeline timeline;
+private JXPanel xpanel;
+private JSlider alphaSlider;
+ ...
+public void setAlphaProp(float newValue) {
+    xpanel.setAlpha(newValue);
+    alphaSlider.setValue((int)(newValue*255+0.5));
+}
+ ...
+timeline.addPropertyToInterpolate("alphaProp", 0.0f, 1.0f);
 ```
 
 #### Einblenden und Ausblenden
 
-Das Einblenden wird mit `timeline.play(); // fade in` implementiert.
+Das Einblenden  _fade in_ wird mit `timeline.play();` implementiert.
  
-Auch das Ausblenden lässt sich einfach implementieren. Die Ereignisse der Animation werden rückwärts generiert. 
+Auch das Ausblenden lässt sich einfach implementieren. 
+Die Ereignisse der Animation werden rückwärts generiert. 
 Wir müssen nur sicherstellen, dass anfangs Alpha auf 1 gesetzt wird:
 
 ```java
-        	setAlphaProp(1f);
-        	timeline.playReverse(); // fade out
+setAlphaProp(1f);
+timeline.playReverse(); // fade out
 ```
 
 #### timeline state
@@ -106,6 +110,8 @@ IDLE --play---------> PLAYING_FORWARD --> DONE --notifying listeners--> IDLE
                    ^                  |
                    +------------------+
 ```
+
+<!--- korreker: IDLE>READY>PLAYING_* --->
 
 PLAYING_FORWARD und PLAYING_REVERSE werden **aktive** states genannt. Es gibt noch inaktive Status,
 auf die ich hier nicht eingehe:
