@@ -44,12 +44,12 @@ Color.GREEN      , // #00FF00 	0,255,0   - heisst in W3C und X11 lime
  ...
 ```
 
-Farbe:                               | Kontext awt:  | Kontext X11 | Kontext W3C
------------------------------------- | ------------- | ----------- | -----------
-[[image/W3C-green.png]]      #008000 |               | Green       | green
-[[image/awt-GREEN.png]]      #00FF00 | Color.GREEN   | Lime        | lime
-[[image/awt-DARK_GRAY.png]]  #00FF00 | Color.DARK_GRAY    |        | 
-[[image/W3C-darkgray.png]]   #A9A9A9 |                    | DarkGray     | darkgray
-[[image/awt-LIGHT_GRAY.png]] #C0C0C0 | Color.LIGHT_GRAY   | Silver        | silver
-[[image/W3C-lightgray.png]]  #D3D3D3 |                    | LightGray     | lightgray
+Farbe:                               | Kontext awt:       | Kontext X11 | Kontext W3C
+------------------------------------ | ------------------ | ----------- | -----------
+[[image/W3C-green.png]]      #008000 |                    | Green       | green
+[[image/awt-GREEN.png]]      #00FF00 | Color.GREEN        | Lime        | lime
+[[image/awt-DARKGRAY.png]]   #404040 | Color.DARK_GRAY    |             | 
+[[image/W3C-darkgray.png]]   #A9A9A9 |                    | DarkGray    | darkgray
+[[image/awt-LIGHTGRAY.png]]  #C0C0C0 | Color.LIGHT_GRAY   | Silver      | silver
+[[image/W3C-lightgray.png]]  #D3D3D3 |                    | LightGray   | lightgray
 
