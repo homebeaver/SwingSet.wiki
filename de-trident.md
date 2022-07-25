@@ -105,31 +105,6 @@ timeline.playReverse(); // fade out
 
 Beim **timeline play** bzw. **playReverse** werden mehrere **timeline state** durchlaufen
 
-<!--- 
-siehe https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams
---->
- 
-```mermaid
-  graph TD;
-      A-->B;
-      A-->C;
-      B-->D;
-      C-->D;
-```
-
-
-```mermaid
-graph TD;
-    IDLE-->READY;
-    READY-->PLAYING_FORWARD;
-    READY-->PLAYING_REVERSE;
-    PLAYING_FORWARD-->PLAYING_FORWARD;
-    PLAYING_REVERSE-->PLAYING_REVERSE;
-    PLAYING_FORWARD-->DONE;
-    PLAYING_REVERSE-->DONE;
-    DONE-->IDLE;
-```
-
 ```
                    +------------------+
                    v                  |                 
