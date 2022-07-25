@@ -48,8 +48,7 @@ Farbe:                               | Kontext awt:       | Kontext X11 | Kontex
 ------------------------------------ | ------------------ | ----------- | -----------
 [[image/W3C-green.png]]      #008000 |                    | Green       | green
 [[image/awt-GREEN.png]]      #00FF00 | Color.GREEN        | Lime        | lime
-[[image/awt-DARKGRAY2.png]]  #404040 | Color.DARK_GRAY    |             | 
-[[image/awt-DARKGRAY.png]]   #404040 | Color.DARK_GRAY    |             | 
+[[image/RGB0x404040.png]]    #404040 | Color.DARK_GRAY    |             | 
 [[image/W3C-darkgray.png]]   #A9A9A9 |                    | DarkGray    | darkgray
 [[image/W3C-silver.png]]     #C0C0C0 | Color.LIGHT_GRAY   | Silver      | silver
 [[image/W3C-lightgray.png]]  #D3D3D3 |                    | LightGray   | lightgray
