@@ -44,10 +44,8 @@ Color.GREEN      , // #00FF00 	0,255,0   - heisst in W3C und X11 lime
  ...
 ```
 
-java.awt.Color.GREEN `#00FF00` ist nicht W3C.GREEN `#008000`!
-
-
-<p style="width:10em;height:1em; padding:5px;margin:auto; background-color:rgb(0,255,0); border:solid 1px #ccc;text-align:right;">
-<p>java.awt.Color.GREEN
-</p>
+Farbe:                  | Kontext awt:  | Kontext W3C | Kontext W3C
+----------------------- | ------------- | ----------- | -----------
+[[image/awt-GREEN.png]] | Color.GREEN   | lime        | lime
+[[image/W3C-green.png]] |               | green       | green
 
