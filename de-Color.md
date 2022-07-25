@@ -50,6 +50,6 @@ Farbe:                               | Kontext awt:       | Kontext X11 | Kontex
 [[image/awt-GREEN.png]]      #00FF00 | Color.GREEN        | Lime        | lime
 [[image/awt-DARKGRAY.png]]   #404040 | Color.DARK_GRAY    |             | 
 [[image/W3C-darkgray.png]]   #A9A9A9 |                    | DarkGray    | darkgray
-[[image/awt-LIGHTGRAY.png]]  #C0C0C0 | Color.LIGHT_GRAY   | Silver      | silver
+[[image/W3C-silver.png]]     #C0C0C0 | Color.LIGHT_GRAY   | Silver      | silver
 [[image/W3C-lightgray.png]]  #D3D3D3 |                    | LightGray   | lightgray
 
