@@ -108,6 +108,16 @@ Beim **timeline play** bzw. **playReverse** werden mehrere **timeline state** du
 <!--- 
 siehe https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams
 --->
+ 
+```mermaid
+  graph TD;
+      A-->B;
+      A-->C;
+      B-->D;
+      C-->D;
+```
+
+
 ```mermaid
 graph TD;
     IDLE-->READY;
