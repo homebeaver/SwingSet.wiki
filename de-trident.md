@@ -8,10 +8,13 @@ Stichworte:
 - **timeline** : Szenario mit Zeitskala für die Animation mit Beginn und Ende im Intervall [0..1] 
 - **timeline duration** : Dauer der Animation in msec
 - **timeline pulse** / **point** : ein Ereignis während der Animation auf der Zeitskala
-- **timeline play** : führt die Annimation aus von vom Beginn bis zum Ende
+- **[[timeline play|de-trident#einblenden-und-ausblenden]]** : führt die Annimation aus von vom Beginn bis zum Ende
 - **[[timeline state|de-trident#timeline-state]]** : status der timeline  
-- **timeline property** : ein Objekt xxx mit `public` setter `void setXxx(float point)`
+- **[[timeline property|de-trident#timeline-property]]** : ein Objekt xxx mit `public` setter `void setXxx(float point)`
+
+<!---
 - **timeline listener** :
+--->
 
 Die Anzahl der Ereignisse/**pulse** ist propotional zu Dauer/**duration**. Sowohl die Anzahl wie auch der Abstand zwischen zwei Ereignisse hängt von der Systemauslastung ab und sind dadurch nicht verhersagbar.
 
