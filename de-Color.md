@@ -53,3 +53,11 @@ Farbe:                               | Kontext awt:       | Kontext X11 | Kontex
 [[image/W3C-silver.png]]     #C0C0C0 | Color.LIGHT_GRAY   | Silver      | silver
 [[image/W3C-lightgray.png]]  #D3D3D3 |                    | LightGray   | lightgray
 
+### Color in SwingSet
+
+in (swingx-plaf) resources/org/jdesktop/swingx/plaf/basic/resources/swingx.properties :
+
+```
+# Bittersweet red:
+Search.notFoundBackground=FF6666
+```

@@ -52,7 +52,7 @@ Project name without prefix
      * ``action`` : Action Framework.
      * ``autocomplete`` : functionality for text components and combo boxes.
          * ``common``
-     * ``plaf`` : Look and Feel Support.
+     * ``plaf`` : Pluggable Look and Feel Support.
          * ``common``
          * ``painters``
      * ``graphics`` : Utilities for working with Java2D.
