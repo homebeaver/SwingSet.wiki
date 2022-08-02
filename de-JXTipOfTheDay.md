@@ -48,3 +48,14 @@ This user choice can be stored in the user java.util.prefs.Preferences but JXTip
 In this code, the first time showDialog is called, the dialog will be made visible and the user will have the choice to not display it again in the future (usually this is controlled by a checkbox "Show tips on startup"). 
 If the user unchecks the option, subsequent calls to showDialog will not display the dialog. 
 As the choice is saved in the user Preferences, it will persist when the application is relaunched.
+
+### Demo
+
+[[image/JXTipOfTheDay.PNG]]
+
+Das Demo zeigt die zwei Varianten von JXTipOfTheDay
+
+1. TipOfTheDay als JXPanel (Titel: "#1 Demonstrates ...")
+1. TipOfTheDay als [modaler](https://de.wikipedia.org/wiki/Dialog_(Benutzeroberfl%C3%A4che)#Modale_und_nichtmodale_Dialoge) JDialog (Titel: "Tipp des Tages")
+
+(en) : [Modal window](https://en.wikipedia.org/wiki/Modal_window)
