@@ -40,10 +40,10 @@ To load and display the tips:
 Additionally, JXTipOfTheDay features an option enabling the end-user to choose to not display the "Tip Of The Day" dialog. 
 This user choice can be stored in the user java.util.prefs.Preferences but JXTipOfTheDay also supports custom storage through the org.jdesktop.swingx.JXTipOfTheDay.ShowOnStartupChoice interface. 
 
-```java 
+```java
  Preferences userPreferences = Preferences.userRoot().node("myApp");
  totd.showDialog(someParentComponent, userPreferences);
-``` 
+```
  
 In this code, the first time showDialog is called, the dialog will be made visible and the user will have the choice to not display it again in the future (usually this is controlled by a checkbox "Show tips on startup"). 
 If the user unchecks the option, subsequent calls to showDialog will not display the dialog. 
@@ -53,9 +53,31 @@ As the choice is saved in the user Preferences, it will persist when the applica
 
 [[image/JXTipOfTheDay.PNG]]
 
-Das Demo zeigt die zwei Varianten von JXTipOfTheDay
+Das Demo zeigt zwei Metal Varianten von [JXTipOfTheDay](https://homebeaver.github.io/swingx-core/apidocs/org/jdesktop/swingx/JXTipOfTheDay.html)
 
-1. TipOfTheDay als JXPanel (Titel: "#1 Demonstrates ...")
-1. TipOfTheDay als [modaler](https://de.wikipedia.org/wiki/Dialog_(Benutzeroberfl%C3%A4che)#Modale_und_nichtmodale_Dialoge) JDialog (Titel: "Tipp des Tages")
+1. `TipOfTheDay` als `JXPanel` (Titel: "#1 Demonstrates ...")
+1. `TipOfTheDay` als [modaler](https://de.wikipedia.org/wiki/Dialog_(Benutzeroberfl%C3%A4che)#Modale_und_nichtmodale_Dialoge) `JDialog` (Titel: "Tipp des Tages")
 
 (en) : [Modal window](https://en.wikipedia.org/wiki/Modal_window)
+
+### PLAF Addons und UI keys 
+
+Es gibt zwei Implementierungen: [BasicTipOfTheDayUI](https://homebeaver.github.io/swingx-core/apidocs/org/jdesktop/swingx/plaf/basic/BasicTipOfTheDayUI.html) und die Subklasse [WindowsTipOfTheDayUI](https://homebeaver.github.io/swingx-core/apidocs/org/jdesktop/swingx/plaf/windows/WindowsTipOfTheDayUI.html)
+
+- "swingx/TipOfTheDayUI" 
+- "TipOfTheDay.tipFont" : font das Labels "Wussten Sie schon...?"
+- "TipOfTheDay.font" : font des Tipp Textes
+- "TipOfTheDay.background" : konstant Color.WHITE , Color.GRAY in Windows UI
+- "TipOfTheDay.icon" : 
+- "TipOfTheDay.border" : 
+
+      defaults.add(JXTipOfTheDay.uiClassID, BasicTipOfTheDayUI.class.getName());
+      defaults.add("TipOfTheDay.font", getFontUIResourcet("TextPane.font"));
+      defaults.add("TipOfTheDay.tipFont", getFontUIResourcet("Label.font"));
+      // TODO getSafeColor, aber was ist Colorkey?
+      defaults.add("TipOfTheDay.background", new ColorUIResource(Color.WHITE)); //  LIGHT_GRAY statt .WHITE
+      defaults.add("TipOfTheDay.icon",
+              LookAndFeel.makeIcon(BasicTipOfTheDayUI.class, "resources/TipOfTheDay24.gif"));
+      Color bittersweet = new Color(0xFF6666);
+      Color lineColor = new Color(117, 117, 117); // 757575 Grey
+      defaults.add("TipOfTheDay.border", new BorderUIResource(BorderFactory.createLineBorder(bittersweet)));
