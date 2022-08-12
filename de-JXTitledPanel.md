@@ -13,7 +13,7 @@ The following properties can be set with the UIManager to change the look and fe
 - JXTitledPanel.titleForeground is white
 - JXTitledPanel.titleBackground
 - JXTitledPanel.titleFont is set to "Button.font"
-- JXTitledPanel.titlePainter is set to a acyclic Gradient Paint, the color depends on LAF  
-- JXTitledPanel.captionInsets ??? 
-- JXTitledPanel.rightDecoration
-- JXTitledPanel.leftDecoration
+- JXTitledPanel.titlePainter is set to a acyclic Gradient Paint, the color depends on current LAF  
+- JXTitledPanel.captionInsets ??? not implemented
+- JXTitledPanel.rightDecoration : icon to navigate to next card
+- JXTitledPanel.leftDecoration : icon to navigate to next card
