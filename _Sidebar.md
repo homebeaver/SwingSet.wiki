@@ -80,6 +80,9 @@ SwingSet2
 SwingSet3
 : github repo: [SwingSet3](https://github.com/homebeaver/SwingSet3), [[SwingSet2-demos|Demos]] 
 
+SwingX
+: [[package `org.jdesktop.swingx`|SwingX]]
+
 ## T
 
 Tests 

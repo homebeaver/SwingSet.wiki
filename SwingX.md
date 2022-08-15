@@ -6,7 +6,7 @@
 
 `org.jdesktop.swingx.XXX`       | Demo Kategorie      | Bemerkung
 ------------------------------------- | ------------------ | ----------- 
-[[JXButton (de)|de-JXButton]]         | CONTROLS           | in Demo Vergleich JButton vs JXButton
+[[de-JXButton]]         | CONTROLS           | in Demo Vergleich JButton vs JXButton
 [[JXComboBox (de)|de-JXComboBox]]     |                    | 
 [[JXDialog (de)|de-JXDialog]]         |                    | 
 [[JXEditorPane (de)|de-JXEditorPane]] |                    | 
@@ -22,48 +22,48 @@
 [[JXTextField (de)|de-JXTextField]]   |        | 
 [[JXTree (de)|de-JXTree]]             | DATA       | 
 
-JXButton
-JXComboBox
-JXDialog
-JXEditorPane
-JXFormattedTextField
-JXFrame
-JXLabel
-JXList
-JXPanel
-JXRootPane
-JXTable
-JXTableHeader
-JXTextArea
-JXTextField
-JXTree
+- JXButton
+- JXComboBox
+- JXDialog
+- JXEditorPane
+- JXFormattedTextField
+- JXFrame
+- JXLabel
+- JXList
+- JXPanel
+- JXRootPane
+- JXTable
+- JXTableHeader
+- JXTextArea
+- JXTextField
+- JXTree
 
 ### new controls
 
-JXBusyLabel                    - Demo Kat DECORATORS , nicht CONTROLS
-JXColorSelectionButton         - kein Demo
-JXDatePicker                   - CONTROLS
-JXErrorPane                    - CONTROLS
-JXMonthView                    - CONTROLS
-JXMultiThumbSlider             - Demo Kat DECORATORS , nicht CONTROLS
-JXStatusBar                    - kein Demo, in DemoJXFrame zum Test eingebaut
+- JXBusyLabel                    - Demo Kat DECORATORS , nicht CONTROLS
+- JXColorSelectionButton         - kein Demo
+- JXDatePicker                   - CONTROLS
+- JXErrorPane                    - CONTROLS
+- JXMonthView                    - CONTROLS
+- JXMultiThumbSlider             - Demo Kat DECORATORS , nicht CONTROLS
+- JXStatusBar                    - kein Demo, in DemoJXFrame zum Test eingebaut
 
 ### new container
 
-AbstractPatternPanel  , kein Demo da abstract
-JXCollapsiblePane
-JXGradientChooser     , kein Demo
-JXGraph               , Kat GRAPHICS
-JXHeader              , kein Demo
-JXImageView           , CONTROLS ???
-JXLoginPane           , CONTROLS ???
-JXMultiSplitPane
-JXPanel
-JXRadioGroup          , kein Demo - ist das ein Container?
-JXTaskPane
-JXTaskPaneContainer   , in JXTaskPane?
-JXTipOfTheDay
-JXTitledPanel
-JXTitledSeparator     , DECORATORS
+- AbstractPatternPanel  , kein Demo da abstract
+- JXCollapsiblePane
+- JXGradientChooser     , kein Demo
+- JXGraph               , Kat GRAPHICS
+- JXHeader              , kein Demo
+- JXImageView           , CONTROLS ???
+- JXLoginPane           , CONTROLS ???
+- JXMultiSplitPane
+- JXPanel
+- JXRadioGroup          , kein Demo - ist das ein Container?
+- JXTaskPane
+- JXTaskPaneContainer   , in JXTaskPane?
+- JXTipOfTheDay
+- JXTitledPanel
+- JXTitledSeparator     , DECORATORS
 
 
