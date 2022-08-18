@@ -4,23 +4,23 @@
 
 ### enhanced components (controls, container)
 
-`org.jdesktop.swingx.XXX`       | Demo Kategorie      | Bemerkung
-------------------------------------- | ------------------ | ----------- 
-[[de-JXButton]]         | CONTROLS           | in Demo Vergleich JButton vs JXButton
-[[JXComboBox (de)|de-JXComboBox]]     |                    | 
-[[JXDialog (de)|de-JXDialog]]         |                    | 
-[[JXEditorPane (de)|de-JXEditorPane]] |                    | 
-[[JXFormattedTextField (de)|de-JXFormattedTextField]] |    | integrated support for prompts and buddies
-[[JXFrame (de)|de-JXFrame]]           |            | uses `JXRootPane` as its default root pane. 
-[[JXLabel (de)|de-JXLabel]]           | CONTROLS   | 
-[[JXList (de)|de-JXList]]             | DATA       | complex component for data 
-[[JXPanel (de)|de-JXPanel]]           | CONTAINERS | 
-[[JXRootPane (de)|de-JXRootPane]]     |            | see `JXFrame`
-[[JXTable (de)|de-JXTable]]           | DATA       | complex component for data
-[[JXTableHeader (de)|de-JXTableHeader]] | DATA     | used with `JXTable`
-[[JXTextArea (de)|de-JXTextArea]]     |        | 
-[[JXTextField (de)|de-JXTextField]]   |        | 
-[[JXTree (de)|de-JXTree]]             | DATA       | 
+`org.jdesktop.swingx.XXX`   | Demo Kategorie | Bemerkung
+--------------------------- | -------------- | ----------- 
+[[de-JXButton]]             | CONTROLS       | in Demo Vergleich JButton vs JXButton
+[[de-JXComboBox]]           |                | 
+[[de-JXDialog]]             |                | 
+[[de-JXEditorPane]]         |                | 
+[[de-JXFormattedTextField]] |                | integrated support for prompts and buddies
+[[de-JXFrame]]              |                | uses `JXRootPane` as its default root pane. 
+[[de-JXLabel]]              | CONTROLS       | 
+[[de-JXList]]               | DATA           | complex component for data 
+[[de-JXPanel]]              | CONTAINERS     | 
+[[de-JXRootPane]]           |                | see `JXFrame`
+[[de-JXTable]]              | DATA           | complex component for data
+[[de-JXTableHeader]]        | DATA           | used with `JXTable`
+[[de-JXTextArea]]           |                | 
+[[de-JXTextField]]          |                | 
+[[de-JXTree]]               | DATA           | 
 
 - JXButton
 - JXComboBox
@@ -44,6 +44,7 @@
 - JXColorSelectionButton         - kein Demo
 - JXDatePicker                   - CONTROLS
 - JXErrorPane                    - CONTROLS
+- JXHyperlink                    - CONTROLS
 - JXMonthView                    - CONTROLS
 - JXMultiThumbSlider             - Demo Kat DECORATORS , nicht CONTROLS
 - JXStatusBar                    - kein Demo, in DemoJXFrame zum Test eingebaut
