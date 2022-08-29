@@ -10,6 +10,9 @@
 [[BSAF|de-bsaf]]
 : [Better Swing Application Framework](https://en.wikipedia.org/wiki/Swing_Application_Framework)
 
+[[BuddySupport|de-Prompt+BuddySupport]]
+: erweitert Textkomponenten
+
 ## C
 
 [[Color|de-color]]
@@ -38,6 +41,9 @@ EDT
 JDNC
 : Java Desktop Network Component, s. [[BSAF|de-bsaf]]
 
+JTextComponent, JTextField, JTextArea
+: siehe [[Prompt- und BuddySupport|de-Prompt+BuddySupport]]
+
 ## K
 
 Kenai
@@ -62,8 +68,14 @@ OSSRH
 
 ## P
 
+PLAF
+: steht für Pluggable Look And Feel
+
+[[PromptSupport|de-Prompt+BuddySupport]]
+: erweitert Textkomponenten
+
 public key server
-: siehe https://central.sonatype.org/publish/requirements/gpg/#distributing-your-public-key
+: siehe [distributing-your-public-key](https://central.sonatype.org/publish/requirements/gpg/#distributing-your-public-key)
 
 ## Q
 
@@ -81,12 +93,15 @@ SwingSet3
 : github repo: [SwingSet3](https://github.com/homebeaver/SwingSet3), [[SwingSet2-demos|Demos]] 
 
 SwingX
-: [[package `org.jdesktop.swingx`|SwingX]]
+: package `org.jdesktop.swingx` [[SwingX]]
 
 ## T
 
 Tests 
 : [[Tests (de)|de-Tests]]
+
+TextComponent
+: siehe [[Prompt- und BuddySupport|de-Prompt+BuddySupport]]
 
 Trident 
 : [[Trident animation library (de)|de-trident]]

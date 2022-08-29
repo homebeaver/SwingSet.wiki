@@ -9,7 +9,7 @@ Dort werden Textfelder für Beträge (Währungsbeträge) und Prozente verwendet.
 
 Rechts is das gleiche Beispiel mit `PromptSupport` Erweiterungen. Ist der Inhalt eines Feldes leer, so wird ein Prompttext angezeigt. Der Text erscheint ausserdem als ToolTip, wenn das Textfeld fokusiert wird.
 
-`PromptSupport` ist als Klasse mit statischen Methoden implementiert und kann daher auf alle Textfelder angewendet werden, die von `JTextComponent` abgeleitet sind, also auch `JTextField`. Siehe dazu das Klassendiagramm unten. Das Fokusverhalten und die anderen Eigenschaften können konfiguriert werden:
+`PromptSupport` ist als Klasse mit statischen Methoden implementiert und kann daher auf alle Textfelder angewendet werden, die von `JTextComponent` abgeleitet sind, also auch `JTextField` und `JTextArea`. Siehe dazu das Klassendiagramm unten. Das Fokusverhalten und die anderen Eigenschaften können konfiguriert werden:
 
 ```java
 	/**
