@@ -38,4 +38,37 @@ Leider ist es damit noch nicht ganz getan. Abschliessend muss das Projekt auf ne
 - ob java-doc existiert
 - ob Sicherheitslücken existieren, Beispiel [verwenden von JUnit4 v4.7-4.13](https://www.opencve.io/cve/CVE-2020-15250)
 
-Schliesslich sind die Artefakte öffentlich, Beispiel [SwingSet3 SwingX 1.6.8](https://search.maven.org/search?q=homebeaver)
+Schliesslich sind die Artefakte öffentlich (nach einer Vezögerung), Beispiel [SwingSet3 SwingX 1.6.8](https://search.maven.org/search?q=homebeaver)
+
+#### nexus-staging-maven-plugin Vezögerung
+
+So wird es konfiguriert [Doku:distribution-management-and-authentication](https://central.sonatype.org/publish/publish-maven/#distribution-management-and-authentication)
+:
+
+```xml
+	  <plugin>
+	    <groupId>org.sonatype.plugins</groupId>
+	    <artifactId>nexus-staging-maven-plugin</artifactId>
+	    <version>1.6.13</version>
+	    <extensions>true</extensions>
+	    <configuration>
+	      <serverId>ossrh</serverId>
+	      <nexusUrl>https://s01.oss.sonatype.org/</nexusUrl>
+	      <autoReleaseAfterClose>true</autoReleaseAfterClose>
+	    </configuration>
+	  </plugin>
+```
+
+Seit version 1.6.13 funktioniert das `autoReleaseAfterClose`. Am Ende von `deploy` bekommt man die Nachricht, dass Upload beendet ist und das repository *released* wurde:
+
+```
+[INFO]  * Upload of locally staged artifacts finished.
+...
+[INFO] Remote staged 1 repositories, finished with success.
+[INFO] Remote staging repositories are being released...
+
+Waiting for operation to complete...
+[INFO] Remote staging repositories released.
+```
+
+Die [Verzögerung](https://groups.google.com/a/glists.sonatype.com/g/nexus-users/c/ZioC83k36mY) bevor die jars unter [mvnrepository.com](https://mvnrepository.com/) sichtbar werden kann sogar Tage dauern! Unter [repo1.maven.org](https://repo1.maven.org/maven2/io/github/homebeaver/) kann man sie aber sofort sehen.
