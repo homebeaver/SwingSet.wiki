@@ -7,6 +7,9 @@
 
 ## B
 
+Batik
+: Subprojekt von [Apache XML Graphics Project](https://xmlgraphics.apache.org/)
+
 [[BSAF|de-bsaf]]
 : [Better Swing Application Framework](https://en.wikipedia.org/wiki/Swing_Application_Framework)
 
@@ -31,6 +34,9 @@ EDT
 ## F
 
 ## G
+
+GVT
+: Batik Graphics Vector Tree (GVT) gehört zu [Apache XML Graphics Project](https://xmlgraphics.apache.org/)
 
 ## H
 
@@ -82,6 +88,9 @@ public key server
 ## R
 
 ## S
+
+SVG
+: [Scalable Vector Graphics](https://de.wikipedia.org/wiki/Scalable_Vector_Graphics), XML-Beschreibung von Vektorgrafiken
 
 SwingLabs
 : [[History of SwingLabs|History]]
