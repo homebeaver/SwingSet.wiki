@@ -23,6 +23,9 @@ Batik
 
 ## D
 
+Demos
+: [[Demos-doku|de-Demos]], github repo: [SwingSet3-demos](https://github.com/homebeaver/SwingSet3-demos)
+
 dependences
 : [[projects in SwingSet3|Maven-projects-and-dependences]]
 
@@ -99,7 +102,7 @@ SwingSet2
 : github repo: [SwingSet2-demos](https://github.com/homebeaver/SwingSet2-demos)
 
 SwingSet3
-: github repo: [SwingSet3](https://github.com/homebeaver/SwingSet3), [[SwingSet2-demos|Demos]] 
+: github repo: [SwingSet3](https://github.com/homebeaver/SwingSet3), [[SwingSet3-demos|de-Demos]] 
 
 SwingX
 : package `org.jdesktop.swingx` [[SwingX]]
@@ -111,6 +114,9 @@ Tests
 
 TextComponent
 : siehe [[Prompt- und BuddySupport|de-Prompt+BuddySupport]]
+
+Tree
+: [[JXTree (de)|de-JXTree]] erweitert `javax.swing.JTree`
 
 Trident 
 : [[Trident animation library (de)|de-trident]]
