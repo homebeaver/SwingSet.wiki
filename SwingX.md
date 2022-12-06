@@ -20,23 +20,23 @@ d == deprecated
 [[de-JXCollapsiblePane]]     | CONTAINER | n TODO extends JXPanel
 [[de-JXColorSelectionButton]]|           | n TODO extends JButton, - kein Demo
 [[de-JXComboBox]]            |           | e extends JComboBox<E>
-[[de-JXDatePicker]]          | CONTROL   | n TODO extends JComponent
+[[de-JXDatePicker]]          | CONTROL   | n TODO extends JComponent, mit `DatePickerUI`
 [[de-JXDialog]]              |           | e TODO extends JDialog
 [[de-JXEditorPane]]          |           | e TODO extends JEditorPane
-[[de-JXErrorPane]]           | CONTROL   | n TODO extends JComponent, erweitert Teil von JOptionPane
+[[de-JXErrorPane]]           | CONTROL   | n TODO extends JComponent, erweitert Teil von JOptionPane, mit `ErrorPaneUI`
 [[de-JXFindBar]]             |           | n TODO extends JXFindPanel
 [[de-JXFindPanel]]           |           | n TODO extends AbstractPatternPanel extends JXPanel
 [[de-JXFormattedTextField]]  |           | e extends JFormattedTextField , integrated support for prompts and buddies
 [[de-JXFrame]]               |           | e extends JFrame uses `JXRootPane` as its default root pane. 
 [[de-JXGradientChooser]]     |           | n TODO extends JXPanel
 [[de-JXGraph]]               |           | n TODO extends JXPanel
-[[de-JXHeader]]              |           | n TODO extends JXPanel
+[[de-JXHeader]]              |           | n TODO extends JXPanel, mit `HeaderUI`
 [[de-JXHyperlink]]           | CONTROL   | n TODO extends JButton
 [[de-JXImageView]]           | CONTROL   | n TODO extends JXPanel
 [[de-JXLabel]]               | CONTROL   | e extends JLabel, supports Painters
 [[de-JXList]]                | DATA      | e extends JList<E> , complex component for data 
-[[de-JXLoginPane]]           | CONTROL   | n TODO extends JXPanel
-[[de-JXMonthView]]           | CONTROL   | n TODO extends JComponent
+[[de-JXLoginPane]]           | CONTROL   | n TODO extends JXPanel, mit `LoginPaneUI`
+[[de-JXMonthView]]           | CONTROL   | n TODO extends JComponent, mit `MonthViewUI`
 [[de-JXMultiSplitPane]]      | CONTAINER | n TODO extends JPanel
 [[de-JXMultiThumbSlider]]    | DECORATOR | n TODO extends JComponent, erweitert JSlider, ?ist es nicht ein CONTROL?
 [[de-JXPanel]]               | CONTAINER | e extends JPanel

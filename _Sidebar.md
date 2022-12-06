@@ -21,6 +21,9 @@ Batik
 [[Color|de-color]]
 : [Farben im Farbkreis, Farbraum](https://de.wikipedia.org/wiki/Liste_der_Farben_im_Farbkreis)
 
+[[Collection views|SwingX-collection-views]]
+: zu den SwingX collection views gehören [[JXList|de-JXList]], [[JXTree|de-JXTree]], [[JXTable|de-JXTable]] und [[JXTreeTable|de-JXTreeTable]]
+
 ## D
 
 Demos
