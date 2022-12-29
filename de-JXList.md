@@ -54,11 +54,16 @@ public void setSelectionMode(int selectionMode) ...
 
 [[image/ListLayoutOrientation.PNG]]
 
+Die Listelemente werden von einem weissem Hintergrund, ohne Zellumrandung dargestellt, was bei mehreren Spalten recht unübersichtlich wirkt. Das läßt sich verbessern, wie man im `ListDemo` sieht: 
+
+[[image/ListDemo.PNG]]
+
+
 #### Schwächen von `JList`
 
 - Duplikate: zwei Elemente mit gleichem `asString()` Ergebnis, werden an den Positionen anzegeigt, an denen Sie im Modell stehen. Der Nutzer muss Duplikate selber vermeiden
 - fehlende Sortierung: das [oracle swing tutorial](https://docs.oracle.com/javase/tutorial/uiswing/components/list.html)-Beispiel suggeriert eine Sortierung. In `JList` werden die Einträge unsortiert nach der Reihenfolge im Listenmodell dargestellt
-- die `getNextMatch("J", 0, Position.Bias.Forward)` täuscht nicht darüber hinweg, dass es keine echte Suchfunktion gibt
+- die `getNextMatch("J", 0, Position.Bias.Forward)` täuscht nicht darüber hinweg, dass es keine echte Suchfunktion gibt.
 
 ### `JXList`
 
