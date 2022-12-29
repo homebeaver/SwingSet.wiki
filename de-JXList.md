@@ -46,6 +46,13 @@ public int getSelectionMode() {
 public void setSelectionMode(int selectionMode) ...
 ```
 
+#### Darstellung LayoutOrientation
+
+- typischerweise werden Listen vertikal in einer Spalte angeordnet: `list.setLayoutOrientation(JList.VERTICAL)`
+- man kann die Listenelemente auch in mehreren Spalten anordnen. Bei `JList.HORIZONTAL_WRAP` werden die Elemente von links nach rechts angeordnet und dann in die nächste Zeile umbrochen. 
+- bei `JList.VERTICAL_WRAP` wird zuerst die erste Spalte von oben bis unten befüllt bevor der Umbruch in die zweite Spalte stattfindet.
+
+[[image/ListLayoutOrientation.PNG]]
 
 #### Schwächen von `JList`
 

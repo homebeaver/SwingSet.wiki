@@ -63,11 +63,14 @@ Kenai
 
 ## L
 
+L&F
+: als [Look&Feel](https://de.wikipedia.org/wiki/Look_and_Feel) wird das Aussehen und Verhalten der Benutzeroberfäche bezeichnet.
+
 LazyValue
 : TODO siehe MetalButtonPainterIssues
 
-L&F
-: als [Look&Feel](https://de.wikipedia.org/wiki/Look_and_Feel) wird das Aussehen und Verhalten der Benutzeroberfäche bezeichnet.
+List, JList, JXList
+: Listen von Werten darstellen [[List, JList, JXList|de-JXList]]
 
 ## M
 
