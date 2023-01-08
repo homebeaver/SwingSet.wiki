@@ -76,7 +76,7 @@ ctor ohne Sortierung               | ctor mit Sortierung
 ---------------------------------- | ---------------------- 
 `new JXList<Contributor>();` | `new JXList<Contributor>(true);`
 
-Die Sortierung setzt voraus, dass die Modellelemente verglichen werden können. Die Klasse `Contributor` muss `Comparable` implementieren:
+Die Sortierung setzt voraus, dass die Modellelemente verglichen werden können. Die Klasse `Contributor` muss daher `Comparable` implementieren:
 
 ```java
 public class Contributor implements Comparable<Contributor> { ...
@@ -88,7 +88,7 @@ public class Contributor implements Comparable<Contributor> { ...
     }
 ```
 
-Die API bietet folgende Methoden zur Sortierung:
+Die JXList-API bietet folgende Methoden zur Sortierung:
 
 ```java
  list.setAutoCreateRowSorter(true);
@@ -98,6 +98,32 @@ Die API bietet folgende Methoden zur Sortierung:
  list.resetSortOrder();
 ```
 
+#### Demodaten `Contributor`
+
+Die Demodaten sind Elemente der bereits erwähnten Klasse `Contributor` mit Attributen
+
+```java
+    private String firstName;
+    private String lastName;
+    private String userID;
+    private URI devnetMail; // URI("mailto:" + userID + "@dev.java.net")
+    private int merits; // random
+    private Date since; // random
+```
+
+Nur der Name und `merits` werden angezeigt. Aus `merits` wird ein Flaggenicons generiert. Sorrtierungen sind nach Namen und auch nach merits möglich. Dazu muss nur ein Comparator implementiert werden:
+
+```java
+// custom comparator
+Comparator<Contributor> meritComparator = new Comparator<Contributor>() {
+    @Override
+    public int compare(Contributor o1, Contributor o2) {
+        return o1.getMerits() - o2.getMerits();
+    }
+};
+```
+
+[[image/XListDemo.PNG]]
 
 JXList supports sorting and filtering. Changed to use core support. Usage is very similar to J/X/Table. It provides api to apply a specific sort order, to toggle the sort order and to reset a sort. Sort sequence can be configured by setting a custom comparator.  
  list.setAutoCreateRowSorter(true);
