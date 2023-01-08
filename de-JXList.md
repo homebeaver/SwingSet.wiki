@@ -20,12 +20,11 @@ Um den Inhalt der Liste zu definieren, kann im Konstruktor ein Array oder Vector
         ...
 ```
 
-Werden Element zum Listenmodell hinzugefügt oder aus diesem entfernt, so sorgt das Observer-Pattern dafür, dass die Darstelung entsprechend akualisiert wird.
+Werden Element zum Listenmodell hinzugefügt oder aus diesem entfernt, so sorgt das Observer-Pattern dafür, dass die Darstellung entsprechend akualisiert wird.
 
 #### `ListUI` Implementierung
 
 Eine ListUI-Implementierung, z.B. `BasicListUI` ist für die Darstellung (Rendering) der Liste zuständig, nicht aber für das Rendering eines Eintrags(Cell), diese Aufgabe wird an einen `ListCellRenderer` delegiert.
-
 
 #### Selektieren von Elementen
 
@@ -54,7 +53,7 @@ public void setSelectionMode(int selectionMode) ...
 
 [[image/ListLayoutOrientation.PNG]]
 
-Die Listelemente werden von einem weissem Hintergrund, ohne Zellumrandung dargestellt, was bei mehreren Spalten recht unübersichtlich wirkt. Das läßt sich verbessern, wie man im `ListDemo` sieht: 
+Die Listelemente werden von einem weissen Hintergrund, ohne Zellumrandung dargestellt, was bei mehreren Spalten recht unübersichtlich wirkt. Das läßt sich verbessern, wie man im `ListDemo` sieht: 
 
 [[image/ListDemo.PNG]]
 
@@ -69,23 +68,59 @@ Die Listelemente werden von einem weissem Hintergrund, ohne Zellumrandung darges
 
 Die Erweiterung von `JList` behebt die bekannten Schwächen und bietet weitere Erweiterungen.
 
-TODO ...
-Enhanced Tree component with support for SwingX rendering, highlighting, rollover and search functionality.
+#### Sortierung
 
-### SwingX Rendering and Highlighting
+Mit `JXList` können die Elemente sortiert angezeigt werden. Schon im Konstruktor kann man angeben, ob eine Sortierung gewünscht ist, `boolean` Parameter `autoCreateRowSorter`:
 
-As all SwingX collection views, a JXTree is a HighlighterClient (PENDING JW:
-formally define and implement, like in AbstractTestHighlighter), 
-that is it provides consistent api to add and remove Highlighters which can visually decorate the rendering component.
+ctor ohne Sortierung               | ctor mit Sortierung
+---------------------------------- | ---------------------- 
+`new JXList<Contributor>();` | `new JXList<Contributor>(true);`
 
-### Rollover
+Die Sortierung setzt voraus, dass die Modellelemente verglichen werden können. Die Klasse `Contributor` muss `Comparable` implementieren:
+
+```java
+public class Contributor implements Comparable<Contributor> { ...
+
+    @Override // implements Comparable<Contributor> interface
+    public int compareTo(Contributor o) {
+        if (!(o instanceof Contributor)) return -1;
+        return lastName.compareTo(((Contributor) o).lastName);
+    }
+```
+
+Die API bietet folgende Methoden zur Sortierung:
+
+```java
+ list.setAutoCreateRowSorter(true);
+ list.setComparator(DefaultSortController.COMPARABLE_COMPARATOR);
+ list.setSortOrder(SortOrder.DESCENDING);
+ list.toggleSortOder();
+ list.resetSortOrder();
+```
+
+
+JXList supports sorting and filtering. Changed to use core support. Usage is very similar to J/X/Table. It provides api to apply a specific sort order, to toggle the sort order and to reset a sort. Sort sequence can be configured by setting a custom comparator.  
+ list.setAutoCreateRowSorter(true);
+ list.setComparator(myComparator);
+ list.setSortOrder(SortOrder.DESCENDING);
+ list.toggleSortOder();
+ list.resetSortOrder();
+
+JXList provides api to access items of the underlying model in view coordinates and to convert from/to model coordinates. 
+Note: JXList needs a specific ui-delegate - BasicXListUI and subclasses - which is aware of model vs. view coordiate systems and which controls the synchronization of selection/dataModel and sorter state. SwingX comes with a subclass for Synth. 
+
+#### Rendering and Highlighting
+
+As all SwingX collection views, a JXList is a HighlighterClient (PENDING JW: formally define and implement, like in AbstractTestHighlighter), that is it provides consistent api to add and remove Highlighters which can visually decorate the rendering component. 
+
+#### Rollover
 
 As all SwingX collection views, a JXTree supports per-cell rollover. 
 If enabled, the component fires rollover events on enter/exit of a cell which by
 default is promoted to the renderer if it implements RolloverRenderer, that is simulates live behaviour. 
 The rollover events can be used by client code as well, f.i. to decorate the rollover row using a Highlighter.
 
-### Search
+#### Search
 
 As all SwingX collection views, a JXTree is searchable. 
 A search action is registered in its ActionMap under the key "find". 
