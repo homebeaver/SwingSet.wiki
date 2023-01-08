@@ -111,7 +111,7 @@ Die Demodaten sind Elemente der bereits erwähnten Klasse `Contributor` mit Attr
     private Date since; // random
 ```
 
-Nur der Name und `merits` werden angezeigt. Aus `merits` wird ein Flaggenicons generiert. Sorrtierungen sind nach Namen und auch nach merits möglich. Dazu muss nur ein Comparator implementiert werden:
+Nur die Namen und `merits` werden angezeigt. Aus `merits` wird ein Flaggenicon generiert. Sortierungen sind nach Namen und auch nach merits definiert. Dazu muss nur ein Comparator implementiert werden:
 
 ```java
 // custom comparator
@@ -122,24 +122,24 @@ Comparator<Contributor> meritComparator = new Comparator<Contributor>() {
     }
 };
 ```
+Im Screenshot sieht man den merit Rollover Highlighter:
 
 [[image/XListDemo.PNG]]
-
-JXList supports sorting and filtering. Changed to use core support. Usage is very similar to J/X/Table. It provides api to apply a specific sort order, to toggle the sort order and to reset a sort. Sort sequence can be configured by setting a custom comparator.  
- list.setAutoCreateRowSorter(true);
- list.setComparator(myComparator);
- list.setSortOrder(SortOrder.DESCENDING);
- list.toggleSortOder();
- list.resetSortOrder();
-
-JXList provides api to access items of the underlying model in view coordinates and to convert from/to model coordinates. 
-Note: JXList needs a specific ui-delegate - BasicXListUI and subclasses - which is aware of model vs. view coordiate systems and which controls the synchronization of selection/dataModel and sorter state. SwingX comes with a subclass for Synth. 
 
 #### Rendering and Highlighting
 
 As all SwingX collection views, a JXList is a HighlighterClient (PENDING JW: formally define and implement, like in AbstractTestHighlighter), that is it provides consistent api to add and remove Highlighters which can visually decorate the rendering component. 
 
 #### Rollover
+
+In `XListDemo` sind zwei einfache Rollover ColorHighlighter definiert, "Background Color" und "Foreground Color"
+
+- new ColorHighlighter(HighlightPredicate.ROLLOVER_ROW, Color.MAGENTA, null)
+- new ColorHighlighter(HighlightPredicate.ROLLOVER_ROW, null, Color.MAGENTA)
+
+Und ein komplexer merit Rollover Highlighter:
+
+TODO 
 
 As all SwingX collection views, a JXTree supports per-cell rollover. 
 If enabled, the component fires rollover events on enter/exit of a cell which by
