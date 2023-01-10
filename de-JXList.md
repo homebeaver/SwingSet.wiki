@@ -148,7 +148,12 @@ In `XListDemo` sind zwei einfache Rollover ColorHighlighter pro Zelle definiert,
 - new ColorHighlighter(HighlightPredicate.ROLLOVER_ROW, Color.MAGENTA, null)
 - new ColorHighlighter(HighlightPredicate.ROLLOVER_ROW, null, Color.MAGENTA)
 
-Und ein komplexer merit Rollover Decorator:
+#### Merit Cell Decorator
+
+// custom HighlightPredicate which compare the current value
+    // against a fixed value and returns true if "near" (+-5)
+
+Ausserdem gibt es einen komplexen merit Rollover Decorator. Alle Zellen mit ähnlichen `merits` werden gelb markiert. Ist XList nach merits sortiert (Screenshot), so liegen die Zellen nebeneinander.
 
 ```java
 private Highlighter createExtendedRolloverDecoration() {
