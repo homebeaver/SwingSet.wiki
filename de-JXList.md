@@ -122,29 +122,71 @@ Comparator<Contributor> meritComparator = new Comparator<Contributor>() {
     }
 };
 ```
-Im Screenshot sieht man den merit Rollover Highlighter:
+Im Screenshot sieht man die merit Sortierung und den merit Rollover Highlighter:
 
 [[image/XListDemo.PNG]]
 
 #### Rendering and Highlighting
 
-As all SwingX collection views, a JXList is a HighlighterClient (PENDING JW: formally define and implement, like in AbstractTestHighlighter), that is it provides consistent api to add and remove Highlighters which can visually decorate the rendering component. 
+Wie in allen **collection views** können `Highlighter` und Observer `PropertyChangeListener` in JXList hinzugefügt und entfernt werden. Dazu kann das folgende interface implementiert werden.
 
-#### Rollover
+```java
+    public static interface HighlighterClient {
+        void setHighlighters(Highlighter... highlighters);
+        Highlighter[] getHighlighters();
+        void addHighlighter(Highlighter highlighter);
+        void removeHighlighter(Highlighter highlighter);
+        void updateUI();
+        void addPropertyChangeListener(PropertyChangeListener l);
+        void removePropertyChangeListener(PropertyChangeListener l);
+```
 
-In `XListDemo` sind zwei einfache Rollover ColorHighlighter definiert, "Background Color" und "Foreground Color"
+#### Rollover (Cell Decorator)
+
+In `XListDemo` sind zwei einfache Rollover ColorHighlighter pro Zelle definiert, "Background Color" und "Foreground Color"
 
 - new ColorHighlighter(HighlightPredicate.ROLLOVER_ROW, Color.MAGENTA, null)
 - new ColorHighlighter(HighlightPredicate.ROLLOVER_ROW, null, Color.MAGENTA)
 
-Und ein komplexer merit Rollover Highlighter:
+Und ein komplexer merit Rollover Decorator:
 
-TODO 
+```java
+private Highlighter createExtendedRolloverDecoration() {
+    Color color = PaintUtils.setAlpha(Color.YELLOW, 100);
+    // setHighlightPredicate to NEVER bevor setting MeritRangeHighlightPredicate
+    final PainterHighlighter hl = new PainterHighlighter(HighlightPredicate.NEVER, new MattePainter(color));
+    // listen to changes of cell-rollover and set a Highlighter accordingly
+    list.addPropertyChangeListener(RolloverProducer.ROLLOVER_KEY, pce -> {
+    	Point location = (Point)pce.getNewValue();
+        int row = -1;
+        if (location != null) {
+            row = location.y;
+        }
+        hl.setHighlightPredicate(new MeritRangeHighlightPredicate(row < 0 ? null : list.getElementAt(row))); 
+    });
+    return hl;
+}
 
-As all SwingX collection views, a JXTree supports per-cell rollover. 
-If enabled, the component fires rollover events on enter/exit of a cell which by
-default is promoted to the renderer if it implements RolloverRenderer, that is simulates live behaviour. 
-The rollover events can be used by client code as well, f.i. to decorate the rollover row using a Highlighter.
+public static class MeritRangeHighlightPredicate implements HighlightPredicate {
+
+    private Contributor compare;
+
+    public MeritRangeHighlightPredicate(Object object) {
+        this.compare = object instanceof Contributor ? (Contributor) object : null;
+    }
+
+    @Override
+    // custom HighlightPredicate which compare the current value
+    // against a fixed value and returns true if "near" (+-5)
+    public boolean isHighlighted(Component renderer, ComponentAdapter adapter) {
+        if (compare == null) return false;
+        if (!(adapter.getValue() instanceof Contributor)) return false;
+        Contributor contributor = (Contributor) adapter.getValue();
+        return contributor.getMerits() >= compare.getMerits() - 5 && 
+            contributor.getMerits() <= compare.getMerits() + 5;
+    }
+}
+```
 
 #### Search
 
