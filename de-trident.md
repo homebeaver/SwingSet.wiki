@@ -51,7 +51,7 @@ Mit Animation geht das Einschalten langsamer. Wie beim Dimmer:
 
 - Der Raum, wo wir das "Licht einschalten" ist ein beliebiges Foto
 - Dh. unsere app blendet das Foto ein oder auch aus
-- wir impementieren die Annimation mittels [[JXPanel|de-JXPanel]], denn dort gibt es das [[Alpha Support Feature|de-JXPanel#alpha-support]]
+- wir impementieren die Animation mittels [[JXPanel|de-JXPanel]], denn dort gibt es das [[Alpha Support Feature|de-JXPanel#alpha-support]]
 - Die Animation soll 2 Sekunden dauern, **timeline duration** = 2000
 - Initial is der Bildschirm/JXPanel voll transparent `xpanel.Alpha==0f` (man kann ihn nicht sehen)
 - Dagegen bedeutet `xpanel.Alpha==1f` der Inhalt von JXPanel (das Foto) ist voll sichtbar
