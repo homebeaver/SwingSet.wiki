@@ -53,6 +53,9 @@ GVT
 JDNC
 : Java Desktop Network Component, s. [[BSAF|de-bsaf]]
 
+JPMS
+: [Java Platform Module System](https://openbook.rheinwerk-verlag.de/javainsel/14_002.html#u14.2), aka [Modulsystem Jigsaw](https://www.informatik-aktuell.de/entwicklung/programmiersprachen/java-9-das-neue-modulsystem-jigsaw-tutorial.html)
+
 JTextComponent, JTextField, JTextArea
 : siehe [[Prompt- und BuddySupport|de-Prompt+BuddySupport]]
 
