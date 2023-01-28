@@ -123,3 +123,9 @@ auf die ich hier nicht eingehe:
 - SUSPENDED
 - CANCELLED
 
+## Animation in `MapKitDemo`
+
+Ein anderes Beispiel findet man bei der Anzeige eines Wanderwegs in der Demo zum [[JXMapKit|de-JXMapKit]]. Die ganze Animation dauert 4,5 Sekunden. Beim initialen Laden wird nur ein Teil der Animation gezeigt.
+
+[[image/MapKitDemo.png]]
+
