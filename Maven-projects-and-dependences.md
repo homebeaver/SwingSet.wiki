@@ -5,7 +5,7 @@ The SwingSet3 aka swingx-Project consists of 11 modules and a demos subproject, 
 ```xml
   <groupId>io.github.homebeaver</groupId>
   <artifactId>swingset3</artifactId>
-  <version>1.6.8</version>
+  <version>1.7.5</version>
   <packaging>pom</packaging> <!-- multi-module project -->
   <modules>
     <module>swingx-mavensupport</module>
@@ -15,9 +15,9 @@ The SwingSet3 aka swingx-Project consists of 11 modules and a demos subproject, 
     <module>swingx-action</module>
     <module>swingx-painters</module>
     <module>swingx-graphics</module>
+    <module>swingx-mapviewer</module>
     <module>swingx-plaf</module>
     <module>swingx-core</module>
-    <module>swingx-all</module>
     <module>swingx-beaninfo</module>
   </modules>
 ```
@@ -61,6 +61,10 @@ Project name without prefix
          * ``common``
          * ``mavensupport``
      * ``mavensupport``
+
+- ``mapviewer``
+     * ``common``
+     * ``painters``
  
 Not in target lib:
 - ``beaninfo``

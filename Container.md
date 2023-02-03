@@ -11,3 +11,6 @@
 ### [[JXMultiSplitPane (de)|de-JXMultiSplitPane]]
 ### [[JXPanel (de)|de-JXPanel]]
 ### [[JXTitledPanel (de)|de-JXTitledPanel]]
+
+### [[JXMapViewer (de)|de-JXMapViewer]]
+### [[JXMapKit (de)|de-JXMapKit]]
