@@ -20,7 +20,9 @@ Um den Inhalt der Liste zu definieren, kann im Konstruktor ein Array oder Vector
         ...
 ```
 
-Werden Element zum Listenmodell hinzugefügt oder aus diesem entfernt, so sorgt das Observer-Pattern dafür, dass die Darstellung entsprechend akualisiert wird.
+Werden Elemente zum Listenmodell hinzugefügt oder aus diesem entfernt, so sorgt das Observer-Pattern dafür, dass die Darstellung entsprechend akualisiert wird.
+
+[[image/ListObserver-Pattern.PNG]]
 
 #### `ListUI` Implementierung
 
