@@ -70,6 +70,22 @@ Die Listelemente werden von einem weissen Hintergrund, ohne Zellumrandung darges
 
 Die Erweiterung von `JList` behebt die bekannten Schwächen und bietet weitere Erweiterungen.
 
+#### Implementierung `JYList` vs `JXList`
+
+Nach Review habe ich entschieden die Implementierung in zwei Schichten zu realisieren:
+
+```
+JList aus package javax.swing
+  ^
+  |
+  |
+JYList in org.jdesktop.swingx : passt "List.background" und Rand an, 
+  ^                             fügt keine neue Funktionalität hinzu
+  |
+  |
+JXList in org.jdesktop.swingx : new features (sorting/filtering)
+```
+
 #### Sortierung
 
 Mit `JXList` können die Elemente sortiert angezeigt werden. Schon im Konstruktor kann man angeben, ob eine Sortierung gewünscht ist, `boolean` Parameter `autoCreateRowSorter`:
