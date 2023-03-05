@@ -1,6 +1,6 @@
 <!--- ## JXTree --->
 
-JXTree ist von JTree abgeleitet.
+JXTree ist von JTree abgeleitet. Die Daten eines Baums befinden sich in einem Model, welches die Schnittstelle `TreeModel` implementiert. Das notwendige Model ist sehr einfach. Die Daten, die das Model liefert, müssen lediglich die Aussage treffen, ob sie ein Blatt oder eine Wurzel darstellen und wo sie in der Baumverästlung liegen. 
 
 [[image/JXTree.png]]
 
@@ -14,7 +14,7 @@ Das XTreeDemo zeigt einen Baum mit Wurzel "Music", aus dem sich die Knoten "Clas
 
 [[image/MusicTreeWithInsets.PNG]]
 
-Die Gegenüberstellung zeigt das `Inset`-Attribut der Baumkomponente. Ein anderes Attribut/Property `lineStyle` wird im [uiswing tutorial](https://docs.oracle.com/javase/tutorial/uiswing/components/tree.html) gezeigt. 
+Die Gegenüberstellung zeigt das `Inset`-Attribut der Baumkomponente. Ein anderes Attribut/Property `lineStyle` wird im [uiswing tutorial](https://docs.oracle.com/javase/tutorial/uiswing/components/tree.html) gezeigt. Im Musik-Demo wird das default "Angled" lineStyle verwendet.
 
 ### Erweiterungen in `JXTree`
 
