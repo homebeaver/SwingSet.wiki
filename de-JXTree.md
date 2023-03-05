@@ -2,7 +2,21 @@
 
 JXTree ist von JTree abgeleitet.
 
-### NEU
+[[image/JXTree.png]]
+
+### `JTree`
+
+Die Klasse JTree dient dazu, Baumstrukturen darzustellen, aus denen der Anwender einen oder mehrere Einträge auswählen kann. Die Werte eines Baumknotens können beliebige Objekte sein, dargestellt wird die `asString()` Repräsentation des Objekts. `JTree` kann mit der Wurzel des Baumes initialisiert werden `public JTree(TreeNode root)`. `TreeNode` ist eine Schnittstelle. Die konkrete Klasse `DefaultMutableTreeNode` ist eine Implementierung dieser Schnittstelle, sie stellt einen Standardbaumknoten dar.
+
+#### Beispiel MusicTree
+
+Das XTreeDemo zeigt einen Baum mit Wurzel "Music", aus dem sich die Knoten "Classical", "Jazz" und "Rock" verzweigen (Music-Catagory). Die weiteren Verzweigungen sind Artist/Komponist, Album und schliesslich als Baumblatt das Musikstück/Song/Composition.
+
+[[image/MusicTreeWithInsets.PNG]]
+
+Die Gegenüberstellung zeigt das `Inset`-Attribut der Baumkomponente. Ein anderes Attribut/Property `lineStyle` wird im [uiswing tutorial](https://docs.oracle.com/javase/tutorial/uiswing/components/tree.html) gezeigt. 
+
+### Erweiterungen in `JXTree`
 
 In JTree demo `TreeDemo` wird bereits JXTree verwendet, weil Methoden
 - `expandAll()`
