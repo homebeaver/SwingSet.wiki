@@ -216,4 +216,10 @@ The default behaviour is to ask the SearchFactory to open a search component on 
 The default keybinding is retrieved from the SearchFactory, typically ctrl-f (or cmd-f for Mac). 
 Client code can register custom actions and/or bindings as appropriate.
 
+### Demos
 
+- (SwingSet2) List Demo
+- XList Demo
+- Search Demo (für JXList, JXTree, JXTable, JXTreeTable)
+- Highlighter Demo (für JXList, JXTree, JXTable, JXTreeTable, JXComboBox)
+- Highlighter-Ext Demo (für JXList, JXTable)

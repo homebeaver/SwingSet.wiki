@@ -27,7 +27,12 @@ Welcome to the SwingSet wiki!
 ## ui-Elements
 ### [[Buttons]]
 ### [[JXLoginPane (de)|de-JXLoginPane]]
+
+## [[Collection views|SwingX-collection-views]]
+### [[JXList (de)|de-JXList]]
+### [[JXTree (de)|de-JXTree]]
 ### [[JXTable (de)|de-JXTable]]
+### [[JXTreeTable (de)|de-JXTreeTable]]
 
 ## [[Tests (de)|de-Tests]]
 

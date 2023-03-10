@@ -23,14 +23,56 @@ In JTree demo `TreeDemo` wird bereits JXTree verwendet, weil Methoden
 - `collapseAll()`
 in `JTree` nicht implementiert sind.
 
+#### Renderer
+
+Der JTree Renderer wird in JXTree überschrieben, damit Rollover und Highlighting möglich wird. Ausserdem kann man mit dem festlegen, was in der Baum-Zelle angezeigt wird, also den Titel des Musikstück, das Albums, ... 
+
+[[image/XTree-Demo.PNG]]
+
+#### Highlighter
+
+Im Demo gibt es zwei IconHighlighter für Albums und Musikstücke:
+
+```
+/*
+ * use small disc icon for records/Albums
+ */
+Highlighter discIcon = new IconHighlighter(new HighlightPredicate.DepthHighlightPredicate(3), 
+		FeatheRdisc.of(SizingConstants.SMALL_ICON, SizingConstants.SMALL_ICON));
+addHighlighter(discIcon);
+
+/*
+ * use very small XS music icon instead the default Tree.leafIcon (file/sheet/fileview)
+ */
+Highlighter musicIcon = new IconHighlighter(HighlightPredicate.IS_LEAF, 
+		FeatheRmusic.of(SizingConstants.XS, SizingConstants.XS));
+addHighlighter(musicIcon);
+```
+
+Der erste Parameter eines Highlighters bestimmt, wann der Highlighter aktiviert wird (methode `doHighlight`).
+
+#### Rollover
+
+Auch für Cursor-Rollover werden Highlighter definiert:
+
+```
+Highlighter redText = new ColorHighlighter(HighlightPredicate.ROLLOVER_CELL, null, Color.RED);
+addHighlighter(redText);
+
+addHighlighter(new RolloverIconHighlighter(HighlightPredicate.ROLLOVER_ROW, null));
+```
+
+Der `RolloverIconHighlighter` ändert das Icon. Es wirden die Farben invertiert, aus Schwarz wird Weiss. Der `ColorHighlighter` zeigt den Text in Rot.
+
+Bei Cursor-Rollover über eine Album Zeile kann man einen "live" `ToolTip` definieren, falls in den Daten eine url hinterlegt wurde, z.B. das [Albert Ayler Cover](https://upload.wikimedia.org/wikipedia/en/a/ac/My_Name_Is_Albert_Ayler.jpg)
+ 
 -------
 
 Enhanced Tree component with support for SwingX rendering, highlighting, rollover and search functionality.
 
 ### SwingX Rendering and Highlighting
 
-As all SwingX collection views, a JXTree is a HighlighterClient (PENDING JW:
-formally define and implement, like in AbstractTestHighlighter), 
+As all SwingX collection views, a JXTree is a HighlighterClient, 
 that is it provides consistent api to add and remove Highlighters which can visually decorate the rendering component.
 
 ### Rollover
@@ -48,4 +90,8 @@ The default behaviour is to ask the SearchFactory to open a search component on 
 The default keybinding is retrieved from the SearchFactory, typically ctrl-f (or cmd-f for Mac). 
 Client code can register custom actions and/or bindings as appropriate.
 
+### Demos
 
+- XTree Demo
+- Search Demo (für JXList, JXTree, JXTable, JXTreeTable)
+- Highlighter Demo (für JXList, JXTree, JXTable, JXTreeTable, JXComboBox)
