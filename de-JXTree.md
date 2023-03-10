@@ -34,7 +34,7 @@ Der JTree Renderer wird in JXTree überschrieben, damit Rollover und Highlightin
 
 Im Demo gibt es zwei Icon Highlighter für Albums und Musikstücke:
 
-```
+```java
 /*
  * use small disc icon for records/Albums
  */
@@ -56,7 +56,7 @@ Der erste Parameter eines Highlighters bestimmt, wann der Highlighter aktiviert 
 
 Auch für Cursor-Rollover (blauer Cursor im Screenshot) werden Highlighter definiert:
 
-```
+```java
 Highlighter redText = new ColorHighlighter(HighlightPredicate.ROLLOVER_CELL, null, Color.RED);
 addHighlighter(redText);
 
