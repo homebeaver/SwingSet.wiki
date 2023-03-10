@@ -18,20 +18,21 @@ Die Gegenüberstellung zeigt das `Inset`-Attribut der Baumkomponente. Ein andere
 
 ### Erweiterungen in `JXTree`
 
-In JTree demo `TreeDemo` wird bereits JXTree verwendet, weil Methoden
+In `JTree` fehlen diese Methoden
+
 - `expandAll()`
 - `collapseAll()`
-in `JTree` nicht implementiert sind.
+
 
 #### Renderer
 
-Der JTree Renderer wird in JXTree überschrieben, damit Rollover und Highlighting möglich wird. Ausserdem kann man mit dem festlegen, was in der Baum-Zelle angezeigt wird, also den Titel des Musikstück, das Albums, ... 
+Der JTree Renderer wird in JXTree überschrieben, damit Rollover und Highlighting möglich wird. Ausserdem kann man festlegen, was in der Baum-Zelle angezeigt wird, also den Titel des Musikstück, das Albums, ... 
 
 [[image/XTree-Demo.PNG]]
 
 #### Highlighter
 
-Im Demo gibt es zwei IconHighlighter für Albums und Musikstücke:
+Im Demo gibt es zwei Icon Highlighter für Albums und Musikstücke:
 
 ```
 /*
@@ -53,7 +54,7 @@ Der erste Parameter eines Highlighters bestimmt, wann der Highlighter aktiviert 
 
 #### Rollover
 
-Auch für Cursor-Rollover werden Highlighter definiert:
+Auch für Cursor-Rollover (blauer Cursor im Screenshot) werden Highlighter definiert:
 
 ```
 Highlighter redText = new ColorHighlighter(HighlightPredicate.ROLLOVER_CELL, null, Color.RED);
@@ -62,9 +63,9 @@ addHighlighter(redText);
 addHighlighter(new RolloverIconHighlighter(HighlightPredicate.ROLLOVER_ROW, null));
 ```
 
-Der `RolloverIconHighlighter` ändert das Icon. Es wirden die Farben invertiert, aus Schwarz wird Weiss. Der `ColorHighlighter` zeigt den Text in Rot.
+Der `RolloverIconHighlighter` ändert das Icon. Es wurden die Farben invertiert, aus Schwarz wird Weiss. Der `ColorHighlighter` zeigt den Text in Rot.
 
-Bei Cursor-Rollover über eine Album Zeile kann man einen "live" `ToolTip` definieren, falls in den Daten eine url hinterlegt wurde, z.B. das [Albert Ayler Cover](https://upload.wikimedia.org/wikipedia/en/a/ac/My_Name_Is_Albert_Ayler.jpg)
+Bei Cursor-Rollover über eine Album Zeile wird ein "live" `ToolTip` definiert, falls in den Daten eine url hinterlegt wurde, z.B. das [Albert Ayler Cover](https://upload.wikimedia.org/wikipedia/en/a/ac/My_Name_Is_Albert_Ayler.jpg). Dies wird nicht über einen Highlighter, sondern per `PropertyChangeListener` implementiert.
  
 -------
 
