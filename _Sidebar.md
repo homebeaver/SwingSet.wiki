@@ -104,6 +104,9 @@ public key server
 
 ## S
 
+SAM
+: [Single Abstract Method interface](https://www.torsten-horn.de/techdocs/java-lambdas.htm#SAM), Beispiel `StringValue`
+
 SVG
 : [Scalable Vector Graphics](https://de.wikipedia.org/wiki/Scalable_Vector_Graphics), XML-Beschreibung von Vektorgrafiken
 
@@ -121,6 +124,9 @@ SwingX
 
 ## T
 
+Table
+: [[JXTable (de)|de-JXTable]] erweitert `javax.swing.JTable`
+
 Tests 
 : [[Tests (de)|de-Tests]]
 
@@ -129,6 +135,9 @@ TextComponent
 
 Tree
 : [[JXTree (de)|de-JXTree]] erweitert `javax.swing.JTree`
+
+TreeTable
+: [[JXTreeTable (de)|de-JXTreeTable]] ist ein Zwitter mit Eigenschaften von Tree und Table
 
 Trident 
 : [[Trident animation library (de)|de-trident]]
