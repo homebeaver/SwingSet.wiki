@@ -4,9 +4,11 @@ JXTreeTable ist eine besondere Form von JXTable und damit ein Zwitter zwischen J
 
 Der [[Musik-Baum|de-JXTree#highlighter]] läßt sich in einer Spalte von JXTreeTable darstellen. Diese Spalte wird **hierarchical Column** genannt.
 
+### Beispiel MusicTreeTable (nicht in XTreeTable Demo)
+
 [[image/JXTreeTable.PNG]]
 
-Das Bild zeigt den Musik-Baum in der Spalte "name". Die anderen Spaltendaten "id" und "url" werden bei der JXTree-Darstelung nicht angezeigt, sind aber notwendig, damit der Baum, dargestellt (gerendert) werden kann. Beispiel: die Cursor-Rollover Funktion benötigt die Daten der "url" Spalte.
+Das Bild zeigt den Musik-Baum ohne Wurzel "Music" in der Spalte "name". Die anderen Spaltendaten "id" und "url" werden bei der JXTree-Darstelung nicht angezeigt, sind aber notwendig, damit der Baum, dargestellt (gerendert) werden kann. Beispiel: die Cursor-Rollover Funktion benötigt die Daten der "url" Spalte.
 
 ### hierarchical Column
 
@@ -21,11 +23,9 @@ TODO
 - Einschränkungen der JXTable Funktionalität: 
 -- nicht sortierbar
 -- Spaltenfilter.
-### Beispiel MusicTreeTable
 
-Das XTreeDemo zeigt einen Baum mit Wurzel "Music", aus dem sich die Knoten "Classical", "Jazz" und "Rock" verzweigen (Music-Catagory). Die weiteren Verzweigungen sind Artist/Komponist, Album und schliesslich als Baumblatt das Musikstück/Song/Composition.
 ### Demos
 
-- XTree Demo
+- XTreeTable Demo zeigt den SwingX-Componentenbaum
 - Search Demo (für JXList, JXTree, JXTable, JXTreeTable)
 - Highlighter Demo (für JXList, JXTree, JXTable, JXTreeTable, JXComboBox)
