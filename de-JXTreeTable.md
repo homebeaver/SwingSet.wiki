@@ -2,6 +2,8 @@
 
 JXTreeTable ist eine besondere Form von JXTable und damit ein Zwitter zwischen JXTree und JXTable.
 
+Der Musik-Baum [[de-JXTree#Renderer]]
+
 TODO
 
 - hierarchical Column
