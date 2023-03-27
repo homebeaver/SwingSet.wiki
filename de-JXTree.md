@@ -26,7 +26,7 @@ In `JTree` fehlen diese Methoden
 
 #### Renderer
 
-Der JTree Renderer wird in JXTree überschrieben, damit Rollover und Highlighting möglich wird. Ausserdem kann man festlegen, was in der Baum-Zelle angezeigt wird, also den Titel des Musikstück, das Albums, ... 
+Der JTree Renderer wird in JXTree überschrieben, damit Rollover und Highlighting möglich wird. Ausserdem kann man festlegen, was in der Baum-Zelle angezeigt wird, also den Titel des Musikstücks, das Albums, ... 
 
 [[image/XTree-Demo.PNG]]
 
