@@ -2,9 +2,8 @@
 
 JXTreeTable ist eine besondere Form von JXTable und damit ein Zwitter zwischen JXTree und JXTable.
 
-Der [[de-JXTree#renderer|Musik-Baum]] läßt sich auch als Spalte von JXTreeTable darstellen.
+Der [[Musik-Baum[de-JXTree#renderer]] läßt sich auch als Spalte von JXTreeTable darstellen. Diese Spalte wird **hierarchical Column** genannt.
 
-https://github.com/homebeaver/SwingSet/wiki/de-JXTree#renderer
 TODO
 
 - hierarchical Column
