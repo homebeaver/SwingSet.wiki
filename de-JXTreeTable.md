@@ -2,7 +2,7 @@
 
 JXTreeTable ist eine besondere Form von JXTable und damit ein Zwitter zwischen JXTree und JXTable.
 
-Der [[Musik-Baum|de-JXTree#highlighter]] läßt sich in einer Spalte von JXTreeTable darstellen. Diese Spalte wird **hierarchical Column** genannt.
+Der [[Musik-Baum|de-JXTree#treeCellRenderer]] läßt sich in einer Spalte von JXTreeTable darstellen. Diese Spalte wird **hierarchical Column** genannt.
 
 ### Beispiel MusicTreeTable (nicht in XTreeTable Demo)
 

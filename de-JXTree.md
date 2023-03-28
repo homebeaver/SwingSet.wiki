@@ -44,6 +44,8 @@ public TreeCellRenderer getCellRenderer() {
 }
 ```
 
+##### TreeCellRenderer
+
 [[image/XTree-Demo.PNG]]
 
 #### Highlighter
