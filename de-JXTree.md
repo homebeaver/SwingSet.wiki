@@ -26,7 +26,23 @@ In `JTree` fehlen diese Methoden
 
 #### Renderer
 
-Der JTree Renderer wird in JXTree überschrieben, damit Rollover und Highlighting möglich wird. Ausserdem kann man festlegen, was in der Baum-Zelle angezeigt wird, also den Titel des Musikstücks, das Albums, ... 
+Der JTree Renderer wird in JXTree überschrieben, damit [[Rollover|#rollover]] und Highlighting möglich wird. Ausserdem kann man festlegen, was in der Baum-Zelle angezeigt wird, also den Titel des Musikstücks, das Albums, ... 
+
+```java
+public TreeCellRenderer getCellRenderer() {
+	StringValue sv = (Object value) -> {
+        if(value instanceof MusicTreeModel.MusicEntry
+        || value instanceof MusicTreeModel.Album
+        || value instanceof MusicTreeModel.Song
+        ) {
+        	return StringValues.TO_STRING.getString(value);
+        }
+        String simpleName = value.getClass().getSimpleName();
+        return simpleName + "(" + value + ")";
+	};
+    return new JXTree.DelegatingRenderer(sv);
+}
+```
 
 [[image/XTree-Demo.PNG]]
 
