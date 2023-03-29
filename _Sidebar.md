@@ -2,6 +2,9 @@
 
 ## A
 
+[Algorithmus](https://de.wikipedia.org/wiki/Algorithmus)
+: eine Sammlung von [Algorithmuen in java](https://github.com/TheAlgorithms/Java/tree/master/src/main/java/com/thealgorithms), von [Euklid](https://de.wikipedia.org/wiki/Euklidischer_Algorithmus) bis [RSA](https://de.wikipedia.org/wiki/RSA-Kryptosystem)
+
 [[AutoComplete|de-AutoComplete]]
 : package bzw. class zur Autovervollständigung in Text Komponenten
 
