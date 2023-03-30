@@ -84,7 +84,34 @@ addHighlighter(new RolloverIconHighlighter(HighlightPredicate.ROLLOVER_ROW, null
 Der `RolloverIconHighlighter` ändert das Icon. Es wurden die Farben invertiert, aus Schwarz wird Weiss. Der `ColorHighlighter` zeigt den Text in Rot.
 
 Bei Cursor-Rollover über eine Album Zeile wird ein "live" `ToolTip` definiert, falls in den Daten eine url hinterlegt wurde, z.B. das [Albert Ayler Cover](https://upload.wikimedia.org/wikipedia/en/a/ac/My_Name_Is_Albert_Ayler.jpg). Dies wird nicht über einen Highlighter, sondern per `PropertyChangeListener` implementiert.
- 
+
+```java
+/*
+ * define a ToolTip for Cursor-Rollover event.
+ * - for Albums : show the Album cover from wikipedia
+ * 
+ * addPropertyChangeListener is defined and implemented in java.awt.Component
+ * PropertyChangeListener is a SAM-interface (Single Abstract Method) 
+ * with method void propertyChange(PropertyChangeEvent evt). So I can define this method
+ * as Lambda-Expression.
+ *  
+ * @see #addPropertyChangeListener(java.lang.String, java.beans.PropertyChangeListener)
+ */
+tree.addPropertyChangeListener(RolloverProducer.ROLLOVER_KEY, propertyChangeEvent -> {
+	JXTree source = (JXTree)propertyChangeEvent.getSource(); // source where event occurred
+	source.setToolTipText(null);
+	Point newPoint = (Point)propertyChangeEvent.getNewValue();
+	if(newPoint!=null && newPoint.y>-1) {
+		TreePath treePath = source.getPathForRow(newPoint.y);
+		if(treePath.getPathCount()==4) { // Album / Record / Style 
+			Object o = treePath.getLastPathComponent();
+			// show https://en.wikipedia.org/wiki/File:My_Name_Is_Albert_Ayler.jpg
+			if(o instanceof MusicTreeModel.Album album) {
+				source.setToolTipText(album.getHtmlSrc());
+			}
+		} ...
+```
+
 -------
 
 Enhanced Tree component with support for SwingX rendering, highlighting, rollover and search functionality.
@@ -94,7 +121,11 @@ Enhanced Tree component with support for SwingX rendering, highlighting, rollove
 As all SwingX collection views, a JXTree is a HighlighterClient, 
 that is it provides consistent api to add and remove Highlighters which can visually decorate the rendering component.
 
-### Rollover
+### Rendering vs Editing
+
+TODO
+
+### Rollover (en)
 
 As all SwingX collection views, a JXTree supports per-cell rollover. 
 If enabled, the component fires rollover events on enter/exit of a cell which by

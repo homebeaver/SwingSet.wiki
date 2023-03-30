@@ -8,7 +8,7 @@ Der [[Musik-Baum|de-JXTree#treeCellRenderer]] läßt sich in einer Spalte von JX
 
 [[image/JXTreeTable.PNG]]
 
-Das Bild zeigt den Musik-Baum ohne Wurzel "Music" in der Spalte "name". Die anderen Spaltendaten "id" und "url" werden bei der JXTree-Darstelung nicht angezeigt, sind aber notwendig, damit der Baum, dargestellt (gerendert) werden kann. Beispiel: die Cursor-Rollover Funktion benötigt die Daten der "url" Spalte.
+Das Bild zeigt den Musik-Baum ohne Wurzel "Music" in der Spalte "name". Die anderen Spaltendaten "id" und "url" werden bei der JXTree-Darstelung nicht angezeigt, sind aber notwendig, damit der Baum, dargestellt (gerendert) werden kann. Beispiel: die [[Cursor-Rollover|de-JXTree#rollover]] Funktion benötigt die Daten der "url" Spalte.
 
 ### hierarchical Column
 
@@ -27,5 +27,5 @@ TODO
 ### Demos
 
 - XTreeTable Demo zeigt den SwingX-Componentenbaum
-- Search Demo (für JXList, JXTree, JXTable, JXTreeTable)
-- Highlighter Demo (für JXList, JXTree, JXTable, JXTreeTable, JXComboBox)
+- Search Demo (für JXList, JXTree, JXTable, JXTreeTable) mit einfachen Contributor Baum
+- Highlighter Demo (für JXList, JXTree, JXTable, JXTreeTable, JXComboBox), SwingX-Componentenbaum
