@@ -62,7 +62,7 @@ Die Listelemente werden von einem weissen Hintergrund, ohne Zellumrandung darges
 
 #### Schwächen von `JList`
 
-- Duplikate: zwei Elemente mit gleichem `asString()` Ergebnis, werden an den Positionen anzegeigt, an denen Sie im Modell stehen. Der Nutzer muss Duplikate selber vermeiden
+- Duplikate: zwei Elemente mit gleichem `asString()` Ergebnis, werden an den Positionen angezeigt, an denen Sie im Modell stehen. Der Nutzer muss Duplikate selber vermeiden
 - fehlende Sortierung: das [oracle swing tutorial](https://docs.oracle.com/javase/tutorial/uiswing/components/list.html)-Beispiel suggeriert eine Sortierung. In `JList` werden die Einträge unsortiert nach der Reihenfolge im Listenmodell dargestellt
 - die `getNextMatch("J", 0, Position.Bias.Forward)` täuscht nicht darüber hinweg, dass es keine echte Suchfunktion gibt.
 
@@ -72,7 +72,7 @@ Die Erweiterung von `JList` behebt die bekannten Schwächen und bietet weitere E
 
 #### Implementierung `JYList` vs `JXList`
 
-Nach Review habe ich entschieden die Implementierung in zwei Schichten zu realisieren:
+Nach Review habe ich entschieden, die Implementierung in zwei Schichten zu realisieren:
 
 ```
 JList aus package javax.swing
