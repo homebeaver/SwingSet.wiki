@@ -73,7 +73,7 @@ Not in target lib:
 
 ## demos
 
-``swingx-demos`` subproject is not maven nature. It consists of two modules aka subdirs: ``swingx-demos-swingxset`` and ``swingx-demos-content``.
+``swingx-demos`` subproject initially was not maven nature. From v1.6.9 (Jul 2022) it is. It consists of two modules aka subdirs: ``swingx-demos-swingxset`` and ``swingx-demos-content``.
 
 ``demos`` depends on jars:
 - beansbinding : ``org.jdesktop.**``
@@ -83,3 +83,4 @@ Not in target lib:
 - timingframework 1.0 // es gibt v7.2.0 mit src
 - trident : ``org.pushingpixels.trident.**``
 
+For actual dependences see pom or [here](https://mvnrepository.com/artifact/io.github.homebeaver/swingset3-demos/1.7.5)
