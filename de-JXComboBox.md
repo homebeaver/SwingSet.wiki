@@ -8,16 +8,107 @@ Die editierbare JComboBox erlaubt ein ausgewähltes Feld zu überschreiben. In [
 ---------------------------- | ------------------------ 
 [[image/UneditableComboMenu2Metal.png]] | [[image/EditableComboBoxMenuMetal2.png]]
 
-#### ComboBoxModel
+#### Datenmodell 
 
 Der JComboBox Komponente liegt ein Datenmodell `ComboBoxModel<E>` zugrunde. Es ist ein Interface, das  ListModel<E> erweitert, und zwar um die Methoden
 
-- `void setSelectedItem(Object anItem)`
-- `Object getSelectedItem()`
+```java
+void setSelectedItem(Object anItem);
+Object getSelectedItem();
+```
 
-Das Interface ist generisch, Methoden sind aber nicht für E, sondern allgemein für `Object` definiert.
+Das Interface ist generisch, Methoden sind aber nicht für den generischen Typ E, sondern allgemein für `Object` definiert.
+
+Es gibt ein weiteres Modell Interface, das `MutableComboBoxModel<E>` welches ComboBoxModel erweitert. Hier werden die Methoden teilweise generisch definiert:
+
+```java
+/**
+ * A mutable version of <code>ComboBoxModel</code>.
+ */
+public interface MutableComboBoxModel<E> extends ComboBoxModel<E> {
+  public void addElement( E item );
+  public void removeElement( Object obj );
+  public void insertElementAt( E item, int index );
+  public void removeElementAt( int index );
+}
+```
+
+Schliesslich gibt es die Klasse `DefaultComboBoxModel<E>`.
+
+In den Implementierungen findet man für E meist String, denn die Präsentation (rendering) als JLabel ist einfach. Siehe swing tutorial Beispiele.
 
 #### Renderer
+
+Wo findet man den default renderer für JComboBox? Notfalls per Debugger.
+
+```java
+// in JComboBox ctor wird via init() die UI angepasst:
+    private void init() {
+        installAncestorListener();
+        setUIProperty("opaque",true);
+        updateUI(); // <============
+    }
+    
+    public void updateUI() {
+    ...
+            try {
+                setUI((ComboBoxUI)UIManager.getUI(this));  // <============
+    ...
+    }
+
+    public void setUI(ComboBoxUI ui) {
+        super.setUI(ui);  // <============ JComponent.setUI
+    }
+    
+    // in JComponent.setUI geht es weiter
+    protected void setUI(ComponentUI newUI) {
+        ...
+        ui = newUI;
+        if (ui != null) {
+            ui.installUI(this);  // <== this=javax.swing.plaf.metal.MetalComboBoxUI
+            // MetalComboBoxUI hat installUI von BasicComboBoxUI nicht überschrieben ...
+        }
+        ...
+    }
+
+    // also weiter in BasicComboBoxUI.installUI
+    public void installUI( JComponent c ) {
+        ...
+        if ( comboBox.getRenderer() == null || comboBox.getRenderer() instanceof UIResource ) {
+            comboBox.setRenderer( createRenderer() );  // <============ 
+        }
+        ...
+    }
+
+    protected ListCellRenderer<Object> createRenderer() {
+        return new BasicComboBoxRenderer.UIResource(); // !!! gefunden
+    }
+
+```
+
+
+Der Renderer ist also in inner Class BasicComboBoxRenderer.UIResource definiert. Dort ist aber nichts implementiert:
+
+```java
+    public static class UIResource extends BasicComboBoxRenderer 
+                                   implements javax.swing.plaf.UIResource {
+        public UIResource() {}
+    }
+```
+
+Also ist `javax.swing.plaf.basic.BasicComboBoxRenderer` die default Implementierung. Und die ist nichts anderes als ein JLabel mit etwas Gedöns drumrum:
+
+```java
+public class BasicComboBoxRenderer extends JLabel
+                                   implements ListCellRenderer<Object>, Serializable {
+    protected static Border noFocusBorder = new EmptyBorder(1, 1, 1, 1);
+    public BasicComboBoxRenderer() {
+        super();
+        setOpaque(true);
+        setBorder(getNoFocusBorder());
+    }
+    ...
+```
 
 #### Editor
 
