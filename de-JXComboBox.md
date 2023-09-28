@@ -6,7 +6,7 @@ Die editierbare JComboBox erlaubt ein ausgewähltes Feld zu überschreiben. In [
 
 **Klappliste**               | editierbare JComboBox
 ---------------------------- | ------------------------ 
-[[image/EditableComboBoxMenuMetal2.png]] | [[image/UneditableComboBoxMenuMetal2.png]]
+[[image/UneditableComboMenu2Metal.png]] | [[image/EditableComboBoxMenuMetal2.png]]
 
 #### ComboBoxModel
 
