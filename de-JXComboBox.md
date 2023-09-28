@@ -4,9 +4,9 @@ Zur `javax.swing.JComboBox<E>` : vielfach wird die einfache, nicht editierbare J
 
 Die editierbare JComboBox erlaubt ein ausgewähltes Feld zu überschreiben. In [dieser Form](#editor) ist es eine Kombination aus Textfeld und Drop-down Liste. Beispiel dazu siehe [swing tutorial](https://docs.oracle.com/javase/tutorial/uiswing/components/combobox.html).
 
-**Klappliste**               | editierbare JComboBox
----------------------------- | ------------------------ 
-[[image/UneditableComboMenu2Metal.png]] | [[image/EditableComboBoxMenuMetal2.png]]
+**Klappliste** Nimus         | **Klappliste** Metal            | editierbare JComboBox
+---------------------------- |---------------------------- | ------------------------ 
+[[image/UneditableComboMenu2Nimbus.png]] | [[image/UneditableComboMenu2Metal.png]] | [[image/EditableComboBoxMenuMetal2.png]]
 
 #### Datenmodell 
 
