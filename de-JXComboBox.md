@@ -8,6 +8,8 @@ Die editierbare JComboBox erlaubt ein ausgewähltes Feld zu überschreiben. In [
 ---------------------------- |---------------------------- | ------------------------ 
 [[image/UneditableComboMenu2Nimbus.png]] | [[image/UneditableComboMenu2Metal.png]] | [[image/EditableComboBoxMenuMetal2.png]]
 
+Man erkennt, dass es für die Darstellung verschiedene Renderer geben muss.
+
 #### Datenmodell 
 
 Der JComboBox Komponente liegt ein Datenmodell `ComboBoxModel<E>` zugrunde. Es ist ein Interface, das  ListModel<E> erweitert, und zwar um die Methoden
@@ -52,15 +54,19 @@ Wo findet man den default renderer für JComboBox? Notfalls per Debugger.
     public void updateUI() {
     ...
             try {
-                setUI((ComboBoxUI)UIManager.getUI(this));  // <============
+                setUI((ComboBoxUI)UIManager.getUI(this));  // getUI liefert je nach Einstellung
+                // MetalComboBoxUI für Metal bzw. SynthComboBoxUI für Nimbus
     ...
     }
 
     public void setUI(ComboBoxUI ui) {
         super.setUI(ui);  // <============ JComponent.setUI
     }
-    
-    // in JComponent.setUI geht es weiter
+```
+
+In JComponent.setUI geht es weiter je nach Umgebung (hier Metal UI):
+
+```java
     protected void setUI(ComponentUI newUI) {
         ...
         ui = newUI;
@@ -86,8 +92,42 @@ Wo findet man den default renderer für JComboBox? Notfalls per Debugger.
 
 ```
 
+In Nimbus UI ist es anders:
 
-Der Renderer ist also in inner Class BasicComboBoxRenderer.UIResource definiert. Dort ist aber nichts implementiert:
+```java
+    protected void setUI(ComponentUI newUI) {
+        ...
+        ui = newUI;
+        if (ui != null) {
+            ui.installUI(this);  // <== this=javax.swing.plaf.synth.SynthComboBoxUI
+        }
+        ...
+    }
+    
+    // SynthComboBoxUI.installUI :
+    public void installUI(JComponent c) {
+        buttonHandler = new ButtonHandler();
+        super.installUI(c);
+    }
+
+    // und superclass BasicComboBoxUI.installUI
+    public void installUI( JComponent c ) {
+        ...
+        if ( comboBox.getRenderer() == null || comboBox.getRenderer() instanceof UIResource ) {
+            comboBox.setRenderer( createRenderer() );  // <============ 
+        }
+        ...
+    }
+
+    protected ListCellRenderer<Object> createRenderer() {
+        return new SynthComboBoxRenderer();  // !!! gefunden
+    }
+
+```
+
+Der Renderer ist also je nach UI implementiert
+- in inner `private class SynthComboBoxUI.SynthComboBoxRenderer extends JLabel` für Nimbus bzw.
+- in inner Class BasicComboBoxRenderer.UIResource für Metal. Dort ist aber nichts implementiert:
 
 ```java
     public static class UIResource extends BasicComboBoxRenderer 
@@ -96,11 +136,10 @@ Der Renderer ist also in inner Class BasicComboBoxRenderer.UIResource definiert.
     }
 ```
 
-Also ist `javax.swing.plaf.basic.BasicComboBoxRenderer` die default Implementierung. Und die ist nichts anderes als ein JLabel mit etwas Gedöns drumrum:
+Also ist `javax.swing.plaf.basic.BasicComboBoxRenderer` die default Implementierung für Metal. Und die ist nichts anderes als ein JLabel mit etwas Gedöns drumrum:
 
 ```java
-public class BasicComboBoxRenderer extends JLabel
-                                   implements ListCellRenderer<Object>, Serializable {
+public class BasicComboBoxRenderer extends JLabel ... {
     protected static Border noFocusBorder = new EmptyBorder(1, 1, 1, 1);
     public BasicComboBoxRenderer() {
         super();
