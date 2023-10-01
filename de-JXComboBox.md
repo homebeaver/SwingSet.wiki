@@ -4,11 +4,11 @@ Zur `javax.swing.JComboBox<E>` : vielfach wird die einfache, nicht editierbare J
 
 Die editierbare JComboBox erlaubt ein ausgewähltes Feld zu überschreiben. In [dieser Form](#editor) ist es eine Kombination aus Textfeld und Drop-down Liste. Beispiel dazu siehe [swing tutorial](https://docs.oracle.com/javase/tutorial/uiswing/components/combobox.html).
 
-**Klappliste** Nimus         | **Klappliste** Metal            | editierbare JComboBox
+**Klappliste** Nimbus         | **Klappliste** Metal            | editierbare JComboBox
 ---------------------------- |---------------------------- | ------------------------ 
 [[image/UneditableComboMenu2Nimbus.png]] | [[image/UneditableComboMenu2Metal.png]] | [[image/EditableComboBoxMenuMetal2.png]]
 
-Man erkennt, dass es für die Darstellung verschiedene Renderer geben muss.
+Man erkennt, dass es für die Darstellung verschiedene Renderer geben muss. Mit einem eigenem Renderer kann man die Klappliste [anpassen](https://github.com/homebeaver/SwingSet3-demos/commit/8a9572fb0db96b7cc1cbd105b6c69e8d71ee423a#commitcomment-128856674). 
 
 #### Datenmodell 
 
@@ -127,7 +127,7 @@ In Nimbus UI ist es anders:
 
 Der Renderer ist also je nach UI implementiert
 - in inner `private class SynthComboBoxUI.SynthComboBoxRenderer extends JLabel` für Nimbus bzw.
-- in inner Class BasicComboBoxRenderer.UIResource für Metal. Dort ist aber nichts implementiert:
+- in inner `public static class BasicComboBoxRenderer.UIResource` für Metal. Dort ist aber nichts implementiert:
 
 ```java
     public static class UIResource extends BasicComboBoxRenderer 
