@@ -85,6 +85,9 @@ List, JList, JXList
 
 ## N
 
+Nimbus
+: Mit Java 1.6 wurde das cross-platform Look-and-Feel eingeführt. Es wird per properties konfiguriert, siehe [Nimbus-UI-defaults](https://www.jasperpotts.com/blog/2008/08/nimbus-uimanager-uidefaults/)
+
 ## O
 
 OSSRH
@@ -124,6 +127,9 @@ SwingSet3
 
 SwingX
 : package `org.jdesktop.swingx` [[SwingX]]
+
+Synth
+: Seit Java 1.5 gibt es das Synth-Look-and-Feel, dessen Erscheinungsbild in einer XML-Datei beschrieben wird, s. [[Nimbus]]
 
 ## T
 
