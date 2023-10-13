@@ -3,7 +3,7 @@
 ## A
 
 [Algorithmus](https://de.wikipedia.org/wiki/Algorithmus)
-: eine Sammlung von [Algorithmuen in java](https://github.com/TheAlgorithms/Java/tree/master/src/main/java/com/thealgorithms), von [Euklid](https://de.wikipedia.org/wiki/Euklidischer_Algorithmus) bis [RSA](https://de.wikipedia.org/wiki/RSA-Kryptosystem)
+: eine Sammlung von [Algorithmen in java](https://github.com/TheAlgorithms/Java/tree/master/src/main/java/com/thealgorithms), von [Euklid](https://de.wikipedia.org/wiki/Euklidischer_Algorithmus) bis [RSA](https://de.wikipedia.org/wiki/RSA-Kryptosystem)
 
 [[AutoComplete|de-AutoComplete]]
 : package bzw. class zur Autovervollständigung in Text Komponenten
@@ -46,6 +46,9 @@ EDT
 
 GPX
 : [GPS Exchange Format](https://de.wikipedia.org/wiki/GPS_Exchange_Format) - ein XML-Datenformat mit Geo-Ortspunkten, -Routen und -Tracks
+
+GUI
+: Graphical User Interface, [Benutzeroberfläche, allgemein](https://de.wikipedia.org/wiki/Grafische_Benutzeroberfl%C3%A4che), siehe auch L&F (Look&Feel)
 
 GVT
 : Batik Graphics Vector Tree (GVT) gehört zu [Apache XML Graphics Project](https://xmlgraphics.apache.org/)
@@ -152,6 +155,9 @@ Trident
 : [[Trident animation library (de)|de-trident]]
 
 ## U
+
+UI
+: User Interface, [Benutzerschnittstelle, allgemein](https://de.wikipedia.org/wiki/Benutzerschnittstelle), siehe auch GUI, L&F (Look&Feel)
 
 ## V
 
