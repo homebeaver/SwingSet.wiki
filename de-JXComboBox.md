@@ -41,14 +41,17 @@ In den Implementierungen findet man für E meist String, denn die Präsentation 
 
 #### UI
 
-Renderer und Editor sind von der UI abhängig. 
+Renderer und Editor sind von der UI abhängig, z.B. in `javax.swing.plaf.metal.MetalComboBoxUI`, das `BasicComboBoxUI` erweitert. Der Unterschied ist am `arrowButton` sichtbar (links Metal):
+
+[[image/ComboButton-MetalVsBasic.PNG]]
+
 [[Wie findet man den default renderer für JComboBox?|de-JComboBox-Renderer]]
 
 #### Renderer
 
 Der Renderer ist je nach UI implementiert
 - in inner `private class SynthComboBoxUI.SynthComboBoxRenderer extends JLabel` für Nimbus
-- die default Implementierung für Metal ist effektiv in `javax.swing.plaf.basic.BasicComboBoxRenderer`. Und die ist nichts anderes als ein JLabel mit etwas Gedöns drumrum:
+- die default Implementierung für Metal ist effektiv in `javax.swing.plaf.basic.BasicComboBoxRenderer`. Und die ist nichts anderes als ein JLabel mit etwas Gedöns drumrum.
 
 ```java
 public class BasicComboBoxRenderer extends JLabel ... {
