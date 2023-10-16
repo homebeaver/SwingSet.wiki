@@ -41,7 +41,7 @@ In den Implementierungen findet man für E meist String, denn die Präsentation 
 
 #### UI
 
-Renderer und Editor sind von der UI abhängig, z.B. in `javax.swing.plaf.metal.MetalComboBoxUI`, das `BasicComboBoxUI` erweitert. Der Unterschied ist am `arrowButton` sichtbar (links Metal):
+Renderer und Editor sind von der UI abhängig, z.B. in `javax.swing.plaf.metal.MetalComboBoxUI`, das `BasicComboBoxUI` erweitert. Ein Unterschied ist am `arrowButton` sichtbar (links Metal):
 
 [[image/ComboButton-MetalVsBasic.PNG]]
 
@@ -69,8 +69,22 @@ public class BasicComboBoxRenderer extends JLabel ... {
 
 ### `JXComboBox<E>`
 
-JXComboBox ist von JComboBox abgeleitet.
+JXComboBox erweitert JComboBox.
 Was kann JXComboBox mehr?
+
+#### ButtonIcon
+
+Im JComboBox heißt der Auswahlknopf `arrowButton` nach der Form des Icon in diesem Button. In JXComboBox ist das Icon frei wählbar:
+
+```java
+JXComboBox<String> persons ...
+JXIcon person = FeatheRuser.of(SizingConstants.SMALL_ICON, SizingConstants.SMALL_ICON);      
+persons.setComboBoxIcon(personIcon);
+```
+
+[[image/ComboButton-customized.PNG]]
+
+Im ausgeklappten Zustand kann ein anderes Icon angezeigt werden, beispielsweise mit Pfeil nach oben. Diese Funktionalität ist auch mit `BasicArrowButton` implementierbar (direction of the arrow). Nicht jedoch in `MetalComboBoxUI`, ... warum TODO 
 
 #### Highlighter
 
