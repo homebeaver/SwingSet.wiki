@@ -78,13 +78,13 @@ Im JComboBox heißt der Auswahlknopf `arrowButton` nach der Form des Icon in die
 
 ```java
 JXComboBox<String> persons ...
-JXIcon person = FeatheRuser.of(SizingConstants.SMALL_ICON, SizingConstants.SMALL_ICON);      
+JXIcon personIcon = FeatheRuser.of(SizingConstants.SMALL_ICON, SizingConstants.SMALL_ICON);      
 persons.setComboBoxIcon(personIcon);
 ```
 
 [[image/ComboButton-customized.PNG]]
 
-Im ausgeklappten Zustand kann ein anderes Icon angezeigt werden, beispielsweise mit Pfeil nach oben. Diese Funktionalität ist auch mit `BasicArrowButton` implementierbar (direction of the arrow). Nicht jedoch in `MetalComboBoxUI`, ... warum TODO 
+Im ausgeklappten Zustand kann ein anderes Icon angezeigt werden, beispielsweise mit Pfeil nach oben. Diese Funktionalität ist auch mit `BasicArrowButton` implementierbar (direction of the arrow). Nicht jedoch ohne Weiteres in `MetalComboBoxUI`, weil in `MetalComboBoxIcon` nur ein v-Icon implementiert ist.
 
 #### Highlighter
 
