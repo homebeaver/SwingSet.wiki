@@ -37,7 +37,15 @@ public interface MutableComboBoxModel<E> extends ComboBoxModel<E> {
 
 Schliesslich gibt es die Klasse `DefaultComboBoxModel<E>`.
 
-In den Implementierungen findet man für E meist String, denn die Präsentation (rendering) als JLabel ist einfach. Siehe swing tutorial Beispiele.
+In den Implementierungen findet man für E meist String, denn die Präsentation (rendering) als JLabel ist einfach. Siehe swing tutorial Beispiele. Im Tutorial wird eine sortierte Liste suggeriert. JComboBox stellt die Elemente der Auswahlliste unsortiert dar, wie sie im Konstruktor übergeben werden:
+
+```java
+    public JComboBox(ComboBoxModel<E> aModel) { ...
+    public JComboBox(E[] items) { ...
+    public JComboBox(Vector<E> items) { ...
+}
+```
+
 
 #### UI
 
@@ -71,6 +79,10 @@ public class BasicComboBoxRenderer extends JLabel ... {
 
 JXComboBox erweitert JComboBox.
 Was kann JXComboBox mehr?
+
+#### Auswahlliste sortiert
+
+Die API von JXComboBox beinhaltet einen `autoCreateRowSorter`. Bei `true` wird die Klappliste sortiert angezeigt.
 
 #### ButtonIcon
 
