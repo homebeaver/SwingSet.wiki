@@ -112,7 +112,7 @@ Adds highlighting support.
 
 ### JXComboBox vs JXList
 
-Der wesentliche Unterschied der **Klappliste** zur "normalen" **Liste** ist die platzsparende, kompake Darstellung. Im ausgeklappten Zustand können die ComboBox Auswahlelemente nur vertikal in einer Spalte dargestellt werden. Das schränkt die Anzahl der Elemente ergonomisch ein. JXList kann in mehreren Spalten mehr Elemente auf gleicher Fläche darstellen. In beiden Fällen ist die Sortierung hilfreich.
+Der wesentliche Unterschied der **Klappliste** zur "normalen" **[[Liste|de-JXList]]** ist die platzsparende, kompake Darstellung. Im ausgeklappten Zustand können die ComboBox Auswahlelemente nur vertikal in einer Spalte dargestellt werden. Das schränkt die Anzahl der Elemente ergonomisch ein. JXList kann in mehreren Spalten mehr Elemente auf gleicher Fläche darstellen. In beiden Fällen ist die Sortierung hilfreich. Der zweite Unterschied ist die Anzahl der selektierten Elemente (`SELECTION_MODE`). Die ComboBox erlaubt nur die Auswahl eines Objekts (`SINGLE_SELECTION`), in Listen können mehrere Elemente gewählt werden: `SINGLE_INTERVAL_SELECTION` bzw. `MULTIPLE_INTERVAL_SELECTION`.
 
 ### Demos
 
