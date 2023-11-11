@@ -111,6 +111,9 @@ public key server
 
 ## R
 
+Renderer
+: die Darstellung von mehr oder weniger komplexen Objekten auf der Benutzeroberfäche im gewählten Look&Feel
+
 ## S
 
 SAM
