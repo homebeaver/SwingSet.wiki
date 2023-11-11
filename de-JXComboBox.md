@@ -109,3 +109,15 @@ An enhanced JComboBox that provides the following additional functionality:
 Auto-starts edits correctly for AutoCompletion when inside a JTable.A normal JComboBox fails to recognize the first key stroke when it has been decorated. <<< das stimmt nicht! Mit `swingset.TableDemo` funktioniert es!!!
 
 Adds highlighting support.
+
+### JXComboBox vs JXList
+
+Der wesentliche Unterschied der **Klappliste** zur "normalen" **Liste** ist die platzsparende, kompake Darstellung. Im ausgeklappten Zustand können die ComboBox Auswahlelemente nur vertikal in einer Spalte dargestellt werden. Das schränkt die Anzahl der Elemente ergonomisch ein. JXList kann in mehreren Spalten mehr Elemente auf gleicher Fläche darstellen. In beiden Fällen ist die Sortierung hilfreich..
+
+
+### Demos
+
+- (SwingSet2) ComboBox, in SwingSet3 erweitert zeigt JXComboBox
+- XComboBoxDemo vergleicht JComboBox mit JXComboBox
+- Highlighter Demo (für JXList, JXTree, JXTable, JXTreeTable, JXComboBox)
+
