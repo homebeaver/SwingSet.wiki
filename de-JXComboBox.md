@@ -120,3 +120,6 @@ Der wesentliche Unterschied der **Klappliste** zur "normalen" **[[Liste|de-JXLis
 - XComboBoxDemo vergleicht JComboBox mit JXComboBox
 - Highlighter Demo (für JXList, JXTree, JXTable, JXTreeTable, JXComboBox)
 
+**XComboBoxDemo** vergleicht JComboBox mit JXComboBo  | 
+---------------------------- |
+[[image/JXComboBoxVsJComboBox.PNG]] | 
