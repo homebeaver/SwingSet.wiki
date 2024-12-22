@@ -116,10 +116,15 @@ Der wesentliche Unterschied der **Klappliste** zur "normalen" **[[Liste|de-JXLis
 
 ### Demos
 
-- (SwingSet2) ComboBox, in SwingSet3 erweitert zeigt JXComboBox
+- (SwingSet2) ComboBox, in SwingSet3 erweitert zeigt JXComboBoxen
 - XComboBoxDemo vergleicht JComboBox mit JXComboBox
 - Highlighter Demo (für JXList, JXTree, JXTable, JXTreeTable, JXComboBox)
 
+**ComboBox** Demo zeigt mehrere JXComboBoxen | 
+---------------------------- | 
+[[image/ComboBoxDemo.png]] | 
+
 **XComboBoxDemo** vergleicht JComboBox mit JXComboBo  | 
 ---------------------------- |
-[[image/JXComboBoxVsJComboBox.PNG]] | 
+[[image/JXComboBoxVsJComboBox.PNG]] |
+ 
