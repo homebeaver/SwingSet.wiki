@@ -27,6 +27,9 @@ Batik
 [[Collection views|SwingX-collection-views]]
 : zu den SwingX collection views gehören [[JXList|de-JXList]], [[JXTree|de-JXTree]], [[JXTable|de-JXTable]] und [[JXTreeTable|de-JXTreeTable]]
 
+[[ComboBox|de-JXComboBox]]
+: [allgemein (Wikipedia)](https://de.wikipedia.org/wiki/Combobox)
+
 ## D
 
 Demos

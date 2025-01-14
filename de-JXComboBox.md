@@ -78,6 +78,21 @@ public class BasicComboBoxRenderer extends JLabel ... {
 
 #### Editor
 
+Bei editierbaren Combos wird die `JLabel` Komponente (Renderer) durch `JTextField` ersetzt.
+
+```java
+// aus javax.swing.plaf.basic.BasicComboBoxEditor
+    public BasicComboBoxEditor() {
+        editor = createEditorComponent();
+    }
+...
+    protected JTextField createEditorComponent() {
+        JTextField editor = new BorderlessTextField("",9);
+        editor.setBorder(null);
+        return editor;
+    }
+```
+
 
 ### `JXComboBox<E>`
 
