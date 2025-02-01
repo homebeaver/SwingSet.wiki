@@ -48,7 +48,7 @@ public TreeCellRenderer getCellRenderer() {
 
 [[image/XTree-Demo.PNG]]
 
-Ist `protected transient TreeCellRenderer cellRenderer;` aus JTree eine [[UIResource]]?
+Ist `protected transient TreeCellRenderer cellRenderer` aus JTree eine [[UIResource]]?
 
 `tree.getCellRenderer()` liefert keine UIResource (`DefaultTreeCellRenderer`ist nicht als solche markiert). Das haben die SwingLabs-Entwickler als Fehler gesehen, siehe [#601-swingx](/homebeaver/SwingSet/issues/64). Es wurde aber weder in JTree noch in JXTree geändert.
 
