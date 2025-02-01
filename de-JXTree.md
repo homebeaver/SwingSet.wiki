@@ -50,7 +50,7 @@ public TreeCellRenderer getCellRenderer() {
 
 Ist `cellRenderer` eine [[UIResource]]?
 
-`tree.getCellRenderer()` ist Keine. Das haben die SwingX-Entwickler als Fehler gesehen, siehe #64
+`tree.getCellRenderer()` ist Keine. Das haben die SwingX-Entwickler als Fehler gesehen, siehe [#601-swingx](/homebeaver/SwingSet/issues/64)
 
 #### Highlighter
 
