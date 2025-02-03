@@ -15,10 +15,13 @@ Mit anderen Worten: Wenn wir einer Instanz von `JLabel` einen Hintergrund von `C
 
 Neben den "einfachen" Resource-Klassen aus `package javax.swing.plaf` gibt es auch komplexere, oft als inner-Klassen versteckt:
 ```java
+// inner class javax.swing.DefaultListCellRenderer.UIResource 
+    public static class UIResource extends DefaultListCellRenderer implements UIResource {
+        public UIResource() {}
+    }
+---
+// inner class javax.swing.plaf.basic.BasicComboBoxEditor.UIResource 
     public static class UIResource extends BasicComboBoxEditor implements UIResource {
-        /**
-         * Constructs a {@code UIResource}.
-         */
         public UIResource() {}
     }
 ```
