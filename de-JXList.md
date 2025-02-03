@@ -28,6 +28,19 @@ Werden Elemente zum Listenmodell hinzugefügt oder aus diesem entfernt, so sorgt
 
 Eine ListUI-Implementierung, z.B. `BasicListUI` ist für die Darstellung (Rendering) der Liste zuständig, nicht aber für das Rendering eines Eintrags(Cell), diese Aufgabe wird an einen `ListCellRenderer` delegiert.
 
+##### ListCellRenderer
+
+```java
+// aus JList
+    private ListCellRenderer<? super E> cellRenderer;
+...
+    public ListCellRenderer<? super E> getCellRenderer() {
+        return cellRenderer;
+    }
+    public void setCellRenderer(ListCellRenderer<? super E> cellRenderer) { ...
+
+```
+
 #### Selektieren von Elementen
 
 Die meisten Methoden der Klasse JList haben mit der Selektion der Listenelemente zu tun. Eine Liste kann sowohl Einzel- als auch Mehrfachselektion unterstützen:
