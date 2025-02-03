@@ -41,6 +41,8 @@ Eine ListUI-Implementierung, z.B. `BasicListUI` ist für die Darstellung (Render
 
 ```
 
+Die `DefaultListCellRenderer` Klasse ist eine [[UIResource]].
+
 #### Selektieren von Elementen
 
 Die meisten Methoden der Klasse JList haben mit der Selektion der Listenelemente zu tun. Eine Liste kann sowohl Einzel- als auch Mehrfachselektion unterstützen:
