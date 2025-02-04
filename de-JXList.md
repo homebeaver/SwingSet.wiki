@@ -86,7 +86,7 @@ Die Listelemente werden von einem weissen Hintergrund, ohne Zellumrandung darges
 
 ### `JXList`
 
-Die Erweiterung von `JList` behebt die bekannten Schwächen und bietet weitere Erweiterungen.
+Die Erweiterung von `JList` behebt die bekannten Schwächen und bietet weitere Erweiterungen, beispielsweise einen Renderer mit Icons (siehe Flaggen im Screenshot).
 
 #### Implementierung `JYList` vs `JXList`
 
