@@ -164,7 +164,7 @@ Im Screenshot sieht man die merit Sortierung und den merit Rollover Highlighter:
 
 #### Rendering and Highlighting
 
-Wie in allen **collection views** können `Highlighter` und Observer `PropertyChangeListener` in JXList hinzugefügt und entfernt werden. Dazu kann das folgende interface implementiert werden.
+Wie in allen **collection views** können `Highlighter` und Observer `PropertyChangeListener` in JXList hinzugefügt und entfernt werden. Dazu muss das folgende interface implementiert werden.
 
 ```java
     public static interface HighlighterClient {
