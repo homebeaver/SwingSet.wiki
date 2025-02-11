@@ -141,8 +141,8 @@ Die JXList-API bietet folgende Methoden zur Sortierung:
 Warum gibt es keinen Editor?
 
 Ein Editor müsste
-- das Element `<E>` editieren
-- Änderungen an der Liste ermöglichen
+- das Element `<E>` editieren - eine generische Implenentierung für Typ E ist nicht möglich
+- Änderungen an der Liste ermöglichen (generische Implementierung möglich, siehe swing `TransferHandler` und `package java.awt.datatransfer`)
   - Löschen und Einfügen von Elementen
   - Änderung der Position in der Liste
 
