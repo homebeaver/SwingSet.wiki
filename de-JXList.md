@@ -106,7 +106,7 @@ JYList in org.jdesktop.swingx : passt "List.background" und Rand an,
 JXList in org.jdesktop.swingx : new features (sorting/filtering)
 ```
 
-Auch in JXList gibt es keinen [[de-JXList#editor]].
+Auch in JXList gibt es keinen [[Editor|de-JXList#editor]].
 
 #### Sortierung
 
@@ -139,6 +139,12 @@ Die JXList-API bietet folgende Methoden zur Sortierung:
 ```
 #### Editor
 Warum gibt es keinen Editor?
+
+Ein Editor müsste
+- das Element `<E>` editieren
+- Änderungen an der Liste ermöglichen
+  - Löschen und Einfügen von Elementen
+  - Änderung der Position in der Liste
 
 #### Demodaten `Contributor`
 
