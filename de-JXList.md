@@ -79,12 +79,12 @@ Die Listelemente werden von einem weissen Hintergrund, ohne Zellumrandung darges
 
 [[image/ListDemo.PNG]]
 
-
 #### Schwächen von `JList`
 
 - Duplikate: zwei Elemente mit gleichem `asString()` Ergebnis, werden an den Positionen angezeigt, an denen Sie im Modell stehen. Der Nutzer muss Duplikate selber vermeiden
 - fehlende Sortierung: das [oracle swing tutorial](https://docs.oracle.com/javase/tutorial/uiswing/components/list.html)-Beispiel suggeriert eine Sortierung. In `JList` werden die Einträge unsortiert nach der Reihenfolge im Listenmodell dargestellt
 - die `getNextMatch("J", 0, Position.Bias.Forward)` täuscht nicht darüber hinweg, dass es keine echte Suchfunktion gibt.
+
 
 ### `JXList`
 
@@ -105,6 +105,8 @@ JYList in org.jdesktop.swingx : passt "List.background" und Rand an,
   |
 JXList in org.jdesktop.swingx : new features (sorting/filtering)
 ```
+
+Auch in JXList gibt es keinen [[#editor]].
 
 #### Sortierung
 
@@ -135,6 +137,8 @@ Die JXList-API bietet folgende Methoden zur Sortierung:
  list.toggleSortOder();
  list.resetSortOrder();
 ```
+#### Editor
+Warum gibt es keine Editor?
 
 #### Demodaten `Contributor`
 
