@@ -20,6 +20,8 @@ Um den Inhalt der Liste zu definieren, kann im Konstruktor ein Array oder Vector
         ...
 ```
 
+`ListModel<E>` und `DefaultListModel<E>` bilden ein [Interface/Implementation-Pair](https://klst.gitbook.io/adempiere/dev/patterns#Interface/Implementation-Pair).
+
 Werden Elemente zum Listenmodell hinzugefügt oder aus diesem entfernt, so sorgt das Observer-Pattern dafür, dass die Darstellung entsprechend akualisiert wird.
 
 [[image/ListObserver-Pattern.PNG]]
