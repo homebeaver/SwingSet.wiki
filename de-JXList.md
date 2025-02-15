@@ -146,6 +146,12 @@ Ein Editor müsste
   - Löschen und Einfügen von Elementen
   - Änderung der Position in der Liste
 
+Das nachfolgende Swing Beispiel zeigt eine Liste mit verschiedenen Maßeinheiten (Länge, Masse, Zeit, ...). Der DefaultListCellRenderer zeigt nur einen Teil der Information, die in einem Cell Objekt abgelegt ist. Durch Doppelklick auf eine Listzelle wird eine geeignete Wikipedia Seite im Browser geöfnet. Auf der rechten Seite ist ein weiterer ListCellRenderer implementiert, in dem weitere Informationen der Listzelle angezeigt werden (description - die Wikipedia url). Dieser Renderer wird zu einem Editor, wenn die CheckBox "Edit selected UoM" markiert wird. Die Felder `JXTextField`s verändern die selektierte Listzelle.
+
+[[image/SimpleSplitPane.PNG]]
+
+Außerdem kann eine Zelle "Maßeinheit" per [[DnD (Drag and Drop)|datatransfer]] innerhalb der Liste verschoben werden. Die "Drop" Position wird gelb angezeigt.
+
 #### Demodaten `Contributor`
 
 Die Demodaten sind Elemente der bereits erwähnten Klasse `Contributor` mit Attributen
