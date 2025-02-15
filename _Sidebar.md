@@ -32,11 +32,17 @@ Batik
 
 ## D
 
+[[Data Transfer|datatransfer]]
+: wird im Java Kontext zusammen mit [Cut&Paste und Drag and Drop](https://docs.oracle.com/javase/tutorial/uiswing/dnd/index.html) verwendet 
+
 Demos
 : [[Demos-doku|de-Demos]], github repo: [SwingSet3-demos](https://github.com/homebeaver/SwingSet3-demos)
 
 dependences
 : [[projects in SwingSet3|Maven-projects-and-dependences]]
+
+DnD
+: steht für Drag and Drop
 
 ## E
 
