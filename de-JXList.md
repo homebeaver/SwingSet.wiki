@@ -146,13 +146,15 @@ Ein Editor müsste
   - Änderung der Position in der Liste
   - Löschen und Einfügen von Elementen
 
+Das `SimpleSplitPane` Beispiel zeigt eine Liste mit verschiedenen Maßeinheiten (Länge, Masse, Zeit, ...). Der `Default ListCell Renderer` zeigt nur einen Teil der Information, die in einem Cell Objekt abgelegt ist. Durch Doppelklick auf eine Listzelle wird eine geeignete Wikipedia Seite im Browser geöfnet. 
+
 [[image/SimpleSplitPaneEditor.PNG]]
 
-Das `SimpleSplitPane` Beispiel zeigt eine Liste mit verschiedenen Maßeinheiten (Länge, Masse, Zeit, ...). Der `Default ListCell Renderer` zeigt nur einen Teil der Information, die in einem Cell Objekt abgelegt ist. Durch Doppelklick auf eine Listzelle wird eine geeignete Wikipedia Seite im Browser geöfnet. Auf der rechten Seite ist ein weiterer ListCellRenderer implementiert, in dem weitere Informationen der Listzelle angezeigt werden (description - die Wikipedia url und id). Dieser Renderer wird zu einem `Editor`, wenn die CheckBox "Edit selected UoM" markiert wird. Die Felder `JXTextField`s verändern die selektierte Listzelle.
+Auf der rechten Seite ist ein weiterer ListCellRenderer implementiert, in dem weitere Informationen der Listzelle angezeigt werden (description - die Wikipedia url und id). Dieser Renderer wird zu einem `Editor`, wenn die CheckBox "Edit selected UoM" markiert wird. Die Felder `JXTextField`s verändern die selektierte Listzelle.
 
 [[image/SimpleSplitPane.PNG]]
 
-Außerdem kann eine Zelle, z.B. "Maßeinheit" per [[DnD (Drag and Drop)|datatransfer]] innerhalb der Liste verschoben werden. Die "Drop" Position wird gelb angezeigt.
+Außerdem kann eine Zelle, z.B. "Maßeinheit" per [[DnD (Drag and Drop)|datatransfer]] innerhalb der Liste verschoben oder kopiert werden. Die "Drop" Position wird gelb angezeigt. Auch das Löschen eines Elements ist implementiert.
 
 #### Demodaten `Contributor`
 
