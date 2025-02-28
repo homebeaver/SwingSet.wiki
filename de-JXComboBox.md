@@ -78,7 +78,7 @@ public class BasicComboBoxRenderer extends JLabel ... {
 
 #### Editor
 
-Bei editierbaren Combos wird die `JLabel` Komponente (Renderer) durch `JTextField` ersetzt. Der Editor ist jedoch nur brauchbar, wenn die Elemente von Typ String sind, was bei den Java demos der Fall ist.
+Bei editierbaren Combos wird die `JLabel` Komponente (Renderer) durch `JTextField` ersetzt. Der Editor ist jedoch nur brauchbar, wenn die Elemente von Typ String sind, was bei den Tutorialdemos der Fall ist.
 
 ```java
 // aus javax.swing.plaf.basic.BasicComboBoxEditor
