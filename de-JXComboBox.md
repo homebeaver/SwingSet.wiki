@@ -140,9 +140,9 @@ Der wesentliche Unterschied der **Klappliste** zur "normalen" **[[Liste|de-JXLis
 **ComboBox Demo** mit mehreren JXComboBoxen | Vergleich JComboBox mit JXComboBox
 
 Es gibt noch ein weiteres Demo mit Maßeinheiten, das einen Editor für Elemente (Maßeinheiten) zeigt:
-- die JXComboBox hat einen individuellen Auswahlknopf
-- für Listenelemente der Klappbox sind Highlighter definiert, zu einigen Elementen sind Icons definiert (Länge, Volumen, Masse, ...)
-- die ausgewähle Element kann editiert werden (name, description, id, ...)
+- die JXComboBox hat individuelle Auswahlknöpfe, Pfeile nach oben oder nach unten, je nachdem ob die Box ausgeklappt ist oder nicht
+- für Listenelemente der Klappbox sind Highlighter definiert, einige Elementen sind mit Icons versehen (Länge, Volumen, Masse, ...)
+- das ausgewähle Element kann direkt editiert werden (name, description, id, ...) - im Renderer werden nur `uomSymbol` und `name` gezeigt
 
 [[image/UomComboBox.png]]
 
