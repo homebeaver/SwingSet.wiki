@@ -3,6 +3,9 @@
 `org.jdesktop.swingx` is a java package which contains extensions to the 
 [Swing GUI toolkit](https://en.wikipedia.org/wiki/Swing_(Java)), including new and enhanced components that provide functionality commonly required by rich, data-centric client applications. The plan was to incorporate these features into the Swing toolkit. But the plan was never realized because the [SwingLabs project](history-of-swinglabs) was closed.
 
+### Painting in AWT and Swing
+"where and when to render" by By Amy Fowler (2019-03-04) [link](https://www.oracle.com/java/technologies/painting.html)
+
 ### enhanced components (controls, container)
 
 <!--- 
