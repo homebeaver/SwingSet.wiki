@@ -87,7 +87,7 @@ In Nimbus UI ist es anders:
 ### Renderer
 
 Der Renderer ist also je nach UI implementiert
-- in inner `private class SynthComboBoxUI.SynthComboBoxRenderer extends JLabel` für Nimbus bzw.
+- in inner `private class SynthComboBoxUI.SynthComboBoxRenderer extends JLabel` für Nimbus (wg. `private` kann man den Renderer nicht so einfach erweitern) bzw.
 - in inner `public static class BasicComboBoxRenderer.UIResource` für Metal. Dort ist aber nichts implementiert:
 
 ```java
