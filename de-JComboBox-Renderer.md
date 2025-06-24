@@ -109,3 +109,6 @@ public class BasicComboBoxRenderer extends JLabel ... {
     }
     ...
 ```
+
+#### Nimbus Renderer erweitern
+Wie schon oben angedeutet, kann man den Nimbus Renderer nicht so einfach erweitern.
