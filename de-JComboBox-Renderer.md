@@ -140,3 +140,30 @@ public class SynthYComboBoxUI extends SynthComboBoxUI {
     public class SynthYComboBoxRenderer extends JLabel implements ListCellRenderer<Object>, UIResource {
     ...
 ```
+
+Die UI wird in `JComboBox#updateUI()` gesetzt. Statt die ganze Methode zu überschreiben, genügt
+
+```java
+public class JYComboBox<E> extends JComboBox<E> {
+
+    private static final Logger LOG = Logger.getLogger(JYComboBox.class.getName());
+
+    public JYComboBox(E[] items) {
+        super(items);
+    }
+
+    public void setUI(ComboBoxUI ui) {
+        LOG.info("ui:"+ui);
+        UIDefaults uidHashtable = UIManager.getDefaults();
+        uidHashtable.put("ComboBoxUI", "samples.plaf.synth.SynthYComboBoxUI");
+        uidHashtable.put("ComboBox.padding", new InsetsUIResource(10, 10, 10, 10));
+//        ComponentUI cui = SynthYComboBoxUI.createUI(this);
+        ComponentUI cui = UIManager.getUI(this);
+        if (cui instanceof ComboBoxUI cbui) {
+            super.setUI(cbui);
+        } else {
+            super.setUI(ui);
+        }
+    }
+...
+```
