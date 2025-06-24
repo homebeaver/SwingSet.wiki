@@ -111,4 +111,32 @@ public class BasicComboBoxRenderer extends JLabel ... {
 ```
 
 #### Nimbus Renderer erweitern
-Wie schon oben angedeutet, kann man den Nimbus Renderer nicht so einfach erweitern.
+Wie schon oben angedeutet, kann man den Nimbus Renderer nicht so einfach erweitern, weil er als inner `private class SynthComboBoxUI.SynthComboBoxRenderer` implementiert ist. Auch die `createUI` ist in `SynthComboBoxUI`. Daher erweitere ich die ganze UI-Klasse:
+
+```java
+public class SynthYComboBoxUI extends SynthComboBoxUI {
+
+    private static final Logger LOG = Logger.getLogger(SynthYComboBoxUI.class.getName());
+
+    public SynthYComboBoxUI() {
+        super();
+    }
+
+    // Creates a new UI object for the given component. Like in SynthComboBoxUI
+    public static ComponentUI createUI(JComponent c) {
+        return new SynthYComboBoxUI();
+    }
+
+    /**
+     * {@inheritDoc}
+     */
+    @Override
+    protected ListCellRenderer<Object> createRenderer() {
+        return new SynthYComboBoxRenderer();
+    }
+
+    // SynthComboBoxUI.SynthComboBoxRenderer is private
+    @SuppressWarnings("serial") // Superclass is not serializable across versions
+    public class SynthYComboBoxRenderer extends JLabel implements ListCellRenderer<Object>, UIResource {
+    ...
+```
