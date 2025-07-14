@@ -97,7 +97,7 @@ Der Renderer ist also je nach UI implementiert
     }
 ```
 
-Also ist `javax.swing.plaf.basic.BasicComboBoxRenderer` die default Implementierung für Metal. Und die ist nichts anderes als ein JLabel mit etwas Gedöns drumrum:
+Also ist `javax.swing.plaf.basic.BasicComboBoxRenderer` die default Implementierung für Metal. Und die ist nichts anderes als ein JButton mit Text und etwas Gedöns drumrum:
 
 ```java
 public class BasicComboBoxRenderer extends JLabel ... {
