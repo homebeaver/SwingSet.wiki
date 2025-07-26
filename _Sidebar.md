@@ -84,7 +84,7 @@ Kenai
 
 ## L
 
-L&F
+[[L&F|de-LookAndFeel]]
 : als [Look&Feel](https://de.wikipedia.org/wiki/Look_and_Feel) wird das Aussehen und Verhalten der Benutzeroberfäche bezeichnet.
 
 LazyValue
