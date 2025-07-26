@@ -6,7 +6,7 @@ LookAndFeel, as the name implies, encapsulates a look and feel. Beyond installin
 
 ... TODO übersetzen
 
-Die nachfolgende Abbildung zeigt das plattformübergreifende Metal L&F mit den Themen STEEL und OCEAN und andere javax-L&Fs. Die Windows L&Fs steht nur unter dieser Plattform zur Verfügung, das gilt auch für
+Die nachfolgende Abbildung zeigt das plattformübergreifende Metal L&F mit den Themen STEEL und OCEAN und andere javax-L&Fs. Die Windows L&Fs steht nur unter dieser Plattform zur Verfügung, das gilt auch für *nix Plattformen und das CDE/Motif L&F.
 
 [[image/LookAndFeel.PNG]]
 
