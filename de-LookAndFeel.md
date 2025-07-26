@@ -2,7 +2,7 @@
 
 Class `javax.swing.LookAndFeel`
 
-`LookAndFeel` kapselt Aussehen- und Bedienelemente, das "Look-and-Feel" (L&F) von Komponenten. Abgesehen von der Installation eines Look-and-Feel müssen die meisten Entwickler nie direkt mit der Klasse `LookAndFeel` interagieren. Nur Entwickler, die ein benutzerdefiniertes Look-and-Feel erstellen, müssen sich mit dieser Klasse befassen.
+`LookAndFeel` kapselt Aussehen- und Bedienelemente (Verhalten), das "Look-and-Feel" (L&F) von Java Komponenten (z.B. einer Combobox). Abgesehen von der Installation eines Look-and-Feel müssen die meisten Entwickler nie direkt mit der Klasse `LookAndFeel` interagieren. Nur Entwickler, die ein benutzerdefiniertes Look-and-Feel erstellen, müssen sich mit dieser Klasse befassen.
 
 Swing basiert darauf, dass jede `JComponent`-Unterklasse eine Implementierung einer spezifischen ComponentUI besitzt. Die ComponentUI wird oft als „UI“, „Komponenten-UI“ oder „Look-and-Feel-Delegat“ bezeichnet. Die UI ist für die Bereitstellung der Look-and-Feel-spezifischen Funktionalität der Komponente verantwortlich. Beispielsweise benötigt `JTree` eine Implementierung von `TreeUI`. Die Implementierung der spezifischen UI wird durch `LookAndFeel` bereitgestellt. Jede JComponent-Unterklasse identifiziert die benötigte UI über die JComponent-Methode `getUIClassID`.
 
