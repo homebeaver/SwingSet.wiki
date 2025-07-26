@@ -1,6 +1,6 @@
 <!--- ## JComboBox-Renderer --->
 
-Die nachfolgende Abbildung stellt die plattformübergreifende Metal L&F mit den Themen OCEAN und STEEL und andere UI-Implementierungen von JComboBox gegenüber:
+Die nachfolgende Abbildung stellt die plattformübergreifende Metal L&F mit den Themen OCEAN und STEEL und andere UI-Implementierungen von JComboBox gegenüber. Die Klappliste ist in der Darstellung nicht zu sehen:
 
 [[image/LookAndFeel-swingx.PNG]]
 
