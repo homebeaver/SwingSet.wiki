@@ -2,15 +2,13 @@
 
 Class `javax.swing.LookAndFeel`
 
-LookAndFeel, as the name implies, encapsulates a look and feel. Beyond installing a look and feel most developers never need to interact directly with LookAndFeel. In general only developers creating a custom look and feel need to concern themselves with this class. 
+`LookAndFeel` kapselt Aussehen- und Bedienelemente, das "Look-and-Feel" (L&F) von Komponenten. Abgesehen von der Installation eines Look-and-Feel müssen die meisten Entwickler nie direkt mit der Klasse `LookAndFeel` interagieren. Nur Entwickler, die ein benutzerdefiniertes Look-and-Feel erstellen, müssen sich mit dieser Klasse befassen.
 
-Swing is built upon the foundation that each JComponent subclass has an implementation of a specific ComponentUI subclass. The ComponentUI is often referred to as "the ui", "component ui", or "look and feel delegate". The ComponentUI subclass is responsible for providing the look and feel specific functionality of the component. For example, JTree requires an implementation of the ComponentUI subclass TreeUI. The implementation of the specific ComponentUI subclass is provided by the LookAndFeel. Each JComponent subclass identifies the ComponentUI subclass it requires by way of the JComponent method getUIClassID. 
+Swing basiert darauf, dass jede `JComponent`-Unterklasse eine Implementierung einer spezifischen ComponentUI besitzt. Die ComponentUI wird oft als „UI“, „Komponenten-UI“ oder „Look-and-Feel-Delegat“ bezeichnet. Die UI ist für die Bereitstellung der Look-and-Feel-spezifischen Funktionalität der Komponente verantwortlich. Beispielsweise benötigt `JTree` eine Implementierung von `TreeUI`. Die Implementierung der spezifischen UI wird durch `LookAndFeel` bereitgestellt. Jede JComponent-Unterklasse identifiziert die benötigte UI über die JComponent-Methode `getUIClassID`.
 
-Each LookAndFeel implementation must provide an implementation of the appropriate ComponentUI subclass by specifying a value for each of Swing's ui class ids in the UIDefaults object returned from getDefaults. For example, BasicLookAndFeel uses BasicTreeUI as the concrete implementation for TreeUI. This is accomplished by BasicLookAndFeel providing the key-value pair "TreeUI"-"javax.swing.plaf.basic.BasicTreeUI", in the UIDefaults returned from getDefaults. Refer to UIDefaults.getUI(JComponent) for details on how the implementation of the ComponentUI subclass is obtained. 
+Jede LookAndFeel-Implementierung muss eine Implementierung der entsprechenden UI bereitstellen, indem für jede Swing-UI-Klassen-ID im von getDefaults zurückgegebenen UIDefaults-Objekt ein Wert angegeben wird. Beispielsweise verwendet BasicLookAndFeel `BasicTreeUI` als konkrete Implementierung für `TreeUI`. Dies wird dadurch erreicht, dass BasicLookAndFeel das Schlüssel-Wert-Paar „TreeUI“ – „javax.swing.plaf.basic.BasicTreeUI“ in den von getDefaults zurückgegebenen UIDefaults bereitstellt. Weitere Informationen zur Implementierung der ComponentUI-Unterklasse finden Sie unter `UIDefaults.getUI(JComponent)`.
 
-When a LookAndFeel is installed the UIManager does not check that an entry exists for all ui class ids. As such, random exceptions will occur if the current look and feel has not provided a value for a particular ui class id and an instance of the JComponent subclass is created. 
-
-... TODO übersetzen
+Bei der Installation eines Look-and-Feel prüft der `UIManager` nicht, ob für alle UI-Klassen-IDs ein Eintrag vorhanden ist. Daher treten Exceptions, wenn das aktuelle Look-and-Feel keinen Wert für eine bestimmte UI-Klassen-ID bereitstellt und eine Instanz der JComponent-Unterklasse erstellt wird.
 
 Die nachfolgende Abbildung zeigt das plattformübergreifende Metal L&F mit den Themen STEEL und OCEAN und andere javax-L&Fs. Die Windows L&Fs steht nur unter dieser Plattform zur Verfügung, das gilt auch für *nix Plattformen und das CDE/Motif L&F.
 
