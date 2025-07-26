@@ -21,7 +21,7 @@ Das Paket bietet eine abstrakte Schicht für die UI von Swing Komponenten (UI-De
 Für jede Swing-Komponente (z.B. `JButton`, `JTable`, `JMenuBar` usw.) gibt es eine entsprechende **abstrakte** UI-Delegate-Klasse oder -Schnittstelle in diesem Paket. Beispiele hierfür sind `ButtonUI`, `TableUI`, `MenuBarUI` und andere. Diese Klassen definieren die API, über die eine bestimmte Look-and-Feel-Implementierung die Komponente rendert und auf Benutzerinteraktionen reagiert. `ComponentUI` ist die Basisklasse für alle UI-Delegate-Objekte in der Swing-PLAF-Architektur.
 
 ### package  `javax.swing.plaf.basic`
-Provides user interface objects built according to the Basic look and feel. The Basic look and feel provides default behavior used by many look and feel packages. It contains components, layout managers, events, event listeners, and adapters. You can subclass the classes in this package to create your own customized look and feel.
+Plattformunabhängige, standardmäßige Look-and-Feel-Implementierung, die als gemeinsame Basis für alle Look and Feels dient. Falls man ein eigenes L&F implementieren will, ist das die geeignete Oberklasse.
 
 ### package  `javax.swing.plaf.metal`
 Provides user interface objects built according to the Java look and feel (once codenamed Metal), which is the default look and feel.
