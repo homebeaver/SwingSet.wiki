@@ -6,6 +6,8 @@ LookAndFeel, as the name implies, encapsulates a look and feel. Beyond installin
 
 ... TODO übersetzen
 
+Die nachfolgende Abbildung zeigt die zwei Metal L&F Themen STEEL und OCEAN und andere javax-L&Fs.
+
 [[image/LookAndFeel.PNG]]
 
 ### package  `javax.swing.plaf`
