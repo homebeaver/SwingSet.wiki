@@ -10,7 +10,7 @@ Jede LookAndFeel-Implementierung muss eine Implementierung der entsprechenden UI
 
 Bei der Installation eines Look-and-Feel prüft der `UIManager` nicht, ob für alle UI-Klassen-IDs ein Eintrag vorhanden ist. Daher treten Exceptions, wenn das aktuelle Look-and-Feel keinen Wert für eine bestimmte UI-Klassen-ID bereitstellt und eine Instanz der JComponent-Unterklasse erstellt wird.
 
-Die nachfolgende Abbildung zeigt das plattformübergreifende Metal L&F mit den Themen STEEL und OCEAN und andere javax-L&Fs. Die Windows L&Fs steht nur unter dieser Plattform zur Verfügung, das gilt auch für *nix Plattformen und das CDE/Motif L&F.
+Die nachfolgende Abbildung zeigt das plattformübergreifende Metal L&F mit den Themen OCEAN und STEEL und andere javax-L&Fs. Die Windows L&Fs stehen nur unter dieser Plattform zur Verfügung, das gilt auch für *nix Plattformen und das CDE/Motif L&F.
 
 [[image/LookAndFeel-swingx.PNG]]
 
