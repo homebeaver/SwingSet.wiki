@@ -4,7 +4,9 @@ Class `javax.swing.LookAndFeel`
 
 LookAndFeel, as the name implies, encapsulates a look and feel. Beyond installing a look and feel most developers never need to interact directly with LookAndFeel. In general only developers creating a custom look and feel need to concern themselves with this class. 
 
-... TODO übersetzen und Bild mit Beispielen
+... TODO übersetzen
+
+[[image/LookAndFeel.PNG]]
 
 ### package  `javax.swing.plaf`
 
