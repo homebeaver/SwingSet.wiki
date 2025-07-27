@@ -4,7 +4,7 @@ Die nachfolgende Abbildung stellt die plattformübergreifende Metal L&F mit den 
 
 [[image/LookAndFeel-swingx.PNG]]
 
-Wo findet man den default renderer für JComboBox? Notfalls per Debugger.
+Wo findet man den default renderer für JComboBox Klappliste? Notfalls per Debugger.
 
 ```java
 // in JComboBox ctor wird via init() die UI angepasst:
