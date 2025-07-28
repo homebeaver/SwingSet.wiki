@@ -34,3 +34,9 @@ Zwei Varianten (auch Themen genannt) des Metal L&F. Ocean theme war das Java-Sta
 Eine andere plattformübergreifende UI-Implementierung als Alternative zu  metal.
 
 Für jede Swing Komponente (z.B. Combobox) sind in Nimbus [Painter](https://docs.oracle.com/en/java/javase/17/docs/api/java.desktop/javax/swing/Painter.html) implementiert, jeweils andere für _foreground_ und _background_. Aber auf für verschiedene Zustände der Komponente kann es andere Painter geben.
+
+### package `com.sun.java.swing.plaf.motif`
+nicht public
+
+### package `com.sun.java.swing.plaf.windows`
+nicht public
