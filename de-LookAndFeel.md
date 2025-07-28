@@ -28,7 +28,7 @@ Dies ist eine plattformübergreifende Look-and-Feel-Implementierung, die auf all
 Es war historisch gesehen das Java-Standard UI, bevor Nimbus eingeführt wurde.
 
 ### Steel + Ocean
-Varianten (auch Themen genannt) des Metal L&F. Ocean theme war das Java-Standard-Look-and-Feel auf Windows-Systemen.
+Zwei Varianten (auch Themen genannt) des Metal L&F. Ocean theme war das Java-Standard-Look-and-Feel auf Windows-Systemen.
 
 ### package  `javax.swing.plaf.nimbus`
 Eine andere plattformübergreifende UI-Implementierung als Alternative zu  metal.
