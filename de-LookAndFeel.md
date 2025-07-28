@@ -39,4 +39,4 @@ Für jede Swing Komponente (z.B. Combobox) sind in Nimbus [Painter](https://docs
 package nicht public (wird nur in java intern genutzt) und seit Java 9 nicht importierbar
 
 ### package `com.sun.java.swing.plaf.windows`
-nicht public (wie mofif)
+nicht public (wie motif)
