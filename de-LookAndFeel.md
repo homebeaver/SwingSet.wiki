@@ -21,14 +21,16 @@ Das Paket bietet eine abstrakte Schicht für die UI von Swing Komponenten (UI-De
 Für jede Swing-Komponente (z.B. `JButton`, `JTable`, `JMenuBar` usw.) gibt es eine entsprechende **abstrakte** UI-Delegate-Klasse oder -Schnittstelle in diesem Paket. Beispiele hierfür sind `ButtonUI`, `TableUI`, `MenuBarUI` und andere. Diese Klassen definieren die API, über die eine bestimmte Look-and-Feel-Implementierung die Komponente rendert und auf Benutzerinteraktionen reagiert. `ComponentUI` ist die Basisklasse für alle UI-Delegate-Objekte in der Swing-PLAF-Architektur.
 
 ### package  `javax.swing.plaf.basic`
-Plattformunabhängige, standardmäßige Look-and-Feel-Implementierung, die als gemeinsame Basis für alle Look and Feels dient. Falls man ein eigenes L&F implementieren will, ist das die geeignete Oberklasse.
+Plattformunabhängige Look-and-Feel-Implementierung, die als gemeinsame Basis für alle Look and Feels dient. Falls man ein eigenes L&F implementieren will, ist das die geeignete Oberklasse.
 
 ### package  `javax.swing.plaf.metal`
-Provides user interface objects built according to the Java look and feel (once codenamed Metal), which is the default look and feel.
+Dies ist eine plattformübergreifende Look-and-Feel-Implementierung, die auf allen Systemen gleich aussieht.
+Es war historisch gesehen das Java-Standard UI, bevor Nimbus eingeführt wurde.
 
 ### Steel + Ocean
+Varianten (auch Themen genannt) des Metal L&F. Ocean theme war das Java-Standard-Look-and-Feel auf Windows-Systemen.
 
 ### package  `javax.swing.plaf.nimbus`
-Provides user interface objects built according to the cross-platform Nimbus look and feel.
+Eine andere plattformübergreifende UI-Implementierung als Alternative zu  metal.
 
 Nimbus uses instances of the [Painter](https://docs.oracle.com/en/java/javase/17/docs/api/java.desktop/javax/swing/Painter.html) interface to paint components. With each Swing component it associates a foreground and a background Painter, and there may be several painters for different component states.
