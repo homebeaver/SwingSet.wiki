@@ -18,9 +18,9 @@ Die nachfolgende Abbildung zeigt das plattformübergreifende Metal L&F mit den T
 
 ### package  `javax.swing.plaf`
 
-Das Paket bietet eine abstrakte Schicht für die UI von Swing Komponenten (UI-Delegates). Die tatsächlichen Implementierungen für verschiedene Looks and Feels befinden sich in Unterpaketen (`basic` oder `metal`).
+Das Paket bietet eine abstrakte Schicht für die UI von Swing Komponenten (UI-Delegates). Die tatsächlichen Implementierungen für verschiedene Looks and Feels befinden sich in Unterpaketen (`basic` oder `metal`, `synth` aka Nimbus).
 
-Für jede Swing-Komponente (z.B. `JButton`, `JTable`, `JMenuBar` usw.) gibt es eine entsprechende **abstrakte** UI-Delegate-Klasse oder -Schnittstelle in diesem Paket. Beispiele hierfür sind `ButtonUI`, `TableUI`, `MenuBarUI` und andere. Diese Klassen definieren die API, über die eine bestimmte Look-and-Feel-Implementierung die Komponente rendert und auf Benutzerinteraktionen reagiert. `ComponentUI` ist die Basisklasse für alle UI-Delegate-Objekte in der Swing-PLAF-Architektur.
+Für jede Swing-Komponente (z.B. `JButton`, `JTable`, `JMenuBar` usw.) gibt es eine entsprechende **abstrakte** UI-Delegate-Klasse oder -Schnittstelle in diesem Paket. Beispiele hierfür sind `ButtonUI`, `TableUI`, `MenuBarUI` und andere. Diese Klassen definieren die API, über die eine bestimmte Look-and-Feel-Implementierung die Komponente rendert und auf Benutzer,aktionen reagiert. `ComponentUI` ist die Basisklasse für alle UI-Delegate-Objekte in der Swing-PLAF-Architektur.
 
 ### package  `javax.swing.plaf.basic`
 Plattformunabhängige Look-and-Feel-Implementierung, die als gemeinsame Basis für alle Look and Feels dient. Falls man ein eigenes L&F implementieren will, ist das die geeignete Oberklasse.
@@ -35,7 +35,7 @@ Zwei Varianten (auch Themen genannt) des Metal L&F. Ocean theme war das Java-Sta
 ### package  `javax.swing.plaf.nimbus`
 Eine andere plattformübergreifende UI-Implementierung als Alternative zu  metal.
 
-Für jede Swing Komponente (z.B. Combobox) sind in Nimbus [Painter](https://docs.oracle.com/en/java/javase/17/docs/api/java.desktop/javax/swing/Painter.html) implementiert, jeweils andere für _foreground_ und _background_. Aber auf für verschiedene Zustände der Komponente kann es andere Painter geben.
+Für jede Swing Komponente (z.B. Combobox) sind in Nimbus [Painter](https://docs.oracle.com/en/java/javase/17/docs/api/java.desktop/javax/swing/Painter.html) implementiert, jeweils andere für _foreground_ und _background_. Aber auch für verschiedene Zustände der Komponente kann es andere Painter geben.
 
 ### package `com.sun.java.swing.plaf.motif`
 package nicht public (wird nur in java intern genutzt) und seit Java 9 nicht importierbar
