@@ -32,8 +32,27 @@ Ein defacto Standard für zentrale binäre Repositories ist das [Maven format](h
       </plugin>
 ```
 
+Die sensiblen Informationen stehen nicht im `pom.xml` sondern in `settings.xml`.
 
-### Auf central repo veröffentlichen
+#### Upload der Artefakte mit central-publishing-maven-plugin
+
+Jetzt können die Projekt jars zum maven central Repository Manager übertragen werden. Allerdings mit einem anderen plugin als bisher.
+
+```xml
+	  <plugin>
+	    <groupId>io.github.mavenplugins</groupId>
+	    <artifactId>central-publishing-maven-plugin</artifactId>
+	    <version>1.1.1</version>
+	    <extensions>true</extensions>
+	    <configuration>
+	      <publishingServerId>central</publishingServerId>
+	    </configuration>
+	  </plugin>
+```
+
+Das Veröffentlichen geschieht dann auf dem Maven Central Server.
+
+### Auf central repo veröffentlichen (obsolet)
 
 Einen Leitfaden für die Veröffentlichung auf nexus central gibt es unter [central publish-guide](https://central.sonatype.org/publish/publish-guide/). Hier eine Zusammenfassung der Schritte
 
