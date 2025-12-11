@@ -2,7 +2,7 @@
 
 Open Source Software (OSS) Repository Hosting (RH) Dienste ermöglichen es, Java Artefakte zentral zu veröffentlichen. Es gibt zentrale Repositories für SCM wie [GitHub](https://de.wikipedia.org/wiki/GitHub), GitLab, Bitbucket oder Gitee. Und es gibt Repositories für binäre Artefakte (jars, ...).
 
-Ein defacto Standard für zentrale binäre Repositories ist das [Maven format](https://search.maven.org/search?q=homebeaver). Ein solches Repository is der [Nexus Repository Manager](https://oss.sonatype.org/) von Sonatype.
+Ein defacto Standard für zentrale binäre Repositories ist das [Maven format](https://search.maven.org/search?q=homebeaver). Ein solches Repository is der [Nexus Repository Manager](https://oss.sonatype.org/) von Sonatype. Am 30.Juni 2025 wurden bei [Nexus OSSRH die Lichter ausgemacht](https://central.sonatype.org/pages/ossrh-eol/#ossrh-sunset). Der neue Server heißt [Maven Central](https://central.sonatype.com/).
 
 ### Auf central repo veröffentlichen
 
