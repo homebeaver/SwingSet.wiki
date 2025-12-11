@@ -4,6 +4,9 @@ Open Source Software (OSS) Repository Hosting (RH) Dienste ermöglichen es, Java
 
 Ein defacto Standard für zentrale binäre Repositories ist das [Maven format](https://search.maven.org/search?q=homebeaver). Ein solches Repository is der [Nexus Repository Manager](https://oss.sonatype.org/) von Sonatype. Am 30.Juni 2025 wurden bei [Nexus OSSRH die Lichter ausgemacht](https://central.sonatype.org/pages/ossrh-eol/#ossrh-sunset). Der neue Server heißt [Maven Central](https://central.sonatype.com/).
 
+### Auf maven central repo veröffentlichen
+- mein Zugang wurde aus Nexus OSSRH zu Maven Central migriert
+
 ### Auf central repo veröffentlichen
 
 Einen Leitfaden für die Veröffentlichung auf nexus central gibt es unter [central publish-guide](https://central.sonatype.org/publish/publish-guide/). Hier eine Zusammenfassung der Schritte
