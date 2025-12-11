@@ -50,7 +50,7 @@ Jetzt können die Projekt jars zum maven central Repository Manager übertragen 
 	  </plugin>
 ```
 
-Das Veröffentlichen geschieht dann auf dem Maven Central Server.
+Das Veröffentlichen geschieht dann auf dem [Maven Central Server - Publishing](https://central.sonatype.org/publish/publish-portal-guide/#introduction).
 
 ### Auf central repo veröffentlichen (obsolet)
 
