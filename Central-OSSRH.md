@@ -6,6 +6,7 @@ Ein defacto Standard für zentrale binäre Repositories ist das [Maven format](h
 
 ### Auf maven central repo veröffentlichen
 - mein Zugang wurde aus Nexus OSSRH zu Maven Central migriert
+- für maven central muss ich ein [user token](https://central.sonatype.org/publish/generate-portal-token/) generieren
 
 ### Auf central repo veröffentlichen
 
