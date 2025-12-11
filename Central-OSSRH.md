@@ -7,6 +7,8 @@ Ein defacto Standard für zentrale binäre Repositories ist das [Maven format](h
 ### Auf maven central repo veröffentlichen
 - mein Zugang wurde aus Nexus OSSRH zu Maven Central migriert
 - für maven central muss ich ein [user token](https://central.sonatype.org/publish/generate-portal-token/) generieren
+- ``GroupID`` ist unverändert ``io.github.homebeaver``
+- Signieren der Artefakte mit ``gpg`` bleibt ebenfalls unverändert, allerdings habe ich jetzt mehrere Schlüsselpaare
 
 ### Auf central repo veröffentlichen
 
@@ -29,7 +31,7 @@ Einen Leitfaden für die Veröffentlichung auf nexus central gibt es unter [cent
 - der öffentliche Schlüssel muss auf einem der drei key server veröffentlicht werden:
      * [keyserver.ubuntu.com](https://keyserver.ubuntu.com/pks/lookup?search=homebeaver&fingerprint=on&op=index)
      * [keys.openpgp.org](https://keys.openpgp.org/search?q=460F209C92806DD3)
-     * ``pgp.mit.edu``
+     * ``pgp.mit.edu`` - wurde abgeschaltet
      
 - Näheres zu [PGP](https://de.wikipedia.org/wiki/OpenPGP) unter [central requirements/gpg](https://central.sonatype.org/publish/requirements/gpg/)
 
