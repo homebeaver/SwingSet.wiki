@@ -8,7 +8,30 @@ Ein defacto Standard für zentrale binäre Repositories ist das [Maven format](h
 - mein Zugang wurde aus Nexus OSSRH zu Maven Central migriert
 - für maven central muss ich ein [user token](https://central.sonatype.org/publish/generate-portal-token/) generieren
 - ``GroupID`` ist unverändert ``io.github.homebeaver``
-- Signieren der Artefakte mit ``gpg`` bleibt ebenfalls unverändert, allerdings habe ich jetzt mehrere Schlüsselpaare
+
+#### maven-gpg-plugin
+- Signieren der Artefakte mit ``gpg`` bleibt ebenfalls unverändert, allerdings habe ich jetzt mehrere Schlüsselpaare und gpg nutzt immer den ersten Schlüssen, den es findet: _the default key is the first key found in the secret keyring_. Ändern dieser Voreinstellung ist mit `--local-user` möglich : _it overrides this option_ (die Bezeichnung der Option is irreführend). So geht es per `maven-gpg-plugin`:
+
+```xml
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-gpg-plugin</artifactId>
+        <version>3.2.8</version>
+        <executions>
+          <execution>
+            <phase>verify</phase>
+            <goals>
+              <goal>sign</goal>
+            </goals>
+            <configuration>
+            <!-- keyname maps to gpg option local-user -->
+              <keyname>0x90E058F7</keyname>
+            </configuration>
+          </execution>
+        </executions>
+      </plugin>
+```
+
 
 ### Auf central repo veröffentlichen
 
@@ -46,7 +69,7 @@ Leider ist es damit noch nicht ganz getan. Abschliessend muss das Projekt auf ne
 
 Schliesslich sind die Artefakte öffentlich (nach einer Vezögerung), Beispiel [SwingSet3 SwingX 1.6.8](https://search.maven.org/search?q=homebeaver)
 
-#### nexus-staging-maven-plugin Vezögerung
+#### nexus-staging-maven-plugin Verzögerung
 
 So wird es konfiguriert [Doku:distribution-management-and-authentication](https://central.sonatype.org/publish/publish-maven/#distribution-management-and-authentication)
 :
