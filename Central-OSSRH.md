@@ -2,9 +2,57 @@
 
 Open Source Software (OSS) Repository Hosting (RH) Dienste ermöglichen es, Java Artefakte zentral zu veröffentlichen. Es gibt zentrale Repositories für SCM wie [GitHub](https://de.wikipedia.org/wiki/GitHub), GitLab, Bitbucket oder Gitee. Und es gibt Repositories für binäre Artefakte (jars, ...).
 
-Ein defacto Standard für zentrale binäre Repositories ist das [Maven format](https://search.maven.org/search?q=homebeaver). Ein solches Repository is der [Nexus Repository Manager](https://oss.sonatype.org/) von Sonatype.
+Ein defacto Standard für zentrale binäre Repositories ist das [Maven format](https://search.maven.org/search?q=homebeaver). Ein solches Repository is der [Nexus Repository Manager](https://oss.sonatype.org/) von Sonatype. Am 30.Juni 2025 wurden bei [Nexus OSSRH die Lichter ausgemacht](https://central.sonatype.org/pages/ossrh-eol/#ossrh-sunset). Der neue Server heißt [Maven Central](https://central.sonatype.com/).
 
-### Auf central repo veröffentlichen
+### Auf maven central repo veröffentlichen
+- mein Zugang wurde aus Nexus OSSRH zu Maven Central migriert
+- für maven central muss ich ein [user token](https://central.sonatype.org/publish/generate-portal-token/) generieren
+- ``GroupID`` ist unverändert ``io.github.homebeaver``
+
+#### maven-gpg-plugin
+- Signieren der Artefakte mit ``gpg`` bleibt ebenfalls unverändert, allerdings habe ich jetzt mehrere Schlüsselpaare und gpg nutzt immer den ersten Schlüssen, den es findet: _the default key is the first key found in the secret keyring_. Ändern dieser Voreinstellung ist mit `--local-user` möglich : _it overrides this option_ (die Bezeichnung der Option is irreführend). So geht es per `maven-gpg-plugin`:
+
+```xml
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-gpg-plugin</artifactId>
+        <version>3.2.8</version>
+        <executions>
+          <execution>
+            <phase>verify</phase>
+            <goals>
+              <goal>sign</goal>
+            </goals>
+            <configuration>
+            <!-- keyname maps to gpg option local-user -->
+              <keyname>0x90E058F7</keyname>
+            </configuration>
+          </execution>
+        </executions>
+      </plugin>
+```
+
+Die sensiblen Informationen stehen nicht im `pom.xml` sondern in `settings.xml`.
+
+#### Upload der Artefakte mit central-publishing-maven-plugin
+
+Jetzt können die Projekt jars zum maven central Repository Manager übertragen werden. Allerdings mit einem anderen plugin als bisher.
+
+```xml
+	  <plugin>
+	    <groupId>io.github.mavenplugins</groupId>
+	    <artifactId>central-publishing-maven-plugin</artifactId>
+	    <version>1.1.1</version>
+	    <extensions>true</extensions>
+	    <configuration>
+	      <publishingServerId>central</publishingServerId>
+	    </configuration>
+	  </plugin>
+```
+
+Das Veröffentlichen geschieht dann auf dem [Maven Central Server - Publishing](https://central.sonatype.org/publish/publish-portal-guide/#introduction). _Deployment will require manual publishing._
+
+### Auf central repo veröffentlichen (obsolet)
 
 Einen Leitfaden für die Veröffentlichung auf nexus central gibt es unter [central publish-guide](https://central.sonatype.org/publish/publish-guide/). Hier eine Zusammenfassung der Schritte
 
@@ -25,7 +73,7 @@ Einen Leitfaden für die Veröffentlichung auf nexus central gibt es unter [cent
 - der öffentliche Schlüssel muss auf einem der drei key server veröffentlicht werden:
      * [keyserver.ubuntu.com](https://keyserver.ubuntu.com/pks/lookup?search=homebeaver&fingerprint=on&op=index)
      * [keys.openpgp.org](https://keys.openpgp.org/search?q=460F209C92806DD3)
-     * ``pgp.mit.edu``
+     * ``pgp.mit.edu`` - wurde abgeschaltet
      
 - Näheres zu [PGP](https://de.wikipedia.org/wiki/OpenPGP) unter [central requirements/gpg](https://central.sonatype.org/publish/requirements/gpg/)
 
@@ -40,7 +88,7 @@ Leider ist es damit noch nicht ganz getan. Abschliessend muss das Projekt auf ne
 
 Schliesslich sind die Artefakte öffentlich (nach einer Vezögerung), Beispiel [SwingSet3 SwingX 1.6.8](https://search.maven.org/search?q=homebeaver)
 
-#### nexus-staging-maven-plugin Vezögerung
+#### nexus-staging-maven-plugin Verzögerung
 
 So wird es konfiguriert [Doku:distribution-management-and-authentication](https://central.sonatype.org/publish/publish-maven/#distribution-management-and-authentication)
 :
