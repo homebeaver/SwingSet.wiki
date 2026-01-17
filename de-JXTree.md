@@ -4,6 +4,9 @@ JXTree ist von JTree abgeleitet. Die Daten eines Baums befinden sich in einem Mo
 
 [[image/JXTree.png]]
 
+[[musiccover/My_Name_Is_Albert_Ayler.jpg]]
+
+
 ### `JTree`
 
 Die Klasse JTree dient dazu, Baumstrukturen darzustellen, aus denen der Anwender einen oder mehrere Einträge auswählen kann. Die Werte eines Baumknotens können beliebige Objekte sein, dargestellt wird die `asString()` Repräsentation des Objekts. `JTree` kann mit der Wurzel des Baumes initialisiert werden `public JTree(TreeNode root)`. `TreeNode` ist eine Schnittstelle. Die konkrete Klasse `DefaultMutableTreeNode` ist eine Implementierung dieser Schnittstelle, sie stellt einen Standardbaumknoten dar.
