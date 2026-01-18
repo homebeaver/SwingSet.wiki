@@ -10,7 +10,7 @@ Ein defacto Standard für zentrale binäre Repositories ist das [Maven format](h
 - ``GroupID`` ist unverändert ``io.github.homebeaver``
 
 #### maven-gpg-plugin
-- Signieren der Artefakte mit ``gpg`` bleibt ebenfalls unverändert, allerdings habe ich jetzt mehrere Schlüsselpaare und gpg nutzt immer den ersten Schlüssen, den es findet: _the default key is the first key found in the secret keyring_. Ändern dieser Voreinstellung ist mit `--local-user` möglich : _it overrides this option_ (die Bezeichnung der Option is irreführend). So geht es per `maven-gpg-plugin`:
+- Signieren der Artefakte mit ``gpg`` bleibt ebenfalls unverändert, allerdings habe ich jetzt mehrere Schlüsselpaare und gpg nutzt immer den ersten Schlüssel, den es findet: _the default key is the first key found in the secret keyring_. Ändern dieser Voreinstellung ist mit `--local-user` möglich : _it overrides this option_ (die Bezeichnung der Option is irreführend). So geht es per `maven-gpg-plugin`:
 
 ```xml
       <plugin>
