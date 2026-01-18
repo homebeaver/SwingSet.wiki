@@ -94,6 +94,8 @@ List, JList, JXList
 : Listen von Werten darstellen [[List, JList, JXList|de-JXList]]
 
 ## M
+maven central 
+: [[Central OSSRH]]
 
 ## N
 
